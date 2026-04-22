@@ -1,0 +1,298 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Landmarks/Header Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-header-color-bg component header hidden w-full md:block"
+         data-component="authorable/landmarks/header"
+    >
+      <div class="header-wrapper border-b border-components-header-color-bottom-stroke h-[80px] items-stretch justify-between px-components-header-spacing-large-padding-x relative flex flex-row items-center">
+        <div class="header-left flex flex-row items-center">
+          <div class="logo-wrapper">
+            <div class="logo mr-components-header-spacing-large-logo-margin-right">
+              <img data-component="helpers/general/imagewrapper"
+                   alt="Brand Logo"
+                   loading="lazy"
+                   width="115"
+                   height="48"
+                   decoding="async"
+                   data-nimg="1"
+                   srcset="https://placehold.co/115x48?w=128&amp;q=75 1x, https://placehold.co/115x48?w=256&amp;q=75 2x"
+                   src="https://placehold.co/115x48?w=256&amp;q=75"
+                   style="color: transparent;"
+              >
+            </div>
+          </div>
+          <nav class="navigation h-full">
+            <div class="navigation-inner h-full">
+              <ul class="primary-navigation gap-components-header-spacing-large-links-margin-right h-full flex flex-row items-center">
+                <li class="h-full">
+                  <div class="h-full flex flex-row items-center">
+                    <div class="cursor-pointer font-header-medium-xxSmall group/item leading-header-medium-xxSmall p-spacing-padding-large-1 text-components-header-color-links-nav-main-link-default text-header-medium-xxSmall flex flex-row items-center"
+                         tabindex="0"
+                    >
+                      <a title
+                         target
+                         class="group-active/item:text-components-header-color-links-nav-main-link-pressed group-hover/item:text-components-header-color-links-nav-main-link-hover mr-spacing-space-between-large-1"
+                         aria-label="Products"
+                         data-component="helpers/a11y/linkwrapper"
+                         tabindex="-1"
+                         aria-haspopup="false"
+                         href="/products"
+                      >
+                        <div>
+                          Products
+                        </div>
+                      </a>
+                      <span class="[&amp;>svg]:fill-components-header-color-links-nav-main-link-default group-active/item:[&amp;>svg]:fill-components-header-color-links-nav-main-link-pressed group-hover/item:[&amp;>svg]:fill-components-header-color-links-nav-main-link-hover"
+                            data-component="helpers/general/googlematerialsymbol"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             height="24"
+                             viewbox="0 -960 960 960"
+                             width="24"
+                        >
+                          <path d="M480-360 280-560h400L480-360Z">
+                          </path>
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                </li>
+                <li class="h-full">
+                  <div class="h-full flex flex-row items-center">
+                    <div class="cursor-pointer font-header-medium-xxSmall group/item leading-header-medium-xxSmall p-spacing-padding-large-1 text-components-header-color-links-nav-main-link-default text-header-medium-xxSmall flex flex-row items-center"
+                         tabindex="0"
+                    >
+                      <a title
+                         target
+                         class="group-active/item:text-components-header-color-links-nav-main-link-pressed group-hover/item:text-components-header-color-links-nav-main-link-hover mr-spacing-space-between-large-1"
+                         aria-label="Recipes"
+                         data-component="helpers/a11y/linkwrapper"
+                         tabindex="-1"
+                         aria-haspopup="false"
+                         href="/recipes"
+                      >
+                        <div>
+                          Recipes
+                        </div>
+                      </a>
+                      <span class="[&amp;>svg]:fill-components-header-color-links-nav-main-link-default group-active/item:[&amp;>svg]:fill-components-header-color-links-nav-main-link-pressed group-hover/item:[&amp;>svg]:fill-components-header-color-links-nav-main-link-hover"
+                            data-component="helpers/general/googlematerialsymbol"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             height="24"
+                             viewbox="0 -960 960 960"
+                             width="24"
+                        >
+                          <path d="M480-360 280-560h400L480-360Z">
+                          </path>
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                </li>
+                <li class="h-full">
+                  <div class="h-full flex flex-row items-center">
+                    <div class="cursor-pointer font-header-medium-xxSmall group/item leading-header-medium-xxSmall p-spacing-padding-large-1 text-components-header-color-links-nav-main-link-default text-header-medium-xxSmall flex flex-row items-center"
+                         tabindex="-1"
+                    >
+                      <a title
+                         target
+                         class="group-active/item:text-components-header-color-links-nav-main-link-pressed group-hover/item:text-components-header-color-links-nav-main-link-hover mr-spacing-space-between-large-1"
+                         aria-label="Our Story"
+                         data-component="helpers/a11y/linkwrapper"
+                         tabindex="0"
+                         aria-haspopup="false"
+                         href="/our-story"
+                      >
+                        <div>
+                          Our Story
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </li>
+                <li class="h-full relative">
+                  <div class="h-full flex flex-row items-center">
+                    <div class="cursor-pointer font-header-medium-xxSmall group/item leading-header-medium-xxSmall p-spacing-padding-large-1 text-components-header-color-links-nav-main-link-default text-header-medium-xxSmall flex flex-row items-center"
+                         tabindex="0"
+                    >
+                      <span aria-label="Support"
+                            class="group-active/item:text-components-header-color-links-nav-main-link-pressed group-hover/item:text-components-header-color-links-nav-main-link-hover mr-spacing-space-between-large-1"
+                            tabindex="-1"
+                      >
+                        Support
+                      </span>
+                      <span class="[&amp;>svg]:fill-components-header-color-links-nav-main-link-default group-active/item:[&amp;>svg]:fill-components-header-color-links-nav-main-link-pressed group-hover/item:[&amp;>svg]:fill-components-header-color-links-nav-main-link-hover"
+                            data-component="helpers/general/googlematerialsymbol"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             height="24"
+                             viewbox="0 -960 960 960"
+                             width="24"
+                        >
+                          <path d="M480-360 280-560h400L480-360Z">
+                          </path>
+                        </svg>
+                      </span>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+        <div class="header-right flex flex-row items-center gap-components-header-spacing-large-icons-space-between">
+          <div class="previewSearchRoot-wrapper relative">
+            <div class="border-b-[length:theme(spacing.components-header-spacing-large-search-border-width-bottom)] border-components-header-color-search-search-border-default border-l-[length:theme(spacing.components-header-spacing-large-search-border-width-left)] border-r-[length:theme(spacing.components-header-spacing-large-search-border-width-right)] border-t-[length:theme(spacing.components-header-spacing-large-search-border-width-top)] border flex items-center justify-between px-[calc(theme(spacing.spacing-margin-small-4)-2px)] py-[calc(theme(spacing.spacing-margin-small-3)-2px)] rounded-bl-components-header-spacing-large-search-border-radius-bottom rounded-br-components-header-spacing-large-search-border-radius-bottom rounded-tl-components-header-spacing-large-search-border-radius-top rounded-tr-components-header-spacing-large-search-border-radius-top">
+              <label for="header_search"
+                     class="hidden"
+              >
+                Search
+              </label>
+              <input role="searchbox"
+                     autocomplete="off"
+                     placeholder="Search"
+                     class="bg-transparent box-border font-bodySans-medium-semibold leading-bodySans-medium-semibold w-full focus-visible:!outline-none focus:!outline-none placeholder-components-header-color-search-search-text"
+                     id="header_search"
+                     aria-haspopup="dialog"
+                     aria-controls="radix-:r0:"
+                     data-state="closed"
+                     type="text"
+                     value
+              >
+              <button aria-label="search"
+                      class="basicFocus font-medium h-6 text-white text-xl w-[24px]"
+                      type="submit"
+              >
+                <span class="fill-components-header-color-search-search-icon"
+                      data-component="helpers/general/googlematerialsymbol"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg"
+                       height="24"
+                       viewbox="0 -960 960 960"
+                       width="24"
+                  >
+                    <path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z">
+                    </path>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="country-wrapper px-components-header-spacing-large-language-selector-padding-y">
+            <div class="country-wrapper-inner flex flex-row gap-2 cursor-pointer"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Current Country and Language - undefined undefined"
+            >
+              <div class="flag-icon">
+                <div class="logo-placeholder w-[18px] h-[13px] bg-components-header-color-mega-menu-featured-bg">
+                </div>
+              </div>
+              <div class="current-country gap-components-header-spacing-large-language-selector-space-between flex flex-row items-center">
+                <div class="country-information flex flex-col gap-components-header-spacing-large-language-selector-country-space-between">
+                  <div class="current-country-name text-components-header-color-links-nav-menu-link-link-default font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold">
+                  </div>
+                  <div class="current-country-language text-components-header-color-language-selector-language font-bodySans-small leading-bodySans-small text-bodySans-small">
+                  </div>
+                </div>
+                <span class="fill-components-header-color-links-nav-main-link-default"
+                      data-component="helpers/general/googlematerialsymbol"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg"
+                       height="24"
+                       viewbox="0 -960 960 960"
+                       width="24"
+                  >
+                    <path d="M480-360 280-560h400L480-360Z">
+                    </path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-components-header-color-bg block component header w-full md:hidden"
+         data-component="authorable/landmarks/header"
+    >
+      <div class="header-wrapper relative py-components-header-spacing-small-language-selector-padding-y px-components-header-spacing-small-language-selector-padding-x justify-between border-components-header-color-bottom-stroke border-b flex flex-row items-center">
+        <div class="mobile-header-left flex flex-row">
+          <div class="logo-wrapper">
+            <div class="logo mr-margin-large-4">
+              <img data-component="helpers/general/imagewrapper"
+                   alt="Brand Logo"
+                   loading="lazy"
+                   width="115"
+                   height="48"
+                   decoding="async"
+                   data-nimg="1"
+                   srcset="https://placehold.co/115x48?w=128&amp;q=75 1x, https://placehold.co/115x48?w=256&amp;q=75 2x"
+                   src="https://placehold.co/115x48?w=256&amp;q=75"
+                   style="color: transparent;"
+              >
+            </div>
+          </div>
+        </div>
+        <div class="mobile-header-right flex flex-row gap-4 items-center">
+          <div class="search-wrapper">
+            <form action="/search"
+                  class="w-full flex justify-between items-start"
+                  role="search"
+            >
+              <label for="searchboxh"
+                     class="hidden"
+              >
+                Search
+              </label>
+              <input autocomplete="off"
+                     class="hidden font-semibold text-heading-medium-xxsmall font-brand-1-600 navlink placeholder-blue-700 leading-[18px] font-semibold hover:text-blue-950 mb-margin-large-1"
+                     id="searchboxh"
+                     placeholder="Search"
+                     type="text"
+                     name="q"
+              >
+              <button aria-label="Search"
+                      class="basicFocus duration-300 ease-in-out font-medium h-[40px] mt-[-3px] text-white text-xl w-[40px] opacity-100"
+                      type="submit"
+              >
+                <span class="fill-components-header-color-icon-icon-default [&amp;>svg]:h-[40px] [&amp;>svg]:w-[40px]"
+                      data-component="helpers/general/googlematerialsymbol"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg"
+                       height="24"
+                       viewbox="0 -960 960 960"
+                       width="24"
+                  >
+                    <path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z">
+                    </path>
+                  </svg>
+                </span>
+              </button>
+            </form>
+          </div>
+          <div class="flex h-[40px] w-[40px] relative">
+            <div class="toggle-menu flex justify-center items-center">
+              <input aria-label="Main Menu"
+                     class="checkbox cursor-pointer block h-[40px] opacity-0 relative right-0 w-[40px] z-20"
+                     type="checkbox"
+              >
+              <div class="hamburger-lines h-[20px] absolute flex-col flex justify-between right-0 w-[30px] z-10">
+                <span class="bg-components-header-color-icon-icon-default block duration-300 ease-in-out h-[3px] line line1 origin-[0%_0%] w-full">
+                </span>
+                <span class="bg-components-header-color-icon-icon-default block duration-300 ease-in-out h-[3px] line line2 w-full">
+                </span>
+                <span class="bg-components-header-color-icon-icon-default block duration-300 ease-in-out h-[3px] line line3 origin-[0%_100%] w-full">
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

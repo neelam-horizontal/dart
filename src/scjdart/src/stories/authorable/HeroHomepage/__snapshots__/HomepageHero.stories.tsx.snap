@@ -1,0 +1,396 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Heroes/Homepage Hero Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="container max-w-none">
+      <div class="p-components-hero-homepage-spacing-large-container-padding bg-components-hero-homepage-color-container-bg">
+        <div class="col-12 bg-components-hero-homepage-color-bg component-content component flex-col flex overflow-hidden relative md:flex-row md:rounded-components-hero-homepage-spacing-large-container-radius"
+             data-component="authorable/heroes/homepagehero"
+        >
+          <div class="lhs-wrapper flex-1 item-center justify-center flex flex-col order-2 md:max-w-[50%] md:order-1">
+            <div class="splide flex-1 flex-col flex max-lg:px-components-hero-internal-spacing-small-padding-x max-lg:py-components-hero-homepage-spacing-small-padding-y order-1 md:py-components-hero-homepage-spacing-large-padding-y justify-center md:order-1 splide--fade splide--ltr is-active is-overflow is-initialized"
+                 data-component="authorable/carousel"
+                 id="splide01"
+                 role="region"
+                 aria-roledescription="carousel"
+            >
+              <div class="splide__track mb-components-hero-homepage-spacing-large-content-copy-margin-bottom !overflow-visible splide__track--fade splide__track--ltr"
+                   id="splide01-track"
+                   aria-live="polite"
+                   aria-atomic="true"
+                   style="padding-left: 5rem; padding-right: 5rem;"
+              >
+                <ul class="splide__list"
+                    id="splide01-list"
+                    role="presentation"
+                >
+                  <li class="splide__slide is-active is-visible"
+                      id="splide01-slide01"
+                      role="tabpanel"
+                      aria-roledescription="slide"
+                      aria-label="1 of 2"
+                      style="width: calc(100%); transform: translateX(0%);"
+                  >
+                    <div class="flex relative z-0"
+                         data-component="helpers/general/label"
+                    >
+                      <div class="md:mb-components-hero-homepage-spacing-large-content-margin-bottom mb-components-hero-homepage-spacing-small-content-copy-margin-bottom bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] md:mb-components-hero-homepage-spacing-large-content-margin-bottom mb-components-hero-homepage-spacing-small-content-copy-margin-bottom p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-color-label-label-default before:bg-components-label-color-oncolor-stroke-stroke-default bg-components-hero-homepage-color-bg">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold">
+                            Label
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mb-components-hero-homepage-spacing-small-content-title-margin-bottom md:mb-components-hero-homepage-spacing-large-content-title-margin-bottom">
+                      <h2 class="font-header-small-large leading-header-small-large text-header-small-large text-components-hero-homepage-color-header md:font-header-large-large md:leading-header-large-large md:text-header-large-large">
+                        Hero headline
+                        <sup>
+                          ®
+                        </sup>
+                        lorem ipsum dolor
+                      </h2>
+                    </div>
+                    <div class="font-header-large-xSmall leading-header-large-xSmall text-header-large-xSmall mb-components-hero-homepage-spacing-small-content-subtitle-margin-bottom text-components-hero-homepage-color-sub-header md:mb-components-hero-homepage-spacing-large-content-subtitle-margin-bottom">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          Hero subtitle lorem expecto patronum dolor
+                        </div>
+                      </div>
+                    </div>
+                    <div class="font-bodySans-medium leading-bodySans-medium text-bodySans-medium md:font-bodySans-large md:leading-bodySans-large md:text-bodySans-large mb-components-hero-homepage-spacing-small-content-copy-margin-bottom text-components-hero-homepage-color-body md:mb-components-hero-homepage-spacing-large-content-copy-margin-bottom">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          It’s more than a bag! From mealtime to snack time to home organization, storage needs are never the same.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-HomepageHeroCTA flex-col flex gap-4 md:flex-row">
+                      <a aria-label="Call to Action"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-white-default-bg border-components-button-color-filled-white-default-stroke border-3 fill-components-button-color-filled-white-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-small-button rounded-themes-radius-large-button text-components-button-color-filled-white-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-white-default-icon active:bg-components-button-color-filled-white-pressed-bg active:border-components-button-color-filled-white-pressed-stroke disabled:bg-components-button-color-filled-white-disabled-bg/components-button-color-filled-white-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-white-disabled-text/components-button-color-filled-white-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-white-disabled-icon/components-button-color-filled-white-disabled-icon focus:bg-components-button-color-filled-white-focus-bg focus:border-components-button-color-filled-white-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-white-focus-icon hover:bg-components-button-color-filled-white-hover-bg hover:border-components-button-color-filled-white-hover-stroke hover:text-components-button-color-filled-white-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-white-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Call to Action
+                          </span>
+                        </div>
+                      </a>
+                      <a aria-label="Call to Action"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-tonal-default-stroke fill-components-button-color-outline-tonal-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-tonal-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-tonal-default-icon active:bg-components-button-color-outline-tonal-pressed-bg active:border-components-button-color-outline-tonal-pressed-stroke active:text-components-button-color-outline-tonal-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-tonal-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-tonal-disabled-stroke/components-button-color-outline-tonal-disabled-stroke disabled:text-components-button-color-outline-tonal-disabled-text/components-button-color-outline-tonal-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-tonal-disabled-icon/components-button-color-outline-tonal-disabled-icon focus:bg-components-button-color-outline-tonal-focus-bg focus:border-components-button-color-outline-tonal-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-tonal-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-tonal-focus-icon hover:bg-components-button-color-outline-tonal-hover-bg hover:border-components-button-color-outline-tonal-hover-stroke hover:text-components-button-color-outline-tonal-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-tonal-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Call to Action
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </li>
+                  <li class="splide__slide is-next"
+                      id="splide01-slide02"
+                      role="tabpanel"
+                      aria-roledescription="slide"
+                      aria-label="2 of 2"
+                      aria-hidden="true"
+                      style="width: calc(100%); transform: translateX(-100%);"
+                  >
+                    <div class="flex relative z-0"
+                         data-component="helpers/general/label"
+                    >
+                      <div class="md:mb-components-hero-homepage-spacing-large-content-margin-bottom mb-components-hero-homepage-spacing-small-content-copy-margin-bottom bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] md:mb-components-hero-homepage-spacing-large-content-margin-bottom mb-components-hero-homepage-spacing-small-content-copy-margin-bottom p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-color-label-label-default before:bg-components-label-color-oncolor-stroke-stroke-default bg-components-hero-homepage-color-bg">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold">
+                            Label
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mb-components-hero-homepage-spacing-small-content-title-margin-bottom md:mb-components-hero-homepage-spacing-large-content-title-margin-bottom">
+                      <h2 class="font-header-small-large leading-header-small-large text-header-small-large text-components-hero-homepage-color-header md:font-header-large-large md:leading-header-large-large md:text-header-large-large">
+                        Hero headline lorem ipsum dolor
+                      </h2>
+                    </div>
+                    <div class="font-bodySans-medium leading-bodySans-medium text-bodySans-medium md:font-bodySans-large md:leading-bodySans-large md:text-bodySans-large mb-components-hero-homepage-spacing-small-content-copy-margin-bottom text-components-hero-homepage-color-body md:mb-components-hero-homepage-spacing-large-content-copy-margin-bottom">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          It’s more than a bag! From mealtime to snack time to home organization, storage needs are never the same.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="field-HomepageHeroCTA flex-col flex gap-4 md:flex-row">
+                      <a aria-label="Call to action"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-white-default-bg border-components-button-color-filled-white-default-stroke border-3 fill-components-button-color-filled-white-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-small-button rounded-themes-radius-large-button text-components-button-color-filled-white-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-white-default-icon active:bg-components-button-color-filled-white-pressed-bg active:border-components-button-color-filled-white-pressed-stroke disabled:bg-components-button-color-filled-white-disabled-bg/components-button-color-filled-white-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-white-disabled-text/components-button-color-filled-white-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-white-disabled-icon/components-button-color-filled-white-disabled-icon focus:bg-components-button-color-filled-white-focus-bg focus:border-components-button-color-filled-white-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-white-focus-icon hover:bg-components-button-color-filled-white-hover-bg hover:border-components-button-color-filled-white-hover-stroke hover:text-components-button-color-filled-white-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-white-hover-icon"
+                         href="http://dart-dev-vanilla.vercel.app/"
+                         tabindex="-1"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Call to action
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="flex gap-6 md:px-components-hero-homepage-spacing-large-padding-x [&amp;+div]:mt-spacing-spacing-5 [&amp;+div]:md:mt-components-hero-homepage-spacing-large-content-margin-bottom">
+                <div class="align-start flex flex-col gap-spacing-spacing-3 justify-between">
+                  <button class="splide__toggle flex w-fit focus-visible:shadow-focus focus-visible:outline-0 rounded-full"
+                          type="button"
+                          aria-label="Start autoplay"
+                  >
+                    <span class="splide__toggle__pause fill-components-hero-homepage-color-play-pause"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M360-320h80v-320h-80v320Zm160 0h80v-320h-80v320ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z">
+                        </path>
+                      </svg>
+                    </span>
+                    <span class="splide__toggle__play fill-components-hero-homepage-color-play-pause"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="m380-300 280-180-280-180v360ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                  <ul class="splide__pagination flex gap-2 [&amp;_button]:from-components-pagination-on-color-accent-default [&amp;_button]:via-components-pagination-on-color-accent-default [&amp;_button]:to-components-pagination-on-color-bg splide__pagination--ltr"
+                      role="tablist"
+                      aria-label="Select a slide to show"
+                  >
+                    <li role="presentation"
+                        style="display: flex;"
+                    >
+                      <button class="w-9 h-1 bg-gradient-to-r via-[percentage:50%,50%] bg-[position:100%_0%] bg-[length:200%] aria-selected:bg-[position:0%_0%] aria-selected:transition-[background-position] aria-selected:duration-[4000ms] rounded-themes-radius-large-button gap-2 focus-visible:shadow-focus focus-visible:outline-0 is-active"
+                              type="button"
+                              role="tab"
+                              aria-controls="splide01-slide01"
+                              aria-label="Go to slide 1"
+                              aria-selected="true"
+                              tabindex="0"
+                      >
+                      </button>
+                    </li>
+                    <li role="presentation"
+                        style="display: flex;"
+                    >
+                      <button class="w-9 h-1 bg-gradient-to-r via-[percentage:50%,50%] bg-[position:100%_0%] bg-[length:200%] aria-selected:bg-[position:0%_0%] aria-selected:transition-[background-position] aria-selected:duration-[4000ms] rounded-themes-radius-large-button gap-2 focus-visible:shadow-focus focus-visible:outline-0"
+                              type="button"
+                              role="tab"
+                              aria-controls="splide01-slide02"
+                              aria-label="Go to slide 2"
+                              tabindex="0"
+                      >
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+                <div class="splide__arrows splide__arrows--ltr">
+                  <button class="splide__arrow splide__arrow--prev group w-[2.5rem] h-[2.5rem] border-[3px] rounded-themes-radius-large-button mr-2 focus:outline-none focus:ring items-center justify-center inline-flex focus-visible:shadow-focus focus-visible:outline-0 disabled:opacity-50 disabled:border-components-button-color-outline-white-disabled-stroke disabled:pointer-events-none border-components-button-color-outline-white-default-stroke hover:border-components-button-color-outline-white-hover-stroke hover:bg-components-button-color-outline-white-hover-bg active:bg-components-button-color-outline-white-focus-bg active:border-components-button-color-outline-white-focus-stroke focus:ring-components-button-color-outline-white-focus-outline"
+                          aria-label="Go to last slide"
+                          aria-controls="splide01-track"
+                  >
+                    <span class=" fill-components-button-color-outline-white-default-icon group-hover:fill-components-button-color-outline-white-hover-icon group-active:fill-components-button-color-outline-white-focus-icon"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                  <button class="splide__arrow splide__arrow--next group w-[2.5rem] h-[2.5rem] border-[3px] rounded-themes-radius-large-button mr-2 focus:outline-none focus:ring items-center justify-center inline-flex focus-visible:shadow-focus focus-visible:outline-0 disabled:opacity-50 disabled:border-components-button-color-outline-white-disabled-stroke disabled:pointer-events-none border-components-button-color-outline-white-default-stroke hover:border-components-button-color-outline-white-hover-stroke hover:bg-components-button-color-outline-white-hover-bg active:bg-components-button-color-outline-white-focus-bg active:border-components-button-color-outline-white-focus-stroke focus:ring-components-button-color-outline-white-focus-outline"
+                          aria-label="Next slide"
+                          aria-controls="splide01-track"
+                  >
+                    <span class=" fill-components-button-color-outline-white-default-icon group-hover:fill-components-button-color-outline-white-hover-icon group-active:fill-components-button-color-outline-white-focus-icon flex justify-center"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+              <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body order-1 md:px-components-hero-homepage-spacing-large-padding-x">
+                <div class="richtext-wrapper"
+                     data-component="helpers/a11y/richtecta11ywrapper"
+                >
+                  <div>
+                    *Legal disclaimer lorem ipsum dolor
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rhs-wrapper flex-1 order-1 md:order-2">
+            <div class="splide flex-1 order-1 h-full md:order-2 splide--fade splide--ltr is-active is-overflow is-initialized"
+                 data-component="authorable/carousel"
+                 id="splide02"
+                 role="region"
+                 aria-roledescription="carousel"
+            >
+              <div class="splide__track h-full md:rounded-r-components-hero-homepage-spacing-large-container-radius [&amp;>ul>li]:w-full [&amp;>ul>li]:h-full splide__track--fade splide__track--ltr"
+                   id="splide02-track"
+                   aria-live="polite"
+                   aria-atomic="true"
+                   style="padding-left: 0px; padding-right: 0px;"
+              >
+                <ul class="splide__list"
+                    id="splide02-list"
+                    role="presentation"
+                >
+                  <li class="splide__slide is-active is-visible"
+                      id="splide02-slide01"
+                      role="group"
+                      aria-roledescription="slide"
+                      aria-label="1 of 2"
+                      style="width: calc(100%); transform: translateX(0%);"
+                  >
+                    <div class="aspect-picture bg-cover bg-top h-full relative md:aspect-none md:bg-center">
+                      <img data-component="helpers/general/imagewrapper"
+                           alt="Hero-Image-Ziploc"
+                           fetchpriority="high"
+                           decoding="async"
+                           data-nimg="fill"
+                           sizes="100vw"
+                           srcset="https://placehold.co/1480x1110?text=Slide+1&amp;w=640&amp;q=75 640w, https://placehold.co/1480x1110?text=Slide+1&amp;w=750&amp;q=75 750w, https://placehold.co/1480x1110?text=Slide+1&amp;w=828&amp;q=75 828w, https://placehold.co/1480x1110?text=Slide+1&amp;w=1080&amp;q=75 1080w, https://placehold.co/1480x1110?text=Slide+1&amp;w=1200&amp;q=75 1200w, https://placehold.co/1480x1110?text=Slide+1&amp;w=1920&amp;q=75 1920w, https://placehold.co/1480x1110?text=Slide+1&amp;w=2048&amp;q=75 2048w, https://placehold.co/1480x1110?text=Slide+1&amp;w=3840&amp;q=75 3840w"
+                           src="https://placehold.co/1480x1110?text=Slide+1&amp;w=3840&amp;q=75"
+                           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+                      >
+                      <span aria-hidden="true"
+                            data-svg-url="/assets/Hero/Breakpoint=Small,Brand=Vanilla.svg"
+                            class="absolute bottom-0 w-full md:hidden"
+                      >
+                        <svg width="100%"
+                             height="100%"
+                             viewbox="0 0 375 44"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M0 44L0 0.284153L375 44L0 44Z"
+                                fill="#191B1C"
+                          >
+                          </path>
+                        </svg>
+                      </span>
+                      <span aria-hidden="true"
+                            data-svg-url="/assets/Hero/Breakpoint=Large,Brand=Vanilla.svg"
+                            class="absolute h-full hidden top-0 [&amp;>*]:h-full [&amp;>*]:w-auto md:block left-0"
+                      >
+                        <svg width="64"
+                             height="549"
+                             viewbox="0 0 64 549"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M0 0L64 0L0 549V0.498642Z"
+                                fill="#191B1C"
+                          >
+                          </path>
+                        </svg>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="splide__slide is-next"
+                      id="splide02-slide02"
+                      role="group"
+                      aria-roledescription="slide"
+                      aria-label="2 of 2"
+                      aria-hidden="true"
+                      style="width: calc(100%); transform: translateX(-100%);"
+                  >
+                    <div class="aspect-picture bg-cover bg-top h-full relative md:aspect-none md:bg-center">
+                      <img data-component="helpers/general/imagewrapper"
+                           alt="Hero-Image-Ziploc"
+                           fetchpriority="high"
+                           decoding="async"
+                           data-nimg="fill"
+                           sizes="100vw"
+                           srcset="https://placehold.co/1480x1110?text=Slide+2&amp;w=640&amp;q=75 640w, https://placehold.co/1480x1110?text=Slide+2&amp;w=750&amp;q=75 750w, https://placehold.co/1480x1110?text=Slide+2&amp;w=828&amp;q=75 828w, https://placehold.co/1480x1110?text=Slide+2&amp;w=1080&amp;q=75 1080w, https://placehold.co/1480x1110?text=Slide+2&amp;w=1200&amp;q=75 1200w, https://placehold.co/1480x1110?text=Slide+2&amp;w=1920&amp;q=75 1920w, https://placehold.co/1480x1110?text=Slide+2&amp;w=2048&amp;q=75 2048w, https://placehold.co/1480x1110?text=Slide+2&amp;w=3840&amp;q=75 3840w"
+                           src="https://placehold.co/1480x1110?text=Slide+2&amp;w=3840&amp;q=75"
+                           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+                      >
+                      <span aria-hidden="true"
+                            data-svg-url="/assets/Hero/Breakpoint=Small,Brand=Vanilla.svg"
+                            class="absolute bottom-0 w-full md:hidden"
+                      >
+                        <svg width="100%"
+                             height="100%"
+                             viewbox="0 0 375 44"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M0 44L0 0.284153L375 44L0 44Z"
+                                fill="#191B1C"
+                          >
+                          </path>
+                        </svg>
+                      </span>
+                      <span aria-hidden="true"
+                            data-svg-url="/assets/Hero/Breakpoint=Large,Brand=Vanilla.svg"
+                            class="absolute h-full hidden top-0 [&amp;>*]:h-full [&amp;>*]:w-auto md:block left-0"
+                      >
+                        <svg width="64"
+                             height="549"
+                             viewbox="0 0 64 549"
+                             fill="none"
+                             xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path d="M0 0L64 0L0 549V0.498642Z"
+                                fill="#191B1C"
+                          >
+                          </path>
+                        </svg>
+                      </span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

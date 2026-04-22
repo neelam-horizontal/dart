@@ -1,0 +1,213 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Cards/Generic Card Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-icon-card-listing-color-bg"
+         data-component="authorable/cards/genericcard"
+         id="generic-card"
+    >
+      <div class="container mx-auto">
+        <div class="relative py-components-article-card-listing-spacing-small-padding-y px-components-article-card-listing-spacing-small-padding-x lg:py-components-article-card-listing-spacing-large-padding-y lg:px-components-article-card-listing-spacing-large-padding-x"
+             data-component="authorable/general/genericcard"
+             data-testid="genericcard"
+        >
+          <div class="flex-col flex items-center justify-center">
+            <div class="flex flex-col items-center self-stretch">
+              <div class="flex justify-between mb-components-top-title-spacing-small-body-margin-bottom w-full sm:mb-components-top-title-spacing-large-body-margin-bottom flex-col md:flex-row">
+                <div class="flex flex-col mb-6 lg:mb-0">
+                  <h2 class="text-header-small-large font-header-large-large font-text-header-small-large leading-header-small-large mb-components-top-title-spacing-small-title-margin-bottom text-components-generic-card-listing-color-title sm:font-text-header-large-large sm:leading-header-large-large sm:mb-components-product-card-listing-spacing-large-title-margin-bottom sm:text-header-large-large">
+                    Home Image Card List
+                  </h2>
+                  <p class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-generic-card-listing-color-copy sm:font-bodySans-small sm:leading-bodySans-medium sm:text-bodySans-medium flex-1">
+                    Lorem Ipsum
+                  </p>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 gap-0 w-full sm:grid-cols-2 sm:gap-components-generic-card-listing-spacing-large-card-space-between md:grid-cols-3">
+                <div class="flex flex-col overflow-hidden rounded-themes-radius-large-image w-full">
+                  <div class="flex">
+                    <img data-component="helpers/general/imagewrapper"
+                         alt="Image_Card_822_617"
+                         loading="lazy"
+                         width="822"
+                         height="617"
+                         decoding="async"
+                         data-nimg="1"
+                         srcset="/fpo/components-authorable-GenericCard-image.png?w=828&amp;q=75 1x, /fpo/components-authorable-GenericCard-image.png?w=1920&amp;q=75 2x"
+                         src="/fpo/components-authorable-GenericCard-image.png?w=1920&amp;q=75"
+                         style="color: transparent;"
+                    >
+                  </div>
+                  <div class="bg-components-generic-card-color-content-bg flex flex-col h-full p-spacing-spacing-5">
+                    <p class="text-header-small-xSmall font-header-large-xSmall leading-header-small-xSmall mb-components-generic-card-spacing-large-title-margin-bottom text-components-generic-card-color-title sm:font-header-large-xSmall sm:leading-header-large-xSmall sm:text-header-large-xSmall flex-1">
+                      Headline lorem ipsum
+                    </p>
+                    <p class="text-header-small-xxSmall font-header-small-xxSmall leading-header-small-xxSmall line-clamp-2 text-components-generic-card-color-subtitle after:!mt-0 sm:font-header-small-xSmall sm:leading-header-small-xSmall sm:text-header-small-xSmall">
+                      Subheadline lorem ipsum dolor sit amet, consectetur adipiscing elit. Subheadline lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-4 text-components-generic-card-color-copy mb-components-top-title-spacing-large-title-margin-bottom mt-components-generic-card-spacing-large-title-margin-bottom text-bodySans-small pb-[4px] mb-[-4px]">
+                        Description lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      </div>
+                    </div>
+                    <div class="flex w-full [&amp;>*]:flex-1 gap-spacing-space-between-large-2 flex-wrap">
+                      <a aria-label="Button"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Button
+                          </span>
+                        </div>
+                      </a>
+                      <a aria-label="Button"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Button
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col overflow-hidden rounded-themes-radius-large-image w-full">
+                  <div class="flex">
+                    <img data-component="helpers/general/imagewrapper"
+                         alt="Image_Card_822_617"
+                         loading="lazy"
+                         width="822"
+                         height="617"
+                         decoding="async"
+                         data-nimg="1"
+                         srcset="/fpo/components-authorable-GenericCard-image.png?w=828&amp;q=75 1x, /fpo/components-authorable-GenericCard-image.png?w=1920&amp;q=75 2x"
+                         src="/fpo/components-authorable-GenericCard-image.png?w=1920&amp;q=75"
+                         style="color: transparent;"
+                    >
+                  </div>
+                  <div class="bg-components-generic-card-color-content-bg flex flex-col h-full p-spacing-spacing-5">
+                    <p class="text-header-small-xSmall font-header-large-xSmall leading-header-small-xSmall mb-components-generic-card-spacing-large-title-margin-bottom text-components-generic-card-color-title sm:font-header-large-xSmall sm:leading-header-large-xSmall sm:text-header-large-xSmall flex-1">
+                      Headline lorem ipsum 2
+                    </p>
+                    <p class="text-header-small-xxSmall font-header-small-xxSmall leading-header-small-xxSmall line-clamp-2 text-components-generic-card-color-subtitle after:!mt-0 sm:font-header-small-xSmall sm:leading-header-small-xSmall sm:text-header-small-xSmall">
+                      Subheadline lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-4 text-components-generic-card-color-copy mb-components-top-title-spacing-large-title-margin-bottom mt-components-generic-card-spacing-large-title-margin-bottom text-bodySans-small pb-[4px] mb-[-4px]">
+                        Description lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      </div>
+                    </div>
+                    <div class="flex w-full [&amp;>*]:flex-1 gap-spacing-space-between-large-2 flex-wrap">
+                      <a aria-label="Button"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Button
+                          </span>
+                        </div>
+                      </a>
+                      <a aria-label="Button"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Button
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col overflow-hidden rounded-themes-radius-large-image w-full">
+                  <div class="flex">
+                    <img data-component="helpers/general/imagewrapper"
+                         alt="Image_Card_822_617"
+                         loading="lazy"
+                         width="822"
+                         height="617"
+                         decoding="async"
+                         data-nimg="1"
+                         srcset="/fpo/components-authorable-GenericCard-image.png?w=828&amp;q=75 1x, /fpo/components-authorable-GenericCard-image.png?w=1920&amp;q=75 2x"
+                         src="/fpo/components-authorable-GenericCard-image.png?w=1920&amp;q=75"
+                         style="color: transparent;"
+                    >
+                  </div>
+                  <div class="bg-components-generic-card-color-content-bg flex flex-col h-full p-spacing-spacing-5">
+                    <p class="text-header-small-xSmall font-header-large-xSmall leading-header-small-xSmall mb-components-generic-card-spacing-large-title-margin-bottom text-components-generic-card-color-title sm:font-header-large-xSmall sm:leading-header-large-xSmall sm:text-header-large-xSmall flex-1">
+                      Headline lorem ipsum 2
+                    </p>
+                    <p class="text-header-small-xxSmall font-header-small-xxSmall leading-header-small-xxSmall line-clamp-2 text-components-generic-card-color-subtitle after:!mt-0 sm:font-header-small-xSmall sm:leading-header-small-xSmall sm:text-header-small-xSmall">
+                      Subheadline lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-4 text-components-generic-card-color-copy mb-components-top-title-spacing-large-title-margin-bottom mt-components-generic-card-spacing-large-title-margin-bottom text-bodySans-small pb-[4px] mb-[-4px]">
+                        Description lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      </div>
+                    </div>
+                    <div class="flex w-full [&amp;>*]:flex-1 gap-spacing-space-between-large-2 flex-wrap">
+                      <a aria-label="Button"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Button
+                          </span>
+                        </div>
+                      </a>
+                      <a aria-label="Button"
+                         class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                         href="/"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span>
+                            Button
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body self-start">
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div>
+                *Legal disclaimer lorem ipsum dolor
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,83 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/DartPromo Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-promo-color-brand-bg"
+         data-component="authorable/dartpromo"
+    >
+      <div class="container mx-auto">
+        <div class="flex gap-components-promo-spacing-small-content-space-between items-center justify-start relative left pt-components-promo-spacing-small-padding-image-top pb-components-promo-spacing-small-padding-y md:gap-components-promo-spacing-large-content-space-between md:py-components-promo-spacing-large-padding-y md:px-components-promo-spacing-large-padding-x md:flex-row flex-col-reverse bg-components-promo-color-brand-bg">
+          <div class="pt-components-promo-spacing-small-padding-content-y pr-components-promo-spacing-small-padding-content-x pb-components-promo-spacing-small-padding-content-y pl-components-promo-spacing-small-padding-content-x md:pt-components-promo-spacing-large-padding-content-y md:pr-components-promo-spacing-large-padding-content-x md:pb-components-promo-spacing-large-padding-content-y md:pl-components-promo-spacing-large-padding-content-x flex flex-col gap-components-promo-spacing-large-margin-y items-start justify-center flex-1 relative">
+            <div class="flex flex-col gap-components-promo-spacing-large-margin-y items-start justify-start self-stretch shrink-0 relative">
+              <div class="flex relative z-0"
+                   data-component="helpers/general/label"
+              >
+                <div class="[&amp;>div]:!mb-0 bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] [&amp;>div]:!mb-0 p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-color-label-label-default before:bg-components-label-color-oncolor-stroke-stroke-default active:bg-components-label-color-on-color-background-bg-pressed active:border-components-label-color-on-color-stroke-stroke-pressed active:text-components-label-color-on-color-label-label-pressed hover:bg-components-label-color-on-color-background-bg-hover hover:border-components-label-color-on-color-stroke-stroke-hover hover:text-components-label-color-on-color-label-label-hover bg-components-promo-color-brand-bg">
+                  <a title="Endurables™"
+                     class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                     aria-label="Endurables™"
+                     data-component="helpers/a11y/linkwrapper"
+                     href="/%23"
+                  >
+                    <div>
+                      Endurables™
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="flex flex-col gap-components-promo-spacing-large-title-margin-bottom justify-start self-stretch shrink-0 relative">
+                <div class="font-header-small-medium leading-header-small-medium relative self-stretch text-header-small-medium text-left md:font-header-large-medium md:leading-header-large-medium md:text-header-large-medium text-components-promo-color-brand-title">
+                  <h2>
+                    Meet the Endurables™
+                  </h2>
+                </div>
+                <div class="md:font-bodySans-medium md:leading-bodySans-medium font-bodySans-medium leading-bodySans-medium md:text-bodySans-medium text-bodySans-medium text-components-promo-color-brand-body">
+                  <div class="richtext-wrapper"
+                       data-component="helpers/a11y/richtecta11ywrapper"
+                  >
+                    <div>
+                      Freeze it. Bake it. Boil it. Microwave it. Ziploc® Endurables™ Large Silicone Pouches are designed to go directly from freezer, to oven, to table.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-row flex-wrap gap-components-promo-spacing-large-buttons-space-between items-start justify-start shrink-0 relative">
+              <a aria-label="Shop Endurables™"
+                 class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-components-button-color-outline-white-default-stroke border-3 fill-components-button-color-outline-white-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-white-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-white-default-icon active:bg-components-button-color-outline-white-pressed-bg active:border-components-button-color-outline-white-pressed-stroke active:text-components-button-color-outline-white-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-white-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-white-disabled-stroke/components-button-color-outline-white-disabled-stroke disabled:text-components-button-color-outline-white-disabled-text/components-button-color-outline-white-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-white-disabled-icon/components-button-color-outline-white-disabled-icon focus:bg-components-button-color-outline-white-focus-bg focus:border-components-button-color-outline-white-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-white-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-white-focus-icon hover:bg-components-button-color-outline-white-hover-bg hover:border-components-button-color-outline-white-hover-stroke hover:text-components-button-color-outline-white-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-white-hover-icon"
+                 href="http://dart-dev-vanilla.vercel.app/"
+                 title="Shop Endurables™"
+              >
+                <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                     data-component="helpers/general/button"
+                >
+                  <span>
+                    Shop Endurables™
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body">
+            </div>
+          </div>
+          <div class="flex flex-col gap-0 items-center justify-center flex-1 relative overflow-hidden [&amp;>div]:!w-full [&amp;>img]:rounded-tl-components-promo-spacing-small-image-radius-tl [&amp;>img]:rounded-tr-components-promo-spacing-small-image-radius-tr [&amp;>img]:rounded-bl-components-promo-spacing-small-image-radius-bl [&amp;>img]:rounded-br-components-promo-spacing-small-image-radius-br [&amp;>img]:md:rounded-tl-components-promo-spacing-large-image-radius-tl [&amp;>img]:md:rounded-tr-components-promo-spacing-large-image-radius-tr [&amp;>img]:md:rounded-bl-components-promo-spacing-large-image-radius-bl [&amp;>img]:md:rounded-br-components-promo-spacing-large-image-radius-br md:w-auto w-full px-components-promo-spacing-small-padding-x md:px-0 aspect-[4/3]">
+            <img data-component="helpers/general/imagewrapper"
+                 alt
+                 loading="lazy"
+                 width="756"
+                 height="426"
+                 decoding="async"
+                 data-nimg="1"
+                 sizes="100vw"
+                 srcset="/fpo/components-authorable-DartPromo.png?w=640&amp;q=75 640w, /fpo/components-authorable-DartPromo.png?w=750&amp;q=75 750w, /fpo/components-authorable-DartPromo.png?w=828&amp;q=75 828w, /fpo/components-authorable-DartPromo.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-DartPromo.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-DartPromo.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-DartPromo.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-DartPromo.png?w=3840&amp;q=75 3840w"
+                 src="/fpo/components-authorable-DartPromo.png?w=3840&amp;q=75"
+                 style="color: transparent; width: 100%; height: auto;"
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

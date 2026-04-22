@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Helpers/A11y/Link Wrapper Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <a target="_blank"
+       class="hover:underline"
+       aria-label="Link with new tab screen reader text"
+       data-component="helpers/a11y/linkwrapper"
+       href="https://www.horizontaldigital.com"
+    >
+      <div>
+        Link with new tab screen reader text
+      </div>
+      <span class="sr-only">
+        Only screen readers can access this text (Opens in a new tab)
+      </span>
+      <span>
+      </span>
+    </a>
+  </div>
+</div>
+`;

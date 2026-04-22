@@ -1,0 +1,78 @@
+trigger: none
+
+resources:
+  repositories:
+  - repository: Dart-dev
+    type: git
+    name: Dart
+    ref: 'refs/heads/develop'
+  - repository: Dart-uat
+    type: git
+    name: Dart
+    ref: 'refs/heads/uat'
+  - repository: Dart-prod
+    type: git
+    name: Dart
+    ref: 'refs/heads/prod'
+
+stages:
+- stage: Deploy_To_Development
+  variables:
+  - group: 'Release Pipeline Variables - Dev'
+  - name: sitecore_environment
+    value: development
+  jobs:
+  - deployment: DeployToDevelopment
+    displayName: "Deploy to Development - XMCloud"
+    environment: 'Development'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'    
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-dev'
+          - template: 'azure-pipeline-step-deploy-xmcloud.yml'
+#Deployment to UAT
+- stage: Deploy_To_UAT
+  variables:
+  - group: 'Release Pipeline Variables - UAT'
+  - name: sitecore_environment
+    value: uat
+  jobs:
+  - deployment: DeployToUAT
+    displayName: "Deploy to UAT - XMCloud"
+    environment: 'UAT'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'    
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-uat'
+          - template: 'azure-pipeline-step-deploy-xmcloud.yml'
+
+#Deployment to Prod
+- stage: Deploy_To_Prod
+  variables:
+  - group: 'Release Pipeline Variables - Prod'
+  - name: sitecore_environment
+    value: production
+  jobs:
+  - deployment: DeployToUAT
+    displayName: "Deploy to PROD - XMCloud"
+    environment: 'Production'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'    
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-prod'
+          - template: 'azure-pipeline-step-deploy-xmcloud.yml'

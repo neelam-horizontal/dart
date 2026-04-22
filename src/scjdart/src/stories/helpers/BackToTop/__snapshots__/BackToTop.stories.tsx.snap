@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Helpers/General/Back to Top Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bottom-4 fixed flex gap-4 group items-center space-between -order-1 z-40 hover:cursor-pointer md:bottom-6 right-4 md:right-6 block"
+         data-component="helpers/general/backtotop"
+    >
+      <a class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon bg-components-button-color-Filled-brand-hover-bg border-2 border-components-fab-color-border-default h-[40px] min-h-[initial] !px-components-button-spacing-compressed-default-padding-y !py-components-button-spacing-compressed-default-padding-y rounded-components-fab-spacing-border-radius w-[40px] hover:border-components-fab-color-border-default md:h-[48px] md:px-components-button-spacing-large-icon-only-padding-x md:py-components-button-spacing-large-icon-only-padding-y md:w-[48px]"
+         href="#back-to-top"
+      >
+        <span class="sr-only">
+          BacktoTop
+        </span>
+        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+             data-component="helpers/general/button"
+        >
+          <span data-component="helpers/general/googlematerialsymbol">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 height="24"
+                 viewbox="0 -960 960 960"
+                 width="24"
+            >
+              <path d="m296-345-56-56 240-240 240 240-56 56-184-184-184 184Z">
+              </path>
+            </svg>
+          </span>
+        </div>
+      </a>
+      <span class="bg-light-blue-200 bg-themes-background-color-dark duration-300 flex font-bodySans-small-semibold items-center justify-center leading-bodySans-small-semibold min-h-[35px] mt-0 order-first overflow-hidden py-spacing-padding-large-1 rounded text-bodySans-small-semibold text-themes-stroke-color-light transition-width w-0 whitespace-nowrap group-hover:px-spacing-padding-large-1 group-hover:w-auto md:mt-2">
+        BacktoTop
+      </span>
+    </div>
+  </div>
+</div>
+`;

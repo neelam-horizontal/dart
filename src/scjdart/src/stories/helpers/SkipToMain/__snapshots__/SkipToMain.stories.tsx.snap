@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Helpers/General/Skip to Main Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <a class="absolute bg-themes-background-color-black flex font-bodySans-medium items-center justify-center leading-bodySans-medium px-components-accessibility-bar-spacing-small-padding-x py-components-accessibility-bar-spacing-small-padding-y text-bodySans-medium text-white -top-full underline w-full focus:sticky focus:z-[9999] md:font-bodySans-xLarge-underline md:leading-bodySans-xLarge-underline md:px-components-accessibility-bar-spacing-large-padding-x md:py-components-accessibility-bar-spacing-large-padding-y md:text-bodySans-xLarge-underline"
+       data-component="helpers/SkipToMain"
+       id="skipToMain"
+       href="/#main"
+    >
+      SkipToMain
+    </a>
+  </div>
+</div>
+`;

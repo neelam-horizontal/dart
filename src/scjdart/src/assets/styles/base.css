@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Proxima Nova', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-sans;
+    @apply text-base leading-none;
+    @apply text-black leading-none;
+  }
+
+  /*
+    Hides Sitecore editor markup,
+    if you run the app in connected mode while the Sitecore cookies
+    are set to edit mode.
+  */
+  .scChromeData,
+  .scpm {
+    display: none !important;
+  }
+
+  /*
+    Styles for default JSS error components
+  */
+  .sc-jss-editing-error,
+  .sc-jss-placeholder-error {
+    background-color: #ffffe0;
+    padding: 1em;
+  }
+}
+
+@layer utilities {
+  @variants responsive {
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .no-scrollbar {
+      -ms-overflow-style: none; /* IE and Edge */
+      scrollbar-width: none; /* Firefox */
+    }
+  }
+}
+
+/* Below code has been added to manage transition of Hamburger icon into Close icon during it's click */
+
+/* stylelint-disable-next-line */
+.toggle-menu input[type='checkbox']:checked ~ .hamburger-lines .line1 {
+  transform: rotate(45deg) translate(5.5px, -8px);
+}
+
+/* stylelint-disable-next-line */
+.toggle-menu input[type='checkbox']:checked ~ .hamburger-lines .line2 {
+  opacity: 0;
+  transform: scaleY(0);
+}
+
+/* stylelint-disable-next-line */
+.toggle-menu input[type='checkbox']:checked ~ .hamburger-lines .line3 {
+  margin-bottom: -3px;
+  transform: rotate(-45deg) translate(8px, 6px);
+}
+
+/* Rich Text Editor */
+.rich-text {
+  @apply bg-components-content-list-color-bg leading-bodySans-medium text-components-content-list-color-body;
+}
+
+.rich-text *:before {
+  @apply bg-black;
+}
+
+.rich-text h1,
+.richtext-wrapper h1 {
+  @apply font-header-small-xxLarge leading-header-small-xxLarge text-header-small-xxLarge md:font-header-medium-xxLarge md:leading-header-medium-xxLarge md:text-header-medium-xxLarge lg:font-header-large-xxLarge lg:leading-header-large-xxLarge lg:text-header-large-xxLarge mb-spacing-spacing-5 text-components-content-list-color-title;
+}
+
+.rich-text h2,
+.richtext-wrapper h2 {
+  @apply font-header-small-xLarge leading-header-small-xLarge text-header-small-xLarge md:font-header-medium-xLarge md:leading-header-medium-xLarge md:text-header-medium-xLarge lg:font-header-large-xLarge lg:leading-header-large-xLarge lg:text-header-large-xLarge mb-spacing-spacing-5;
+}
+
+.rich-text h3,
+.richtext-wrapper h3 {
+  @apply font-header-small-large leading-header-small-large text-header-small-large md:font-header-medium-large md:leading-header-medium-large md:text-header-medium-large lg:font-header-large-large lg:leading-header-large-large lg:text-header-large-large mb-spacing-spacing-5;
+}
+
+.rich-text h4,
+.richtext-wrapper h4 {
+  @apply font-header-small-medium leading-header-small-medium text-header-small-medium md:font-header-medium-medium md:leading-header-medium-medium md:text-header-medium-medium lg:font-header-large-medium lg:leading-header-large-medium lg:text-header-large-medium mb-spacing-spacing-5;
+}
+
+.rich-text h5,
+.richtext-wrapper h5 {
+  @apply font-header-small-small leading-header-small-small text-header-small-small md:font-header-medium-small md:leading-header-medium-small md:text-header-medium-small lg:font-header-large-small lg:leading-header-large-small lg:text-header-large-small mb-spacing-spacing-5;
+}
+
+.rich-text h6,
+.richtext-wrapper h6 {
+  @apply font-header-small-xSmall leading-header-small-xSmall text-header-small-xSmall md:font-header-medium-xSmall md:leading-header-medium-xSmall md:text-header-medium-xSmall lg:font-header-large-xSmall lg:leading-header-large-xSmall lg:text-header-large-xSmall mb-spacing-spacing-5;
+}
+
+.rich-text p,
+.richtext-wrapper p {
+  @apply py-[16px];
+}
+
+.rich-text p:first-child,
+.richtext-wrapper p:first-child {
+  @apply pt-0;
+}
+
+.rich-text p:last-child,
+.richtext-wrapper p:last-child {
+  @apply pb-0;
+}
+
+/* stylelint-disable-next-line */
+.rich-text a sup,
+.richtext-wrapper a sup {
+  @apply leading-bodySans-medium;
+}
+
+.rich-text ul,
+.rich-text ol,
+.richtext-wrapper ul,
+.richtext-wrapper ol {
+  @apply my-2 list-outside ml-4;
+}
+
+.rich-text ul,
+.richtext-wrapper ul {
+  @apply list-disc;
+}
+
+.rich-text ol,
+.richtext-wrapper ol {
+  @apply list-decimal;
+}
+
+/* stylelint-disable-next-line */
+.rich-text ol ul,
+.richtext-wrapper ol ul {
+  @apply ml-4;
+}
+
+/* Anchor tag with animated hover effect */
+.rich-text a,
+.richtext-wrapper a {
+  @apply underline hover:text-components-hyperlink-color-dark-hover inline relative text-components-hyperlink-color-dark-default visited:text-components-hyperlink-color-dark-visited leading-none;
+}
+
+.rich-text a[target*='_blank'],
+.richtext-wrapper a[target*='_blank'] {
+  @apply after:h-4 after:ml-2 after:relative after:top-1 after:w-4;
+}
+
+/* stylelint-disable-next-line */
+.rich-text a svg,
+.richtext-wrapper a svg {
+  @apply fill-current h-4 ml-1 w-4 inline-block no-underline;
+}
+
+.rich-text img,
+.richtext-wrapper img {
+  @apply rounded-themes-radius-small-image md:rounded-themes-radius-large-image;
+}
+
+.yt-video {
+  @apply aspect-video rounded-themes-radius-small-image md:rounded-themes-radius-large-image w-full h-full max-w-[1200px] my-0 mx-auto;
+}
+
+#header {
+  @apply w-full fixed z-[99] top-0;
+}
+
+#header.sticky {
+  @apply w-full fixed top-0;
+}
+
+#header.visually-none {
+  @apply pointer-events-none opacity-0;
+}
+
+.editing-mode #header.sticky,
+.editing-mode #header {
+  @apply relative;
+}
+
+/* stylelint-disable-next-line */
+.product-information-wrapper .thumbnail-slider .splide__slide {
+  @apply border-2 border-solid rounded-themes-radius-large-image overflow-hidden border-transparent transition-all;
+}
+
+/* stylelint-disable-next-line */
+.product-information-wrapper .thumbnail-slider .is-active {
+  @apply border-2 border-solid rounded-themes-radius-large-image border-components-product-information-color-selected-stroke;
+}
+
+/* Evidon */
+
+.evidon-consent-link-image {
+  @apply inline-block;
+}
+
+/* Components inside accordion */
+
+/* stylelint-disable-next-line */
+div[data-testid='accordion'] div[data-testid='iconcard'] > div,
+div[data-testid='accordion'] .rich-text .container > div {
+  @apply pt-0;
+  @apply px-0;
+}
+
+/* Image Wrapper Snippet */
+
+/* stylelint-disable-next-line */
+.richtext-wrapper .img-wrapper-ce {
+  @apply flex mx-auto justify-center w-2/4;
+}

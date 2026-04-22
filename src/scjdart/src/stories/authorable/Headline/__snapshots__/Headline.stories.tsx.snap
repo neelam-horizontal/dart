@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Headline Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-heading-page-title-color-default-bg"
+         data-component="authorable/headline"
+    >
+      <div class="container mx-auto">
+        <div class="pt-components-heading-page-title-spacing-large-padding-y pr-components-heading-page-title-spacing-large-padding-x pb-components-heading-page-title-spacing-large-padding-y pl-components-heading-page-title-spacing-large-padding-x flex flex-col gap-2 items-start justify-start relative overflow-hidden">
+          <div class="w-full text-center">
+            <h2 class="font-header-small-large leading-header-small-large tracking-header-small-large text-header-small-medium sm:font-header-large-large sm:font-header-large-large sm:leading-header-large-large sm:tracking-header-large-large sm:text-header-large-large mb-components-heading-page-title-spacing-large-title-margin-bottom text-components-heading-page-title-color-default-title">
+              Headline Page Title Datasource
+            </h2>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-bodySans-medium leading-bodySans-medium tracking-bodySans-medium text-bodySans-medium sm:font-bodySans-large sm:font-bodySans-large sm:leading-bodySans-large sm:tracking-bodySans-large sm:text-bodySans-large text-components-heading-page-title-color-default-body">
+                Brief description text. 
+Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

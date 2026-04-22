@@ -1,0 +1,38 @@
+steps:
+- task: NodeTool@0
+  displayName: 'Perform Installing Node Tool'
+  inputs:
+    versionSpec: 18.17.0
+
+- powershell: |
+   npm i -g vercel
+
+  displayName: 'Perform Installing Vercel CLI'    
+
+# Build & Deploy StoryBook - Vercel
+- task: PowerShell@2
+  inputs:
+    targetType: 'inline'
+    script: |
+      Set-Location $(System.DefaultWorkingDirectory)\src\$(application)
+      $storybookDeployUrl = vercel --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN) -A .\vercel-storybook.json --prod --archive=tgz
+      echo "$storybookDeployUrl"
+#      echo "##vso[task.setvariable variable=storybookDeployUrl]$storybookDeployUrl"
+  displayName: 'Build & Deploy Vercel Storybook'
+
+## Setting Alias (Switching) for Vercel Storybook
+#- task: PowerShell@2
+#  inputs:
+#    targetType: 'inline'
+#    script: |
+#      vercel alias $(storybookDeployUrl) $(alias_url_storybook) --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN)
+#      echo "Vercel Aliasing Complete!"
+#  displayName: 'Setting Alias (Switching) Vercel Storybook'
+
+# Perform Health Check - Vercel App
+- task: PowerShell@2
+  displayName: 'Perform Health Check'
+  inputs:
+    targetType: filePath
+    filePath: './azure-pipelines/Perfromhealthcheck.ps1'
+    arguments: '-Url $(storybookurl)?x-vercel-protection-bypass=$(VERCEL_PROTECTION_BYPASS)'

@@ -1,0 +1,156 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Article Related Products Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-card-search-result-color-bg border-components-card-search-result-color-divider-line flex flex-col gap-spacing-spacing-5"
+         tabindex="-1"
+         data-component="authorable/articlerelatedproducts"
+    >
+      <h2 class="font-header-small-medium leading-header-small-medium text-header-small-medium sm:font-header-large-medium sm:text-header-large-medium sm:leading-header-large-medium text-components-product-card-color-title">
+      </h2>
+      <div>
+        <div class="bg-components-card-search-result-color-bg border-b border-components-card-search-result-color-divider-line flex gap-components-card-search-result-spacing-small-image-margin-right sm:gap-components-card-search-result-spacing-large-image-margin-right py-components-card-search-result-spacing-small-padding-y sm:py-components-card-search-result-spacing-large-padding-y">
+          <div class="flex-1 flex flex-col gap-components-card-search-result-spacing-large-eyebrow-margin-bottom">
+            <p class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-card-search-result-color-body">
+              Bags
+            </p>
+            <a class="font-header-small-xSmall text-header-small-xSmall leading-header-small-xSmall sm:font-header-large-xSmall sm:text-header-large-xSmall sm:leading-header-large-xSmall text-components-product-card-color-title hover:text-themes-text-color-brand1 hover:underline"
+               aria-label="Ziploc® Brand Freezer Two Gallon XL bags"
+               data-component="helpers/a11y/linkwrapper"
+               href="https://dart-dev-shared.vercel.app/Data/Product-Information/Ziploc/Bags/Freezer/Ziploc-Freezer-Two-Gallon-XL-bags"
+            >
+              <div>
+                Ziploc
+                <sup>
+                  ®
+                </sup>
+                Brand Freezer Two Gallon XL bags
+              </div>
+            </a>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-bodySans-medium leading-bodySans-medium text-bodySans-medium text-components-card-search-result-color-body sm:line-clamp-2 line-clamp-3 text-clip !pb-[2px] [&amp;_p]:p-0 [&amp;_p]:!pt-[3px] pb-[3px] mb-[-3px]">
+                <p>
+                  Description of Ziploc
+                  <sup>
+                    ®
+                  </sup>
+                  Brand Freezer Two Gallon XL bags
+                </p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <img data-component="helpers/general/imagewrapper"
+                 alt="Accordion"
+                 loading="lazy"
+                 width="540"
+                 height="405"
+                 decoding="async"
+                 data-nimg="1"
+                 class="rounded-themes-radius-large-image-card w-[96px] sm:w-[180px] h-auto"
+                 srcset="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540 1x, https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540 2x"
+                 src="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540"
+                 style="color: transparent;"
+            >
+          </div>
+        </div>
+        <div class="bg-components-card-search-result-color-bg border-b border-components-card-search-result-color-divider-line flex gap-components-card-search-result-spacing-small-image-margin-right sm:gap-components-card-search-result-spacing-large-image-margin-right py-components-card-search-result-spacing-small-padding-y sm:py-components-card-search-result-spacing-large-padding-y">
+          <div class="flex-1 flex flex-col gap-components-card-search-result-spacing-large-eyebrow-margin-bottom">
+            <p class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-card-search-result-color-body">
+              Bags
+            </p>
+            <a class="font-header-small-xSmall text-header-small-xSmall leading-header-small-xSmall sm:font-header-large-xSmall sm:text-header-large-xSmall sm:leading-header-large-xSmall text-components-product-card-color-title hover:text-themes-text-color-brand1 hover:underline"
+               aria-label="Ziploc® Brand Slider Freezer Gallon / Large Bags"
+               data-component="helpers/a11y/linkwrapper"
+               href="https://dart-dev-shared.vercel.app/Data/Product-Information/Ziploc/Bags/Slider/Ziploc-Slider-Freezer-Gallon-Large-Bags"
+            >
+              <div>
+                Ziploc
+                <sup>
+                  ®
+                </sup>
+                 Brand Slider Freezer Gallon / Large Bags
+              </div>
+            </a>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-bodySans-medium leading-bodySans-medium text-bodySans-medium text-components-card-search-result-color-body sm:line-clamp-2 line-clamp-3 text-clip !pb-[2px] [&amp;_p]:p-0 [&amp;_p]:!pt-[3px] pb-[3px] mb-[-3px]">
+                <p>
+                  Description field for Ziploc
+                  <sup>
+                    ®
+                  </sup>
+                  Brand Slider Freezer Gallon / Large Bags
+                </p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <img data-component="helpers/general/imagewrapper"
+                 alt="Accordion"
+                 loading="lazy"
+                 width="540"
+                 height="405"
+                 decoding="async"
+                 data-nimg="1"
+                 class="rounded-themes-radius-large-image-card w-[96px] sm:w-[180px] h-auto"
+                 srcset="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540 1x, https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540 2x"
+                 src="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540"
+                 style="color: transparent;"
+            >
+          </div>
+        </div>
+        <div class="bg-components-card-search-result-color-bg border-b border-components-card-search-result-color-divider-line flex gap-components-card-search-result-spacing-small-image-margin-right sm:gap-components-card-search-result-spacing-large-image-margin-right py-components-card-search-result-spacing-small-padding-y sm:py-components-card-search-result-spacing-large-padding-y">
+          <div class="flex-1 flex flex-col gap-components-card-search-result-spacing-large-eyebrow-margin-bottom">
+            <p class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-card-search-result-color-body">
+              Endurables™
+            </p>
+            <a class="font-header-small-xSmall text-header-small-xSmall leading-header-small-xSmall sm:font-header-large-xSmall sm:text-header-large-xSmall sm:leading-header-large-xSmall text-components-product-card-color-title hover:text-themes-text-color-brand1 hover:underline"
+               aria-label="Ziploc Endurables® Large Pouch"
+               data-component="helpers/a11y/linkwrapper"
+               href="https://dart-dev-shared.vercel.app/Data/Product-Information/Ziploc/Endurables/Pouches/Ziploc-Endurables-Large-Pouch"
+            >
+              <div>
+                Ziploc Endurables
+                <sup>
+                  ®
+                </sup>
+                 Large Pouch
+              </div>
+            </a>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-bodySans-medium leading-bodySans-medium text-bodySans-medium text-components-card-search-result-color-body sm:line-clamp-2 line-clamp-3 text-clip !pb-[2px] [&amp;_p]:p-0 [&amp;_p]:!pt-[3px] pb-[3px] mb-[-3px]">
+                Freeze it. Bake it. Boil it. Microwave it. Ziploc
+                <sup>
+                  ®
+                </sup>
+                Endurables™ Large Silicone Pouches are designed to go directly from freezer, to oven, to table. Made with durable and reusable platinum silicone, these half gallon Pouches can withstand extreme temperatures, up to 425°F. Oven-safe, they can be used to bake (up to 425°F), or sous vide along with protection in subzero temperatures.
+              </div>
+            </div>
+          </div>
+          <div>
+            <img data-component="helpers/general/imagewrapper"
+                 alt="Accordion"
+                 loading="lazy"
+                 width="540"
+                 height="405"
+                 decoding="async"
+                 data-nimg="1"
+                 class="rounded-themes-radius-large-image-card w-[96px] sm:w-[180px] h-auto"
+                 srcset="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540 1x, https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540 2x"
+                 src="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/accordion/media.jpg?h=405&amp;iar=0&amp;w=540"
+                 style="color: transparent;"
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

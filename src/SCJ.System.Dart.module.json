@@ -1,0 +1,143 @@
+{
+  "namespace": "System.Dart",
+  "references": ["Foundation.Dart", "Feature.Dart"],
+  "items": {
+    "includes": [
+      {
+        "name": "CoreDB-ContentEditor-JssJsonView",
+        "path": "/sitecore/content/Applications/Content Editor/Ribbons/Chunks/Publish/JSS JSON View",
+        "database": "core"
+      },
+      {
+        "name": "CoreDB-Html-Snippets",
+        "path": "/sitecore/system/Settings/Html Editor Profiles/Rich Text XA/Snippets",
+        "database": "core"
+      },
+      {
+        "name": "CoreDB-Html-Snippet-Button",
+        "path": "/sitecore/system/Settings/Html Editor Profiles/Rich Text XA/Toolbar 1/Insert Snippet",
+        "database": "core"
+      },
+      {
+        "name": "System-Languages",
+        "path": "/sitecore/system/Languages",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+
+      {
+        "name": "System-Modules-Dart",
+        "path": "/sitecore/system/Modules/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "System-Modules-LayoutService-RenderingContentsResolvers",
+        "path": "/sitecore/system/Modules/Layout Service/Rendering Contents Resolvers/Dart",
+        "database": "master",
+        "scope": "ItemAndDescendants"
+      },
+
+      {
+        "name": "System-Modules-Powershell-ScriptLibrary-Dart",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/Dart",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "System-Modules-Powershell-Create-Site-Roles",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/SXA/SXA - Security/Content Editor/Context Menu/Create Site Roles",
+        "scope": "singleItem"
+      },
+      {
+        "name": "System-Modules-Powershell-Create-Tenant-Roles",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/SXA/SXA - Security/Content Editor/Context Menu/Create Tenant Roles",
+        "scope": "singleItem"
+      },
+      {
+        "name": "System-Modules-Powershell-Set-TenantSecurity",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/SXA/SXA - Security/Functions/Set-TenantSecurity",
+        "scope": "singleItem"
+      },
+      {
+        "name": "System-Modules-Powershell-Set-SiteSecurity",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/SXA/SXA - Security/Functions/Set-SiteSecurity",
+        "scope": "singleItem"
+      },
+      {
+        "name": "System-Modules-Powershell-Create-Workflow",
+        "path": "/sitecore/system/Modules/PowerShell/Script Library/SXA/SXA - Multisite/Content Editor/Context Menu/Create Workflow",
+        "scope": "singleItem"
+      },
+
+      {
+        "name": "System-Roles-PublisherRole",
+        "path": "/sitecore/system/Settings/Foundation/Experience Accelerator/Security/Security Setup/Sitecore/Sitecore Client Publishing",
+        "scope": "singleItem"
+      },
+	  
+      {
+        "name": "System-Settings-Foundation-Dart",
+        "path": "/sitecore/system/Settings/Foundation/Dart",
+        "scope": "ItemAndDescendants"
+      },
+	  {
+        "name": "System-Settings-Foundation-SxaSecurity-Tenant",
+        "path": "/sitecore/system/Settings/Foundation/Experience Accelerator/Security/Security Setup/Tenant/Dart",
+        "scope": "ItemAndDescendants"
+      },
+	  {
+        "name": "System-Settings-Foundation-SxaSecurity-Site",
+        "path": "/sitecore/system/Settings/Foundation/Experience Accelerator/Security/Security Setup/Site",
+        "scope": "ItemAndDescendants"
+      },
+	  
+      {
+        "name": "System-Settings-Rules-Insert-Options-Dart",
+        "path": "/sitecore/system/Settings/Rules/Insert Options/Rules/Dart",
+        "scope": "ItemAndDescendants"
+      },
+	  
+      {
+        "name": "System-Services-APIKey",
+        "path": "/sitecore/system/Settings/Services/API Keys/DartAPIKey",
+        "scope": "singleItem",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "System-Services-LocalRenderingHost",
+        "path": "/sitecore/system/Settings/Services/Rendering Hosts/Local Rendering 3000",
+        "scope": "singleItem"
+      },
+
+      {
+        "name": "System-Validation-FieldRules",
+        "path": "/sitecore/system/Settings/Validation Rules/Field Rules/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  {
+        "name": "System-Validation-FieldRules-System-UniquePlaceholderKey",
+        "path": "/sitecore/system/Settings/Validation Rules/Field Rules/System/Unique Placeholder Key",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "System-Validation-GlobalRule",
+        "path": "/sitecore/system/Settings/Validation Rules/Global Rules",
+        "database": "master",
+        "scope": "SingleItem",
+        "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "System-Validation--Image",
+        "path": "/sitecore/system/Settings/Validation Rules/Field Types/Image",
+        "database": "master",
+        "scope": "SingleItem",
+        "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "System-Validation-RichText",
+        "path": "/sitecore/system/Settings/Validation Rules/Field Types/Rich Text",
+        "database": "master",
+        "scope": "SingleItem",
+        "allowedPushOperations": "CreateAndUpdate"
+      }
+    ]
+  }
+}

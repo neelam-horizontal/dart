@@ -1,0 +1,100 @@
+{
+  "namespace": "Security.Dart",
+  "references": ["Foundation.Dart", "Feature.Dart", "Project.Dart"],
+  "items": {
+    "includes": [
+	  {
+        "name": "Workflow-Autan",
+        "path": "/sitecore/system/Workflows/Autan",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  {
+        "name": "Workflow-AutanDefense",
+        "path": "/sitecore/system/Workflows/AutanDefense",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Workflow-Corporate",
+        "path": "/sitecore/system/Workflows/Corporate",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Workflow-Off",
+        "path": "/sitecore/system/Workflows/Off",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Workflow-OffDefense",
+        "path": "/sitecore/system/Workflows/OffDefense",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  {
+        "name": "Workflow-Shared",
+        "path": "/sitecore/system/Workflows/Shared",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  {
+        "name": "Workflow-Vanilla",
+        "path": "/sitecore/system/Workflows/Vanilla",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Workflow-Ziploc",
+        "path": "/sitecore/system/Workflows/Ziploc",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      }
+    ]
+  },
+  "roles": [
+    {
+      "domain": "sitecore",
+      "pattern": "Dart*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+    {
+      "domain": "sitecore",
+      "pattern": "^Site .*$",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+	{
+      "domain": "sitecore",
+      "pattern": "Autan*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+	{
+      "domain": "sitecore",
+      "pattern": "AutanDefense*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+    {
+      "domain": "sitecore",
+      "pattern": "Corporate*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+	{
+      "domain": "sitecore",
+      "pattern": "Off*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+	{
+      "domain": "sitecore",
+      "pattern": "OffDefense*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+	{
+      "domain": "sitecore",
+      "pattern": "Shared*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+    {
+      "domain": "sitecore",
+      "pattern": "Vanilla*",
+      "allowedPushOperations": "CreateAndUpdate"
+    },
+    {
+      "domain": "sitecore",
+      "pattern": "Ziploc*",
+      "allowedPushOperations": "CreateAndUpdate"
+    }
+  ]
+}

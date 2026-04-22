@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Article Callout Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="container mx-auto">
+      <div class="bg-components-tip-color-bg border-components-tip-color-stroke border-2 flex flex-col gap-spacing-spacing-5 py-spacing-spacing-6 px-spacing-spacing-5 rounded-themes-radius-large-tag"
+           data-component="authorable/articlecallout"
+      >
+        <h2 class="lg:font-header-large-xSmall lg:leading-header-large-xSmall lg:text-header-large-xSmall md:font-header-medium-xSmall md:leading-header-medium-xSmall md:text-header-medium-xSmall font-header-small-xSmall leading-header-small-xSmall text-header-small-xSmall text-components-tip-color-title">
+          Tips &amp; Hints
+        </h2>
+        <div class="richtext-wrapper"
+             data-component="helpers/a11y/richtecta11ywrapper"
+        >
+          <div class="md:font-bodySans-large md:leading-bodySans-large md:text-bodySans-large font-bodySans-small leading-bodySans-small text-bodySans-small text-components-tip-color-body">
+            Lorem ipsum dolor sit amet consectetur. Consequat at morbi nunc nec tortor nunc. Aliquet sed eget scelerisque nec. Adipiscing elementum cras arcu egestas. Senectus ut integer elementum elit in aliquet.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

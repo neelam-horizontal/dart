@@ -1,0 +1,11 @@
+.generated
+.next
+.vscode/*.*
+package.json
+package-lock.json
+coverage/storybook/*.*
+src/components/reference/graphql/GraphQL-ConnectedDemo.dynamic.graphql.d.ts
+src/lib/templates/*.ts
+src/temp/*.*
+src/theme/tokens.theme.js
+.next-container*

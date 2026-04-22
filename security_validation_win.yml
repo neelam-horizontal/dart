@@ -1,0 +1,29 @@
+# Security Pipeline Build yaml
+# Please DO NOT delete or modify
+# For any issues, create an SR for "XXXXXXXX"
+
+trigger: none
+
+pool:
+  name: 'SCJAgentWin'
+
+resources:
+  repositories:
+    - repository: templates
+      type: git
+      name: Security-Master-Templates/Security-Master-Templates
+      #name: POC20-SECURITY-MASTER/SECURITY-REPO
+      #endpoint: 'Read_SCJ-GIS'
+      endpoint: 'Read_SCJ-GIS'
+      #endpoint: 'Read_SCJ-POC-GIS-SYNOPSYS'
+      ref: refs/heads/master
+      #ref: refs/heads/irving-branch
+
+stages:
+  - stage: run_devsecops_job
+    displayName: Run DecSecOps Job
+    jobs:
+      - job: devsecops_job
+        displayName: DevSecOps Job
+        steps:
+          - template: sec-pipeline.yml@templates

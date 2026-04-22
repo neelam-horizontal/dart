@@ -1,0 +1,227 @@
+services:
+  # A Windows-based nodejs base image
+  nodejs:
+    image: ${REGISTRY}${COMPOSE_PROJECT_NAME}-nodejs:${VERSION:-latest}
+    build:
+      context: ./docker/build/nodejs
+      args:
+        PARENT_IMAGE: ${NODEJS_PARENT_IMAGE}
+        NODEJS_VERSION: ${NODEJS_VERSION}
+    deploy:
+      replicas: 0
+
+  editing:
+    image: ${REGISTRY}${COMPOSE_PROJECT_NAME}-editing:${VERSION:-latest}
+    mem_limit: 2048m
+    build:
+      context: ./docker/build/rendering
+      target: ${BUILD_CONFIGURATION}
+      args:
+        PARENT_IMAGE: ${REGISTRY}${COMPOSE_PROJECT_NAME}-nodejs:${VERSION:-latest}
+    volumes:
+      - .\src\scjdart:C:\app
+    environment:
+      SITECORE_API_KEY: "{39D75A0F-41DA-4034-9C6A-5031B44BBB69}"
+      SITECORE_API_HOST: "http://cm"
+      GRAPH_QL_ENDPOINT: "http://cm/sitecore/api/graph/edge"
+      DEFAULT_LANGUAGE: en
+      FETCH_WITH: GraphQL
+
+      NEXTJS_DIST_DIR: ".next-container-editing"
+      PUBLIC_URL: "https://${EDITING_HOST}"
+      DOCKER_PUBLIC_URL: "http://localhost:3000"
+      JSS_EDITING_SECRET: ${JSS_EDITING_SECRET}
+      DISABLE_SSG_FETCH: "1"
+      IS_PREVIEW_SITE: "1"
+      IS_EDITING_HOST: "true"
+      SITECORE_SEARCH_ENV: "prod"
+      SITECORE_SEARCH_CUSTOMER_KEY: "252197915-217460739"
+      SITECORE_SEARCH_API_KEY: "01-40ccdb83-0a31691421c74414063e70b60398c13b729c3c82"
+      SITECORE_Weather_Company_Search_API_Key: "8f00480b0d10478080480b0d10478025"
+      SITECORE_Weather_Company_Forecast_API_Key: "231c94cd0ee445ee9c94cd0ee465eeda"
+      SITECORE_RECAPTCHA_KEY: "6LcfASIfAAAAALNqN1qD479fFRpHn3Z8tyE1x6B5"
+      SITE_DOMAINS: |
+        [
+          {
+            "siteName":"Ziploc",
+            "defaultLocale":"en-US",
+            "domain":"ziploc.scjdart.localhost",
+            "previewDomain":"preview-ziploc.scjdart.localhost",
+            "locales":["en-US","es-US"]
+          },
+          {
+            "siteName":"Ziploc",
+            "defaultLocale":"en-CA",
+            "domain":"ziploc-ca.scjdart.localhost",
+            "previewDomain":"ziploc-ca.scjdart.localhost",
+            "locales":["en-CA","fr-CA"]
+          },
+          {
+            "siteName":"Ziploc",
+            "defaultLocale":"es-MX",
+            "domain":"ziploc-mx.scjdart.localhost",
+            "previewDomain":"ziploc-mx.scjdart.localhost",
+            "locales":["es-MX"]
+          },
+          {
+            "siteName":"Vanilla",
+            "defaultLocale":"en",
+            "domain":"vanilla.scjdart.localhost",
+            "previewDomain":"vanilla.scjdart.localhost",
+            "locales":["en"]
+          }
+        ]
+    depends_on:
+      - cm
+      - nodejs
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.editing-secure.entrypoints=websecure"
+      - >
+        traefik.http.routers.editing-secure.rule=
+        Host(`${EDITING_HOST}`)
+        || Host(`${PREVIEW_HOST_ZIPLOC}`)
+      - "traefik.http.routers.editing-secure.tls=true"
+
+  rendering:
+    image: ${REGISTRY}${COMPOSE_PROJECT_NAME}-rendering:${VERSION:-latest}
+    mem_limit: 2048m
+    build:
+      context: ./docker/build/rendering
+      target: ${BUILD_CONFIGURATION}
+      args:
+        PARENT_IMAGE: ${REGISTRY}${COMPOSE_PROJECT_NAME}-nodejs:${VERSION:-latest}
+    volumes:
+      - .\src\scjdart:C:\app
+    environment:
+      SITECORE_API_KEY: "{39D75A0F-41DA-4034-9C6A-5031B44BBB69}"
+      SITECORE_API_HOST: "http://cm"
+      GRAPH_QL_ENDPOINT: "http://cm/sitecore/api/graph/edge"
+      DEFAULT_LANGUAGE: en
+      FETCH_WITH: GraphQL
+
+      NEXTJS_DIST_DIR: ".next-container-rendering"
+      # This is intentionally pointing to Editing Host, to ensure that it isn't
+      # pointing to any particular theme, so we can know that the theming is working correctly.
+      PUBLIC_URL: "https://${EDITING_HOST}"
+      DOCKER_PUBLIC_URL: "http://localhost:3000"
+      JSS_EDITING_SECRET: ${JSS_EDITING_SECRET}
+      DISABLE_SSG_FETCH: ""
+      IS_EDITING_HOST: "false"
+      IS_PREVIEW_SITE: ""
+      SITECORE_SEARCH_ENV: "prod"
+      SITECORE_SEARCH_CUSTOMER_KEY: "252197915-217460739"
+      SITECORE_SEARCH_API_KEY: "01-40ccdb83-0a31691421c74414063e70b60398c13b729c3c82"
+      SITES: |
+        [
+          {
+            "name":"Vanilla",
+            "hostName": "${RENDERING_HOST_VANILLA}",
+            "targetHostName": "${RENDERING_HOST_VANILLA}",
+            "language": "en" 
+          }, 
+          {
+            "name": "Ziploc", 
+            "hostName": "${RENDERING_HOST_ZIPLOC}",
+            "targetHostName": "${RENDERING_HOST_ZIPLOC}",
+            "language": "en"
+          }
+        ]
+      SITE_DOMAINS: |
+        [
+          {
+            "siteName":"Ziploc",
+            "defaultLocale":"en-US",
+            "domain":"ziploc.scjdart.localhost",
+            "previewDomain":"preview-ziploc.scjdart.localhost",
+            "locales":["en-US","es-US"]
+          },
+          {
+            "siteName":"Ziploc",
+            "defaultLocale":"en-CA",
+            "domain":"ziploc-ca.scjdart.localhost",
+            "previewDomain":"ziploc-ca.scjdart.localhost",
+            "locales":["en-CA","fr-CA"]
+          },
+          {
+            "siteName":"Ziploc",
+            "defaultLocale":"es-MX",
+            "domain":"ziploc-mx.scjdart.localhost",
+            "previewDomain":"ziploc-mx.scjdart.localhost",
+            "locales":["es-MX"]
+          },
+          {
+            "siteName":"Vanilla",
+            "defaultLocale":"en",
+            "domain":"vanilla.scjdart.localhost",
+            "previewDomain":"vanilla.scjdart.localhost",
+            "locales":["en"]
+          }
+        ]
+
+    depends_on:
+      - cm
+      - nodejs
+      - editing
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.rendering-secure.entrypoints=websecure"
+      - >
+        traefik.http.routers.rendering-secure.rule=
+        Host(`${RENDERING_HOST_VANILLA}`)
+        || Host(`${RENDERING_HOST_ZIPLOC}`)
+        || Host(`${RENDERING_HOST_ZIPLOC_CA}`)
+        || Host(`${RENDERING_HOST_ZIPLOC_MX}`)
+      - "traefik.http.routers.rendering-secure.tls=true"
+
+  # Mount the Traefik configuration and certs.
+  traefik:
+    volumes:
+      - ./docker/traefik:C:/etc/traefik
+    depends_on:
+      - rendering
+
+  # Mount our SQL data folder and use our custom image with the Headless Services (JSS)
+  # module data added. See Dockerfile for details.
+  mssql:
+    volumes:
+      - type: bind
+        source: .\docker\data\sql
+        target: c:\data
+
+  # Mount our Solr data folder and use our retagged Solr image.
+  # Some modules (like SXA) also require additions to the Solr image.
+  solr:
+    volumes:
+      - type: bind
+        source: .\docker\data\solr
+        target: c:\data
+
+  # Use our custom CM image with added modules and solution code.
+  # Folders are mounted below for code deployment and log output. See Dockerfile for details.
+  # Configure for a mounted license file instead of using SITECORE_LICENSE.
+  cm:
+    image: ${REGISTRY}${COMPOSE_PROJECT_NAME}-xmcloud-cm:${VERSION:-latest}
+    mem_limit: 4096m
+    build:
+      context: ./docker/build/cm
+      args:
+        PARENT_IMAGE: ${SITECORE_DOCKER_REGISTRY}sitecore-xmcloud-cm:${SITECORE_VERSION}
+        TOOLS_IMAGE: ${TOOLS_IMAGE}
+    volumes:
+      - ${LOCAL_DEPLOY_PATH}\platform:C:\deploy
+      - ${LOCAL_DATA_PATH}\cm:C:\inetpub\wwwroot\App_Data\logs
+      - ${HOST_LICENSE_FOLDER}:c:\license
+    environment:
+      SITECORE_LICENSE_LOCATION: c:\license\license.xml
+      RENDERING_HOST_INTERNAL_URI: "http://rendering:3000"
+      JSS_DEPLOYMENT_SECRET_xmcloudpreview: ${JSS_DEPLOYMENT_SECRET_xmcloudpreview}
+      SITECORE_JSS_EDITING_SECRET: ${JSS_EDITING_SECRET}
+      SITECORE_EDITING_HOST_PUBLIC_HOST: "${RENDERING_HOST}"
+      SITECORE_Pages_Client_Host: ${SITECORE_Pages_Client_Host}
+      SITECORE_Pages_CORS_Allowed_Origins: ${SITECORE_Pages_CORS_Allowed_Origins}
+      SITECORE_GRAPHQL_CORS: ${SITECORE_GRAPHQL_CORS}
+      ## Development Environment Optimizations
+      SITECORE_DEVELOPMENT_PATCHES: DevEnvOn,CustomErrorsOff,DebugOn,DiagnosticsOff,InitMessagesOff
+      Sitecore_AppSettings_exmEnabled:define: "no" # remove to turn on EXM
+    entrypoint: powershell -Command "& C:/tools/entrypoints/iis/Development.ps1"

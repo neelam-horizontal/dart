@@ -1,0 +1,428 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Accordion Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-accordion-color-section-section-bg"
+         data-component="authorable/accordion"
+         tabindex="-1"
+    >
+      <div class="container mx-auto">
+        <div data-component="authorable/general/accordion"
+             data-testid="accordion"
+             class="flex radius-themes-radius-large-general md:py-spacing-spacing-padding-large-7 md:px-spacing-spacing-margin-large-5 py-components-accordion-spacing-small-padding-y px-components-accordion-spacing-small-padding-x"
+        >
+          <div class="mx-auto w-full md:max-w-components-accordion-spacing-large-max-width">
+            <div class="flex flex-col">
+              <div class="md:flex md:items-center md:gap-x-components-top-title-spacing-large-body-margin-right md:mb-spacing-spacing-margin-large-5 mb-components-accordion-spacing-small-section-copy-margin-bottom">
+                <div class="flex-1 mb-components-top-title-spacing-small-body-margin-bottom md:mb-0">
+                  <div class="font-header-small-small leading-header-small-small text-header-small-small text-components-accordion-color-title md:font-header-large-small md:leading-leading-header-large-small md:text-header-large-small mb-spacing-spacing-5">
+                    <h2>
+                      Home Page Accordion
+                    </h2>
+                  </div>
+                  <div class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-accordion-color-body md:leading-bodySans-medium md:font-bodySans-medium md:text-bodySans-medium">
+                    <p>
+                      Placeholder text. Voluptatem officiis quibusdam quibusdam eos culpa rem ea occaecati est.
+                    </p>
+                  </div>
+                </div>
+                <a aria-label="Our Story"
+                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                   href="/en-us/our-story"
+                   title
+                >
+                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                       data-component="helpers/general/button"
+                  >
+                    <span>
+                      Our Story
+                    </span>
+                  </div>
+                </a>
+              </div>
+              <div class="hover:cursor-pointer bg-components-accordion-color-item-item-bg border-solid border-components-accordion-color-item-divider flex flex-col border-t-2 border-b-2 mb-components-accordion-spacing-small-item-item-space-between rounded-themes-radius-small-item px-components-accordion-spacing-small-item-padding-x last:mb-0 md:mb-components-accordion-spacing-large-item-item-space-between md:px-components-accordion-spacing-large-item-padding-x md:rounded-components-accordion-spacing-large-item-item-radius"
+                   data-id="0"
+              >
+                <div class="align-stretch flex flex-1 flex-col justify-center flex-row">
+                  <button aria-label="Accordion 1"
+                          type="button"
+                          class="flex items-center justify-between leading-bodySans-large-semibold text-bodySans-large-semibold text-components-accordion-color-item-title-item-default py-components-accordion-spacing-small-item-padding-y md:py-components-accordion-spacing-large-item-padding-y text-left w-full flex-row text-left"
+                          aria-expanded="true"
+                  >
+                    <div class="font-bodySans-large-semibold text-bodySans-large-semibold leading-bodySans-large-semibold mr-spacing-spacing-margin-small-5 text-components-accordion-color-item-title-item-default w-full">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          Accordion 1
+                        </div>
+                      </div>
+                    </div>
+                    <span class="fill-components-accordion-color-item-icon-icon-default [&amp;_svg]:h-[32px] [&amp;_svg]:w-[32px]"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="m296-345-56-56 240-240 240 240-56 56-184-184-184 184Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+                <div id="accordion-panel-0-3283712f-0f4e-4a66-b469-f8d6154a1e20"
+                     aria-labelledby="accordion-panel-0-3283712f-0f4e-4a66-b469-f8d6154a1e20-label"
+                     aria-expanded="true"
+                     class="block"
+                >
+                  <div class="hover:cursor-auto font-bodySans-small leading-bodySans-small text-bodySans-small text-components-accordion-color-content-body md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium text-left md:py-spacing-spacing-padding-large-5 md:px-components-accordion-spacing-large-content-padding-x py-components-accordion-spacing-small-content-padding-y px-components-accordion-spacing-small-content-padding-x">
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          <strong>
+                            <br>
+                          </strong>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <p>
+                          &nbsp;
+                        </p>
+                        <p>
+                          Accusantium exercitationem iste aperiam ut harum ea reiciendis enim repellendus.
+                          <br>
+                          Minus error ipsam neque autem sunt facere.
+                          <br>
+                          Reprehenderit totam iusto aut dolores perspiciatis quaerat dignissimos.
+                          <br>
+                          Consectetur quos tempora architecto alias sit animi vero harum vel.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hover:cursor-pointer bg-components-accordion-color-item-item-bg border-solid border-components-accordion-color-item-divider flex flex-col border-t-2 border-b-2 mb-components-accordion-spacing-small-item-item-space-between rounded-themes-radius-small-item px-components-accordion-spacing-small-item-padding-x last:mb-0 md:mb-components-accordion-spacing-large-item-item-space-between md:px-components-accordion-spacing-large-item-padding-x md:rounded-components-accordion-spacing-large-item-item-radius"
+                   data-id="1"
+              >
+                <div class="align-stretch flex flex-1 flex-col justify-center flex-row">
+                  <button aria-label="Accordion 2"
+                          type="button"
+                          class="flex items-center justify-between leading-bodySans-large-semibold text-bodySans-large-semibold text-components-accordion-color-item-title-item-default py-components-accordion-spacing-small-item-padding-y md:py-components-accordion-spacing-large-item-padding-y text-left w-full flex-row text-left"
+                          aria-expanded="false"
+                  >
+                    <div class="font-bodySans-large-semibold text-bodySans-large-semibold leading-bodySans-large-semibold mr-spacing-spacing-margin-small-5 text-components-accordion-color-item-title-item-default w-full">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          Accordion 2
+                        </div>
+                      </div>
+                    </div>
+                    <span class="fill-components-accordion-color-item-icon-icon-default [&amp;_svg]:h-[32px] [&amp;_svg]:w-[32px]"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M480-345 240-585l56-56 184 184 184-184 56 56-240 240Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+                <div id="accordion-panel-1-8ebc358c-ebdb-4772-aa08-66ac4bb0057a"
+                     aria-labelledby="accordion-panel-1-8ebc358c-ebdb-4772-aa08-66ac4bb0057a-label"
+                     aria-expanded="false"
+                     class="hidden"
+                >
+                  <div class="hover:cursor-auto font-bodySans-small leading-bodySans-small text-bodySans-small text-components-accordion-color-content-body md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium text-left md:py-spacing-spacing-padding-large-5 md:px-components-accordion-spacing-large-content-padding-x py-components-accordion-spacing-small-content-padding-y px-components-accordion-spacing-small-content-padding-x">
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          &nbsp;
+                        </div>
+                      </div>
+                    </div>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          &nbsp;
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hover:cursor-pointer bg-components-accordion-color-item-item-bg border-solid border-components-accordion-color-item-divider flex flex-col border-t-2 border-b-2 mb-components-accordion-spacing-small-item-item-space-between rounded-themes-radius-small-item px-components-accordion-spacing-small-item-padding-x last:mb-0 md:mb-components-accordion-spacing-large-item-item-space-between md:px-components-accordion-spacing-large-item-padding-x md:rounded-components-accordion-spacing-large-item-item-radius"
+                   data-id="2"
+              >
+                <div class="align-stretch flex flex-1 flex-col justify-center flex-row">
+                  <button aria-label="Accordion 3"
+                          type="button"
+                          class="flex items-center justify-between leading-bodySans-large-semibold text-bodySans-large-semibold text-components-accordion-color-item-title-item-default py-components-accordion-spacing-small-item-padding-y md:py-components-accordion-spacing-large-item-padding-y text-left w-full flex-row text-left"
+                          aria-expanded="false"
+                  >
+                    <div class="font-bodySans-large-semibold text-bodySans-large-semibold leading-bodySans-large-semibold mr-spacing-spacing-margin-small-5 text-components-accordion-color-item-title-item-default w-full">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          Accordion 3
+                        </div>
+                      </div>
+                    </div>
+                    <span class="fill-components-accordion-color-item-icon-icon-default [&amp;_svg]:h-[32px] [&amp;_svg]:w-[32px]"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M480-345 240-585l56-56 184 184 184-184 56 56-240 240Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+                <div id="accordion-panel-2-f014887d-07db-4099-93cd-a49bf2004aa6"
+                     aria-labelledby="accordion-panel-2-f014887d-07db-4099-93cd-a49bf2004aa6-label"
+                     aria-expanded="false"
+                     class="hidden"
+                >
+                  <div class="hover:cursor-auto font-bodySans-small leading-bodySans-small text-bodySans-small text-components-accordion-color-content-body md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium text-left md:py-spacing-spacing-padding-large-5 md:px-components-accordion-spacing-large-content-padding-x py-components-accordion-spacing-small-content-padding-y px-components-accordion-spacing-small-content-padding-x">
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          &nbsp;
+                        </div>
+                      </div>
+                    </div>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          &nbsp;
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hover:cursor-pointer bg-components-accordion-color-item-item-bg border-solid border-components-accordion-color-item-divider flex flex-col border-t-2 border-b-2 mb-components-accordion-spacing-small-item-item-space-between rounded-themes-radius-small-item px-components-accordion-spacing-small-item-padding-x last:mb-0 md:mb-components-accordion-spacing-large-item-item-space-between md:px-components-accordion-spacing-large-item-padding-x md:rounded-components-accordion-spacing-large-item-item-radius"
+                   data-id="3"
+              >
+                <div class="align-stretch flex flex-1 flex-col justify-center flex-row">
+                  <button aria-label="Accordion 4"
+                          type="button"
+                          class="flex items-center justify-between leading-bodySans-large-semibold text-bodySans-large-semibold text-components-accordion-color-item-title-item-default py-components-accordion-spacing-small-item-padding-y md:py-components-accordion-spacing-large-item-padding-y text-left w-full flex-row text-left"
+                          aria-expanded="false"
+                  >
+                    <div class="font-bodySans-large-semibold text-bodySans-large-semibold leading-bodySans-large-semibold mr-spacing-spacing-margin-small-5 text-components-accordion-color-item-title-item-default w-full">
+                      <div class="richtext-wrapper"
+                           data-component="helpers/a11y/richtecta11ywrapper"
+                      >
+                        <div>
+                          Accordion 4
+                        </div>
+                      </div>
+                    </div>
+                    <span class="fill-components-accordion-color-item-icon-icon-default [&amp;_svg]:h-[32px] [&amp;_svg]:w-[32px]"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M480-345 240-585l56-56 184 184 184-184 56 56-240 240Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+                <div id="accordion-panel-3-65e29c12-1d52-46d4-8929-6def26f4f206"
+                     aria-labelledby="accordion-panel-3-65e29c12-1d52-46d4-8929-6def26f4f206-label"
+                     aria-expanded="false"
+                     class="hidden"
+                >
+                  <div class="hover:cursor-auto font-bodySans-small leading-bodySans-small text-bodySans-small text-components-accordion-color-content-body md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium text-left md:py-spacing-spacing-padding-large-5 md:px-components-accordion-spacing-large-content-padding-x py-components-accordion-spacing-small-content-padding-y px-components-accordion-spacing-small-content-padding-x">
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          &nbsp;
+                        </div>
+                      </div>
+                    </div>
+                    <div class="richtext-wrapper"
+                         data-component="helpers/a11y/richtecta11ywrapper"
+                    >
+                      <div>
+                        <p>
+                          <strong>
+                            Doloribus sunt velit consequatur et architecto beatae.
+                          </strong>
+                        </p>
+                        <p>
+                          Sapiente vel dolorum illum. Repudiandae adipisci perspiciatis perferendis aliquam est. Porro velit exercitationem minima delectus porro rerum sit incidunt. Possimus dolorum sed qui id dolorem unde ratione quasi et.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Doloribus aliquam non eum voluptatem possimus quidem voluptas provident. Necessitatibus ut animi inventore nihil. Blanditiis quidem saepe sapiente aut unde modi reiciendis est magnam. Sint ut sequi labore.
+                          <br>
+                          &nbsp;
+                          <br>
+                          Atque aut deleniti non quia consequatur ipsa voluptas. Cum qui aspernatur. Est architecto corporis veniam voluptatem. Alias tempore velit quaerat est possimus laudantium dignissimos itaque. Temporibus consectetur dolor voluptatum dignissimos mollitia neque laudantium aliquam consequatur.
+                        </p>
+                        <div>
+                          &nbsp;
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body pt-5">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

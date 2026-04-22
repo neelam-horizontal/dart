@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Helpers/General/Label Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="flex relative z-0"
+         data-component="helpers/general/label"
+    >
+      <div class=" bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-color-label-label-default before:bg-components-label-color-oncolor-stroke-stroke-default bg-[#191b1c]">
+        <div class="richtext-wrapper"
+             data-component="helpers/a11y/richtecta11ywrapper"
+        >
+          <div class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold">
+            Label
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Helpers/General/Label LinkLabel smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="flex relative z-0"
+         data-component="helpers/general/label"
+    >
+      <div class=" bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-[#ffffff]">
+        <a title="Go to all Labels"
+           class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+           aria-label="Label"
+           data-component="helpers/a11y/linkwrapper"
+           href="javascript:void(0)"
+        >
+          <div>
+            Label
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+`;

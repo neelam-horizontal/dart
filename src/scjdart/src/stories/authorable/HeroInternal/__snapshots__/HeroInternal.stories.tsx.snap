@@ -1,0 +1,97 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Heroes/Internal Hero Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="container max-w-none">
+      <div class="component-content flex flex-col h-full gap-components-hero-internal-spacing-small-button-margin-top justify-center min-h-components-hero-internal-spacing-small-min-height overflow-hidden px-components-accordion-spacing-small-padding-x py-components-hero-internal-spacing-small-padding-y relative md:pr-components-hero-internal-spacing-large-padding-right md:px-components-accordion-spacing-large-padding-x md:py-components-hero-internal-spacing-large-padding-y bg-components-hero-internal-color-accent-bg md:bg-components-hero-internal-color-default-bg"
+           data-component="authorable/heroes/internalhero"
+      >
+        <span aria-hidden="true"
+              data-svg-url="/assets/hero-internal/BG,Brand=Vanilla.svg"
+              class="absolute left-0 top-0 w-full h-full overflow-hidden hidden [&amp;>*]:h-full [&amp;>*]:top-0 [&amp;>*]:w-full [&amp;>*]:absolute hidden md:block"
+        >
+          <svg viewbox="0 0 1251 296"
+               fill="none"
+               xmlns="http://www.w3.org/2000/svg"
+               preserveaspectratio="none"
+          >
+            <path d="M0 2.90268e-08V296H882.616L1206.13 86.8128C1237.34 66.6348 1251.22 33.3931 1251 0.5C1251 0.5 167.502 -0.000139112 0 2.90268e-08Z"
+                  fill="#770BAD"
+            >
+            </path>
+          </svg>
+        </span>
+        <div class="field-heroInternalTitle flex flex-col gap-components-hero-internal-spacing-small-title-margin-bottom items-start relative text-components-hero-internal-color-default-title z-20">
+          <h2 class="font-header-small-large leading-header-small-large text-header-small-large md:font-header-large-large md:leading-header-large-large md:text-header-large-large">
+            Title
+          </h2>
+          <div class="richtext-wrapper"
+               data-component="helpers/a11y/richtecta11ywrapper"
+          >
+            <div class="font-bodySans-medium leading-bodySans-medium line-clamp-2 text-bodySans-large text-bodySans-medium text-components-hero-internal-color-default-body md:font-bodySans-large md:leading-bodySans-large md:line-clamp-none md:text-bodySans-large">
+              Brief description text. Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+            </div>
+          </div>
+          <a aria-label="Call to action"
+             class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-white-default-bg border-components-button-color-filled-white-default-stroke border-3 fill-components-button-color-filled-white-default gap-components-button-spacing-compressed-default-space-between min-h-10 py-components-button-spacing-compressed-default-padding-y px-components-button-spacing-compressed-default-padding-x rounded-themes-radius-small-button text-components-button-color-filled-white-default-text [&amp;>*]:gap-components-button-spacing-compressed-default-space-between [&amp;_svg]:fill-components-button-color-filled-white-default-icon active:bg-components-button-color-filled-white-pressed-bg active:border-components-button-color-filled-white-pressed-stroke disabled:bg-components-button-color-filled-white-disabled-bg/components-button-color-filled-white-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-white-disabled-text/components-button-color-filled-white-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-white-disabled-icon/components-button-color-filled-white-disabled-icon focus:bg-components-button-color-filled-white-focus-bg focus:border-components-button-color-filled-white-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-white-focus-icon hover:bg-components-button-color-filled-white-hover-bg hover:border-components-button-color-filled-white-hover-stroke hover:text-components-button-color-filled-white-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-white-hover-icon"
+             href="/products"
+          >
+            <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                 data-component="helpers/general/button"
+            >
+              <span>
+                Call to action
+              </span>
+            </div>
+          </a>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Authorable/Heroes/Internal Hero NoCta smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="container max-w-none">
+      <div class="component-content flex flex-col h-full gap-components-hero-internal-spacing-small-button-margin-top justify-center min-h-components-hero-internal-spacing-small-min-height overflow-hidden px-components-accordion-spacing-small-padding-x py-components-hero-internal-spacing-small-padding-y relative md:pr-components-hero-internal-spacing-large-padding-right md:px-components-accordion-spacing-large-padding-x md:py-components-hero-internal-spacing-large-padding-y bg-components-hero-internal-color-accent-bg md:bg-components-hero-internal-color-default-bg"
+           data-component="authorable/heroes/internalhero"
+      >
+        <span aria-hidden="true"
+              data-svg-url="/assets/hero-internal/BG,Brand=Vanilla.svg"
+              class="absolute left-0 top-0 w-full h-full overflow-hidden hidden [&amp;>*]:h-full [&amp;>*]:top-0 [&amp;>*]:w-full [&amp;>*]:absolute hidden md:block"
+        >
+          <svg viewbox="0 0 1251 296"
+               fill="none"
+               xmlns="http://www.w3.org/2000/svg"
+               preserveaspectratio="none"
+          >
+            <path d="M0 2.90268e-08V296H882.616L1206.13 86.8128C1237.34 66.6348 1251.22 33.3931 1251 0.5C1251 0.5 167.502 -0.000139112 0 2.90268e-08Z"
+                  fill="#770BAD"
+            >
+            </path>
+          </svg>
+        </span>
+        <div class="field-heroInternalTitle flex flex-col gap-components-hero-internal-spacing-small-title-margin-bottom items-start relative text-components-hero-internal-color-default-title z-20">
+          <h2 class="font-header-small-large leading-header-small-large text-header-small-large md:font-header-large-large md:leading-header-large-large md:text-header-large-large">
+            Title
+          </h2>
+          <div class="richtext-wrapper"
+               data-component="helpers/a11y/richtecta11ywrapper"
+          >
+            <div class="font-bodySans-medium leading-bodySans-medium line-clamp-2 text-bodySans-large text-bodySans-medium text-components-hero-internal-color-default-body md:font-bodySans-large md:leading-bodySans-large md:line-clamp-none md:text-bodySans-large">
+              Brief description text. Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+            </div>
+          </div>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

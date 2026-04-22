@@ -1,0 +1,549 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Cards/Article Card Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-article-card-listing-color-default-bg">
+      <div class="container mx-auto">
+        <div class="py-components-article-card-listing-spacing-small-padding-y px-components-article-card-listing-spacing-small-padding-x md:py-components-article-card-listing-spacing-large-padding-y md:px-components-article-card-listing-spacing-large-padding-x"
+             data-component="authorable/general/articlecard"
+             data-testid="articlecard"
+        >
+          <div class="flex flex-col gap-components-top-title-spacing-small-margin-bottom md:gap-components-top-title-spacing-large-margin-bottom">
+            <div class="w-full">
+              <div class="w-full flex flex-col md:flex-row justify-between md:gap-x-components-top-title-spacing-large-body-margin-right">
+                <div class="flex flex-col flex-1">
+                  <p class="font-header-small-large leading-header-small-large text-header-small-large text-components-article-card-listing-color-default-title md:font-header-large-large md:leading-header-large-large md:text-header-large-large md:mb-components-top-title-spacing-large-title-margin-bottom mb-components-top-title-spacing-small-title-margin-bottom">
+                    Article Card Listing
+                  </p>
+                  <p class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-article-card-listing-color-default-copy md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium mb-components-top-title-spacing-small-body-margin-bottom md:mb-0">
+                    Brief description text. Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+                  </p>
+                </div>
+                <div>
+                  <a aria-label="View All"
+                     class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                     href="/"
+                  >
+                    <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                         data-component="helpers/general/button"
+                    >
+                      <span>
+                        View All
+                      </span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="mt-components-top-title-spacing-small-body-margin-bottom md:mt-components-top-title-spacing-large-body-margin-bottom">
+                <span aria-hidden="true"
+                      data-svg-url="/assets/rule-lines/Breakpoint=Large,Brand=Vanilla.svg"
+                      class="[&amp;>*]:h-full [&amp;>*]:w-full fill-colors-accent-1-400"
+                >
+                  <svg width="1280"
+                       height="14"
+                       viewbox="0 0 1280 14"
+                       fill="none"
+                       xmlns="http://www.w3.org/2000/svg"
+                       xmlns:xlink="http://www.w3.org/1999/xlink"
+                  >
+                    <path d="M0 0H1280V14H0V0Z"
+                          fill="#770BAD"
+                    >
+                    </path>
+                    <path d="M0 0H1280V14H0V0Z"
+                          fill="url(#pattern0)"
+                          fill-opacity="0.2"
+                    >
+                    </path>
+                    <defs>
+                      <pattern id="pattern0"
+                               patterncontentunits="objectBoundingBox"
+                               width="0.025"
+                               height="2.28571"
+                      >
+                        <use xlink:href="#image0_2364_28949"
+                             transform="scale(0.000390625 0.0357143)"
+                        >
+                        </use>
+                      </pattern>
+                      <image id="image0_2364_28949"
+                             width="64"
+                             height="64"
+                             xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAONJREFUeF7t20EOhEAIRFG4/6F7DvEnYeFzryQIv6pBd2behOu9dPvsbog+k+NLgArQAqmJcw9iAAhSgZKB3IJkkAySQTJ4CiE+gA8oBeg0mH3Ai084P89HhqwEqIA209ICsQdjAeaZIgaAYKxBDMCAYy8fXwAIgiAIcoJpJEYGI4VjB3YrbC9gL2AvkCB43cM5PgZgAAZgQFnNZAhdGykQBEEQBEEQDBmgAm2glM/z+QUYisYUGoldO7kY32IEAzCg6RgIRgjFAsw+AgRBMNYgBmCAT2TCYfoPPz/HCqQCX1eBHzHnv7C7WhBSAAAAAElFTkSuQmCC"
+                      >
+                      </image>
+                    </defs>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="w-full [&amp;_li]:flex">
+              <div class="splide flex-1 flex-col flex max-lg:px-0 max-lg:py-0 order-2 lg:order-1 is-overflow is-initialized splide--slide splide--ltr splide--draggable is-active"
+                   data-component="authorable/carousel"
+                   id="splide01"
+                   role="region"
+                   aria-roledescription="carousel"
+              >
+                <div class="splide__track mb-components-product-card-listing-spacing-small-card-margin-bottom md:mb-components-product-card-listing-spacing-large-card-margin-bottom splide__track--slide splide__track--ltr splide__track--draggable"
+                     id="splide01-track"
+                     aria-live="polite"
+                     aria-atomic="true"
+                     style="padding-left: 0px; padding-right: 6.5%;"
+                >
+                  <ul class="splide__list"
+                      id="splide01-list"
+                      role="presentation"
+                      style="transform: translateX(0px);"
+                  >
+                    <li class="splide__slide is-active is-visible"
+                        id="splide01-slide01"
+                        role="group"
+                        aria-roledescription="slide"
+                        aria-label="1 of 4"
+                        style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                    >
+                      <div class="flex flex-wrap w-full rounded-themes-radius-large-card bg-components-article-card-color-bg gap-components-article-card-listing-spacing-large-card-space-between overflow-hidden"
+                           data-component="authorable/cards/articlecard"
+                      >
+                        <div class="w-full flex flex-col">
+                          <div class="px-components-article-card-spacing-small-padding-image-x pt-components-article-card-spacing-small-padding-image-y md:px-components-article-card-spacing-large-padding-image-x md:pt-components-article-card-spacing-large-padding-image-y">
+                            <img data-component="helpers/general/imagewrapper"
+                                 alt
+                                 loading="lazy"
+                                 width="756"
+                                 height="426"
+                                 decoding="async"
+                                 data-nimg="1"
+                                 class="w-full h-auto object-cover rounded-tl-components-article-card-spacing-large-image-radius-tl rounded-tr-components-article-card-spacing-large-image-radius-tr rounded-bl-components-article-card-spacing-large-image-radius-bl rounded-br-components-article-card-spacing-large-image-radius-br"
+                                 srcset="https://dummyimage.com/604x340/000/fff?w=828&amp;q=75 1x, https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75 2x"
+                                 src="https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75"
+                                 style="color: transparent;"
+                            >
+                          </div>
+                          <div class="h-full flex flex-col justify-between px-components-article-card-spacing-large-padding-content-x py-components-article-card-spacing-large-padding-content-y">
+                            <div>
+                              <div class="font-header-small-xSmall text-header-small-xSmall text-components-article-card-color-title leading-header-small-xSmall md:font-header-large-xSmall md:text-header-large-xSmall md:leading-header-large-xSmall mb-components-article-card-spacing-large-title-margin-bottom">
+                                <h2>
+                                  Headline lorem ipsum
+                                </h2>
+                              </div>
+                              <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-card-color-subtitle leading-bodySans-small-semibold md:font-bodySans-medium-semibold md:text-bodySans-medium-semibold md:leading-bodySans-medium-semibold mb-components-article-card-spacing-large-title-margin-bottom">
+                                <span>
+                                  Author Name 01/01/2023
+                                </span>
+                              </div>
+                              <div class="font-bodySans-small text-components-article-card-color-copy leading-bodySans-small line-clamp-4 mb-components-article-card-spacing-large-copy-margin-bottom">
+                                <div class="richtext-wrapper"
+                                     data-component="helpers/a11y/richtecta11ywrapper"
+                                >
+                                  <div>
+                                    Description lorem ipsumDescription lorem ipsumDescription lorem ipsumDescription lorem ipsumDescription lorem ipsumDescription lorem ipsumDescription lorem ipsumDescription lorem ipsumDescription lorem ipsum
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="flex flex-wrap [&amp;>*]:flex-1 gap-components-product-card-spacing-large-button-space-between justify-between">
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon w-full"
+                                   href="/"
+                                >
+                                  <span class="sr-only">
+                                    Headline lorem ipsum
+                                  </span>
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon w-full"
+                                   href="/"
+                                >
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="splide__slide is-visible is-next"
+                        id="splide01-slide02"
+                        role="group"
+                        aria-roledescription="slide"
+                        aria-label="2 of 4"
+                        style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                    >
+                      <div class="flex flex-wrap w-full rounded-themes-radius-large-card bg-components-article-card-color-bg gap-components-article-card-listing-spacing-large-card-space-between overflow-hidden"
+                           data-component="authorable/cards/articlecard"
+                      >
+                        <div class="w-full flex flex-col">
+                          <div class="px-components-article-card-spacing-small-padding-image-x pt-components-article-card-spacing-small-padding-image-y md:px-components-article-card-spacing-large-padding-image-x md:pt-components-article-card-spacing-large-padding-image-y">
+                            <img data-component="helpers/general/imagewrapper"
+                                 alt
+                                 loading="lazy"
+                                 width="756"
+                                 height="426"
+                                 decoding="async"
+                                 data-nimg="1"
+                                 class="w-full h-auto object-cover rounded-tl-components-article-card-spacing-large-image-radius-tl rounded-tr-components-article-card-spacing-large-image-radius-tr rounded-bl-components-article-card-spacing-large-image-radius-bl rounded-br-components-article-card-spacing-large-image-radius-br"
+                                 srcset="https://dummyimage.com/604x340/000/fff?w=828&amp;q=75 1x, https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75 2x"
+                                 src="https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75"
+                                 style="color: transparent;"
+                            >
+                          </div>
+                          <div class="h-full flex flex-col justify-between px-components-article-card-spacing-large-padding-content-x py-components-article-card-spacing-large-padding-content-y">
+                            <div>
+                              <div class="flex relative z-0"
+                                   data-component="helpers/general/label"
+                              >
+                                <div class="mb-components-article-hero-spacing-large-label-share-margin-bottom bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] mb-components-article-hero-spacing-large-label-share-margin-bottom p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-article-card-color-bg">
+                                  <a title
+                                     target
+                                     class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                     aria-label="Bags"
+                                     data-component="helpers/a11y/linkwrapper"
+                                     href="/products/bags-qa"
+                                  >
+                                    <div>
+                                      Bags
+                                    </div>
+                                  </a>
+                                </div>
+                              </div>
+                              <div class="font-header-small-xSmall text-header-small-xSmall text-components-article-card-color-title leading-header-small-xSmall md:font-header-large-xSmall md:text-header-large-xSmall md:leading-header-large-xSmall mb-components-article-card-spacing-large-title-margin-bottom">
+                                <h2>
+                                  Headline lorem ipsum
+                                </h2>
+                              </div>
+                              <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-card-color-subtitle leading-bodySans-small-semibold md:font-bodySans-medium-semibold md:text-bodySans-medium-semibold md:leading-bodySans-medium-semibold mb-components-article-card-spacing-large-title-margin-bottom">
+                                <span>
+                                  Author Name 01/01/2023
+                                </span>
+                              </div>
+                              <div class="font-bodySans-small text-components-article-card-color-copy leading-bodySans-small line-clamp-4 mb-components-article-card-spacing-large-copy-margin-bottom">
+                                <div class="richtext-wrapper"
+                                     data-component="helpers/a11y/richtecta11ywrapper"
+                                >
+                                  <div>
+                                    Headline lorem ipsum
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="flex flex-wrap [&amp;>*]:flex-1 gap-components-product-card-spacing-large-button-space-between justify-between">
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon w-full"
+                                   href="/"
+                                >
+                                  <span class="sr-only">
+                                    Headline lorem ipsum
+                                  </span>
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon w-full"
+                                   href="/"
+                                >
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="splide__slide is-visible"
+                        id="splide01-slide03"
+                        role="group"
+                        aria-roledescription="slide"
+                        aria-label="3 of 4"
+                        style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                    >
+                      <div class="flex flex-wrap w-full rounded-themes-radius-large-card bg-components-article-card-color-bg gap-components-article-card-listing-spacing-large-card-space-between overflow-hidden"
+                           data-component="authorable/cards/articlecard"
+                      >
+                        <div class="w-full flex flex-col">
+                          <div class="px-components-article-card-spacing-small-padding-image-x pt-components-article-card-spacing-small-padding-image-y md:px-components-article-card-spacing-large-padding-image-x md:pt-components-article-card-spacing-large-padding-image-y">
+                            <img data-component="helpers/general/imagewrapper"
+                                 alt
+                                 loading="lazy"
+                                 width="756"
+                                 height="426"
+                                 decoding="async"
+                                 data-nimg="1"
+                                 class="w-full h-auto object-cover rounded-tl-components-article-card-spacing-large-image-radius-tl rounded-tr-components-article-card-spacing-large-image-radius-tr rounded-bl-components-article-card-spacing-large-image-radius-bl rounded-br-components-article-card-spacing-large-image-radius-br"
+                                 srcset="https://dummyimage.com/604x340/000/fff?w=828&amp;q=75 1x, https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75 2x"
+                                 src="https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75"
+                                 style="color: transparent;"
+                            >
+                          </div>
+                          <div class="h-full flex flex-col justify-between px-components-article-card-spacing-large-padding-content-x py-components-article-card-spacing-large-padding-content-y">
+                            <div>
+                              <div class="flex relative z-0"
+                                   data-component="helpers/general/label"
+                              >
+                                <div class="mb-components-article-hero-spacing-large-label-share-margin-bottom bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] mb-components-article-hero-spacing-large-label-share-margin-bottom p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-article-card-color-bg">
+                                  <a title
+                                     target
+                                     class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                     aria-label="Bags"
+                                     data-component="helpers/a11y/linkwrapper"
+                                     href="/products/bags-qa"
+                                  >
+                                    <div>
+                                      Bags
+                                    </div>
+                                  </a>
+                                </div>
+                              </div>
+                              <div class="font-header-small-xSmall text-header-small-xSmall text-components-article-card-color-title leading-header-small-xSmall md:font-header-large-xSmall md:text-header-large-xSmall md:leading-header-large-xSmall mb-components-article-card-spacing-large-title-margin-bottom">
+                                <h2>
+                                  Headline lorem ipsum
+                                </h2>
+                              </div>
+                              <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-card-color-subtitle leading-bodySans-small-semibold md:font-bodySans-medium-semibold md:text-bodySans-medium-semibold md:leading-bodySans-medium-semibold mb-components-article-card-spacing-large-title-margin-bottom">
+                                <span>
+                                  Author Name 01/01/2023
+                                </span>
+                              </div>
+                              <div class="font-bodySans-small text-components-article-card-color-copy leading-bodySans-small line-clamp-4 mb-components-article-card-spacing-large-copy-margin-bottom">
+                                <div class="richtext-wrapper"
+                                     data-component="helpers/a11y/richtecta11ywrapper"
+                                >
+                                  <div>
+                                    Headline lorem ipsum
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="flex flex-wrap [&amp;>*]:flex-1 gap-components-product-card-spacing-large-button-space-between justify-between">
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon w-full"
+                                   href="/"
+                                >
+                                  <span class="sr-only">
+                                    Headline lorem ipsum
+                                  </span>
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon w-full"
+                                   href="/"
+                                >
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="splide__slide"
+                        id="splide01-slide04"
+                        role="group"
+                        aria-roledescription="slide"
+                        aria-label="4 of 4"
+                        aria-hidden="true"
+                        style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                    >
+                      <div class="flex flex-wrap w-full rounded-themes-radius-large-card bg-components-article-card-color-bg gap-components-article-card-listing-spacing-large-card-space-between overflow-hidden"
+                           data-component="authorable/cards/articlecard"
+                      >
+                        <div class="w-full flex flex-col">
+                          <div class="px-components-article-card-spacing-small-padding-image-x pt-components-article-card-spacing-small-padding-image-y md:px-components-article-card-spacing-large-padding-image-x md:pt-components-article-card-spacing-large-padding-image-y">
+                            <img data-component="helpers/general/imagewrapper"
+                                 alt
+                                 loading="lazy"
+                                 width="756"
+                                 height="426"
+                                 decoding="async"
+                                 data-nimg="1"
+                                 class="w-full h-auto object-cover rounded-tl-components-article-card-spacing-large-image-radius-tl rounded-tr-components-article-card-spacing-large-image-radius-tr rounded-bl-components-article-card-spacing-large-image-radius-bl rounded-br-components-article-card-spacing-large-image-radius-br"
+                                 srcset="https://dummyimage.com/604x340/000/fff?w=828&amp;q=75 1x, https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75 2x"
+                                 src="https://dummyimage.com/604x340/000/fff?w=1920&amp;q=75"
+                                 style="color: transparent;"
+                            >
+                          </div>
+                          <div class="h-full flex flex-col justify-between px-components-article-card-spacing-large-padding-content-x py-components-article-card-spacing-large-padding-content-y">
+                            <div>
+                              <div class="flex relative z-0"
+                                   data-component="helpers/general/label"
+                              >
+                                <div class="mb-components-article-hero-spacing-large-label-share-margin-bottom bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] mb-components-article-hero-spacing-large-label-share-margin-bottom p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-article-card-color-bg">
+                                  <a title
+                                     target
+                                     class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                     aria-label="Bags"
+                                     data-component="helpers/a11y/linkwrapper"
+                                     href="/products/bags-qa"
+                                     tabindex="-1"
+                                  >
+                                    <div>
+                                      Bags
+                                    </div>
+                                  </a>
+                                </div>
+                              </div>
+                              <div class="font-header-small-xSmall text-header-small-xSmall text-components-article-card-color-title leading-header-small-xSmall md:font-header-large-xSmall md:text-header-large-xSmall md:leading-header-large-xSmall mb-components-article-card-spacing-large-title-margin-bottom">
+                                <h2>
+                                  Headline lorem ipsum
+                                </h2>
+                              </div>
+                              <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-card-color-subtitle leading-bodySans-small-semibold md:font-bodySans-medium-semibold md:text-bodySans-medium-semibold md:leading-bodySans-medium-semibold mb-components-article-card-spacing-large-title-margin-bottom">
+                                <span>
+                                  Author Name 01/01/2023
+                                </span>
+                              </div>
+                              <div class="font-bodySans-small text-components-article-card-color-copy leading-bodySans-small line-clamp-4 mb-components-article-card-spacing-large-copy-margin-bottom">
+                                <div class="richtext-wrapper"
+                                     data-component="helpers/a11y/richtecta11ywrapper"
+                                >
+                                  <div>
+                                    Headline lorem ipsum
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="flex flex-wrap [&amp;>*]:flex-1 gap-components-product-card-spacing-large-button-space-between justify-between">
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon w-full"
+                                   href="/"
+                                   tabindex="-1"
+                                >
+                                  <span class="sr-only">
+                                    Headline lorem ipsum
+                                  </span>
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                              <div class="w-full">
+                                <a aria-label="Button"
+                                   class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon w-full"
+                                   href="/"
+                                   tabindex="-1"
+                                >
+                                  <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                       data-component="helpers/general/button"
+                                  >
+                                    <span>
+                                      Button
+                                    </span>
+                                  </div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="flex gap-6 md:px-components-hero-homepage-spacing-large-padding-x items-center justify-center md:justify-end">
+                  <div class="align-start flex flex-col gap-spacing-spacing-3 justify-between">
+                    <div class="progress-bar h-[4px] w-[160px] rounded-components-pagination-scrollbar-radius bg-components-pagination-on-white-bg">
+                      <div class="h-[4px] rounded-components-pagination-scrollbar-radius bg-components-pagination-on-white-accent-scroll"
+                           style="width: 33.3333%;"
+                      >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="splide__arrows splide__arrows--ltr">
+                    <button class="splide__arrow splide__arrow--prev group w-[2.5rem] h-[2.5rem] fill-components-button-color-outline-brand-default-stroke border-components-button-color-outline-brand-default-stroke disabled:border-components-button-color-outline-brand-disabled-stroke disabled:bg-transparent disabled:fill-components-button-color-outline-brand-disabled-stroke border-components-button-color-outline-white-outline-stroke border-[3px] rounded-themes-radius-large-button mr-2 hover:fill-components-button-color-outline-brand-hover-text hover:border-components-button-color-outline-brand-hover-bg hover:bg-components-button-color-outline-brand-hover-bg active:bg-components-button-color-outline-white-pressed-bg active:border-components-button-color-outline-white-pressed-stroke disabled:pointer-events-none items-center justify-center inline-flex disabled:opacity-50"
+                            disabled
+                            aria-label="Previous slide"
+                            aria-controls="splide01-track"
+                    >
+                      <span class="hover:fill-components-button-color-outline-brand-hover-text group-disabled:fill-components-button-color-outline-brand-disabled-stroke undefined"
+                            data-component="helpers/general/googlematerialsymbol"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             height="24"
+                             viewbox="0 -960 960 960"
+                             width="24"
+                        >
+                          <path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z">
+                          </path>
+                        </svg>
+                      </span>
+                    </button>
+                    <button class="splide__arrow splide__arrow--next group w-[2.5rem] h-[2.5rem] fill-components-button-color-outline-brand-default-stroke border-components-button-color-outline-brand-default-stroke disabled:border-components-button-color-outline-brand-disabled-stroke disabled:bg-transparent disabled:fill-components-button-color-outline-brand-disabled-stroke border-components-button-color-outline-white-outline-stroke border-[3px] rounded-themes-radius-large-button mr-2 hover:fill-components-button-color-outline-brand-hover-text hover:border-components-button-color-outline-brand-hover-bg hover:bg-components-button-color-outline-brand-hover-bg active:bg-components-button-color-outline-white-pressed-bg active:border-components-button-color-outline-white-pressed-stroke disabled:pointer-events-none items-center justify-center inline-flex disabled:opacity-50"
+                            aria-label="Next slide"
+                            aria-controls="splide01-track"
+                    >
+                      <span class="hover:fill-components-button-color-outline-brand-hover-text group-disabled:fill-components-button-color-outline-brand-disabled-stroke undefined flex justify-center"
+                            data-component="helpers/general/googlematerialsymbol"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             height="24"
+                             viewbox="0 -960 960 960"
+                             width="24"
+                        >
+                          <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                          </path>
+                        </svg>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body pt-spacing-spacing-5">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

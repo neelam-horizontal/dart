@@ -1,0 +1,147 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/MosquitoForcast/MosquitoForecastResult Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div data-component="authorable/mosquitoforecastpromo">
+      <div class="flex flex-col gap-4 items-center md:pt-spacing-padding-large-5 md:pb-components-contact-us-promo-spacing-large-padding-y md:px-components-contact-us-promo-spacing-large-padding-x flex"
+           id="forecastResultSection"
+      >
+        <img data-component="helpers/general/imagewrapper"
+             alt="Forecast Logo"
+             loading="lazy"
+             width="208"
+             height="118"
+             decoding="async"
+             data-nimg="1"
+             class="mx-auto"
+             srcset="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/off/dev/forecast/offcast-logo.png?h=118&amp;iar=0&amp;w=208 1x, https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/off/dev/forecast/offcast-logo.png?h=118&amp;iar=0&amp;w=208 2x"
+             src="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/off/dev/forecast/offcast-logo.png?h=118&amp;iar=0&amp;w=208"
+             style="color: transparent;"
+        >
+        <div class="flex-col flex gap-components-contact-us-promo-spacing-large-margin-y items-center justify-center max-w-full self-stretch">
+          <div class="w-full h-full pl-6 pr-6 md:pl-0 md:pr-0 md:justify-center items-start gap-spacing-space-between-large-2 inline-flex overflow-x-auto">
+          </div>
+        </div>
+        <div class="p-10">
+          <div class="font-header-small-medium leading-header-small-medium mb-10 text-center text-components-contact-us-promo-color-default-title text-header-small-medium">
+            <h2>
+              Get the mosquito forecast delivered to your inbox weekly
+            </h2>
+          </div>
+          <form class="flex-col flex gap-5 items-stretch md:items-start justify-center relative md:flex-row">
+            <div>
+              <input class="border min-h-components-text-field-input-min-height px-components-text-field-input-padding-x py-components-text-field-input-padding-y rounded-full w-full md:w-[280px] text-bodySans-medium font-bodySans-medium leading-bodySans-medium text-components-text-field-input-field-default focus:text-components-text-field-input-field-focused focus-within:border-2 focus-within:border-components-text-field-border-focused focus-within:outline-none focus-within:bg-components-text-field-bg-focused border-components-text-field-border-default focus-within:border-components-text-field-border-focused"
+                     placeholder="Email Address"
+                     type="text"
+              >
+              <p class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+              </p>
+            </div>
+            <button aria-label="Sign up now"
+                    class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+            >
+              <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                   data-component="helpers/general/button"
+              >
+                <span>
+                  Sign up now
+                </span>
+              </div>
+            </button>
+          </form>
+        </div>
+        <div class="flex-col flex gap-10 justify-center items-center max-w-[868px] pb-10 px-10 md:flex-row md:p-0">
+          <div>
+            <p class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+            </p>
+          </div>
+          <div>
+            <div class="flex gap-forms-checkbox-spacing-space-between items-start md:items-center mb-4">
+              <input class="bg-forms-checkbox-color-checkbox-default bg-gray-100 border-gray-300 border h-6 w-6 rounded-forms-checkbox-spacing-radius text-blue-600"
+                     id="default-checkbox"
+                     type="checkbox"
+              >
+              <label class="flex-1 font-bodySans-medium leading-bodySans-medium text-bodySans-medium text-components-contact-us-promo-color-default-title [&amp;_a]:font-bodySans-medium-underline [&amp;_a]:leading-bodySans-medium-underline [&amp;_a]:text-bodySans-medium-underline [&amp;_a]:text-components-hyperlink-color-dark-default [&amp;_a]:inline-block"
+                     for="default-checkbox"
+              >
+                <div>
+                  I would like to receive my local mosquito forecast and confirm that I am 18 years or older and have read the
+                </div>
+              </label>
+            </div>
+            <p class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-12 items-center justify-center p-spacing-padding-large-3 md:flex-row">
+          <div class="font-header-small-medium leading-header-small-medium text-header-small-medium text-themes-text-color-dark text-center">
+            <h2>
+              Share OFF!Cast Mosquito Forecast™
+            </h2>
+          </div>
+          <div class="flex gap-4">
+            <a title
+               target
+               class="bg-components-button-color-filled-brand-default-bg p-components-button-spacing-large-icon-only-padding-x rounded-themes-radius-large-button [&amp;_*]:!fill-components-button-color-filled-brand-default-icon [&amp;_svg]:!h-6 [&amp;_svg]:!w-6"
+               aria-label="Products"
+               data-component="helpers/a11y/linkwrapper"
+               href="/products"
+            >
+              <span aria-hidden="true"
+                    data-svg-url="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/shared/dart-icons/email.svg?h=40&amp;iar=0&amp;w=40"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     fill="none"
+                     height="40"
+                     viewbox="0 0 40 40"
+                     width="40"
+                >
+                  <g clip-path="url(#clip0_3701_158060)">
+                    <path d="M33.3333 6.66667H6.66666C4.83333 6.66667 3.34999 8.16667 3.34999 10L3.33333 30C3.33333 31.8333 4.83333 33.3333 6.66666 33.3333H33.3333C35.1667 33.3333 36.6667 31.8333 36.6667 30V10C36.6667 8.16667 35.1667 6.66667 33.3333 6.66667ZM33.3333 13.3333L20 21.6667L6.66666 13.3333V10L20 18.3333L33.3333 10V13.3333Z"
+                          fill="black"
+                    >
+                    </path>
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_3701_158060">
+                      <rect fill="white"
+                            height="40"
+                            width="40"
+                      >
+                      </rect>
+                    </clipPath>
+                  </defs>
+                </svg>
+              </span>
+            </a>
+            <a title
+               target
+               class="bg-components-button-color-filled-brand-default-bg p-components-button-spacing-large-icon-only-padding-x rounded-themes-radius-large-button [&amp;_*]:!fill-components-button-color-filled-brand-default-icon [&amp;_svg]:!h-6 [&amp;_svg]:!w-6"
+               aria-label="FAQs"
+               data-component="helpers/a11y/linkwrapper"
+               href="/faqs"
+            >
+              <span aria-hidden="true"
+                    data-svg-url="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/shared/dart-icons/twitter.svg?h=40&amp;iar=0&amp;w=40"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     fill="none"
+                     height="40"
+                     viewbox="0 0 40 40"
+                     width="40"
+                >
+                  <path d="M23.1749 17.4492L35.5853 3.33333H32.6449L21.864 15.5874L13.2597 3.33333H3.33333L16.3476 21.8653L3.33333 36.6667H6.2738L17.6517 23.7229L26.7403 36.6667H36.6667L23.1749 17.4492ZM19.1462 22.0279L17.8256 20.1814L7.33419 5.50249H11.8514L20.3207 17.3533L21.6358 19.1999L32.6434 34.6033H28.1263L19.1462 22.0279Z"
+                        fill="black"
+                  >
+                  </path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

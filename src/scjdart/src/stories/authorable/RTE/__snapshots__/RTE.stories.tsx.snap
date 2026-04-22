@@ -1,0 +1,158 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/RTE Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="component rich-text col-12"
+         data-component="authorable/rte"
+    >
+      <div class="container mx-auto">
+        <div class="py-spacing-spacing-7 px-spacing-spacing-4 md:px-spacing-spacing-2">
+          <div class="richtext-wrapper"
+               data-component="helpers/a11y/richtecta11ywrapper"
+          >
+            <div>
+              <h1>
+                Heading 1
+              </h1>
+              <h2>
+                Heading 2
+              </h2>
+              <h3>
+                Heading 3
+              </h3>
+              <h4>
+                Heading 4
+              </h4>
+              <h5>
+                Heading 5
+              </h5>
+              <h6>
+                Heading 6
+              </h6>
+              <p>
+                This is a paragraph of text with
+                <a href="https://www.example.com"
+                   target="_blank"
+                >
+                  an external link
+                  <svg xmlns="http://www.w3.org/2000/svg"
+                       height="24"
+                       viewbox="0 -960 960 960"
+                       width="24"
+                  >
+                    <path d="M120-120v-720h360v80H200v560h560v-280h80v360H120Zm268-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z">
+                    </path>
+                  </svg>
+                  <span class="sr-only">
+                    (Opens in a new tab)
+                  </span>
+                </a>
+                and
+                <a href="/internal-link">
+                  an internal link
+                </a>
+                .
+              </p>
+              <p>
+                Another paragraph with
+                <strong>
+                  bold
+                </strong>
+                and
+                <em>
+                  italic
+                </em>
+                text. Also, a
+                <a href="#anchor">
+                  link to an anchor
+                </a>
+                .
+              </p>
+              <ul>
+                <li>
+                  Unordered List Item 1
+                </li>
+                <li>
+                  Unordered List Item 2 with
+                  <a href="https://www.example.com"
+                     target="_blank"
+                  >
+                    external link
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         height="24"
+                         viewbox="0 -960 960 960"
+                         width="24"
+                    >
+                      <path d="M120-120v-720h360v80H200v560h560v-280h80v360H120Zm268-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z">
+                      </path>
+                    </svg>
+                    <span class="sr-only">
+                      (Opens in a new tab)
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <ol>
+                <li>
+                  Ordered List Item 1
+                </li>
+                <li>
+                  Ordered List Item 2
+                  <ul>
+                    <li>
+                      Nested Unordered Item 1
+                    </li>
+                    <li>
+                      Nested Unordered Item 2 with
+                      <a href="/internal-link">
+                        internal link
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  Ordered List Item 3
+                </li>
+              </ol>
+              <ul>
+                <li>
+                  Second Unordered List Item 1 with
+                  <a href="https://www.google.com"
+                     target="_blank"
+                  >
+                    external link
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         height="24"
+                         viewbox="0 -960 960 960"
+                         width="24"
+                    >
+                      <path d="M120-120v-720h360v80H200v560h560v-280h80v360H120Zm268-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z">
+                      </path>
+                    </svg>
+                    <span class="sr-only">
+                      (Opens in a new tab)
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  Second Unordered List Item 2
+                </li>
+                <li>
+                  Second Unordered List Item 3
+                </li>
+              </ul>
+              <img src="https://via.placeholder.com/150"
+                   alt="Placeholder Image"
+              >
+              <hr>
+            </div>
+          </div>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body pt-5">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

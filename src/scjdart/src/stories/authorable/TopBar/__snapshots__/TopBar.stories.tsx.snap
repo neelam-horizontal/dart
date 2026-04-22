@@ -1,0 +1,83 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Top Bar Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="top-bar flex md:flex-row flex-col md:py-components-banner-spacing-large-padding-y py-spacing-spacing-3 px-spacing-spacing-3 relative top-0 gap-components-banner-spacing-large-content-space-between md:items-center items-start justify-center z-10 bg-components-banner-color-bg-default"
+         data-component="authorable/topbar"
+    >
+      <div class="flex md:flex-row flex-col md:items-center items-start justify-center gap-components-banner-spacing-small-title-margin-bottom md:gap-0">
+        <div class="icon-titile-wrapper flex-row flex gap-components-banner-spacing-icon-margin-left items-center mr-components-banner-spacing-large-content-space-between">
+          <span aria-hidden="true"
+                data-svg-url="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/placeholder/placeholder-banner.svg?iar=0"
+                class="icon [&amp;_svg_*]:fill-components-banner-color-icon-default"
+          >
+            <svg width="24"
+                 height="24"
+                 viewbox="0 0 24 24"
+                 fill="none"
+                 xmlns="http://www.w3.org/2000/svg"
+            >
+              <g id="Icon / Placeholder"
+                 clip-path="url(#clip0_12779_9950)"
+              >
+                <circle id="Vector"
+                        cx="20"
+                        cy="20"
+                        r="16"
+                        fill="#66181C"
+                >
+                </circle>
+              </g>
+              <defs>
+                <clipPath id="clip0_12779_9950">
+                  <rect width="24"
+                        height="24"
+                        fill="white"
+                  >
+                  </rect>
+                </clipPath>
+              </defs>
+            </svg>
+          </span>
+          <h2 class="font-bodySans-small-semibold leading-bodySans-small-semibold text-bodySans-small-semibold md:bodySans-medium-semibold md:leading-bodySans-medium-semibold md:text-bodySans-medium-semibold text-components-banner-color-title-default">
+            Title ipsum dolor.
+          </h2>
+        </div>
+        <div class="richtext-wrapper"
+             data-component="helpers/a11y/richtecta11ywrapper"
+        >
+          <div class="font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium text-components-banner-color-title-default">
+            Body lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum.
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col-reverse gap-components-promo-spacing-large-buttons-space-between md:items-center">
+        <a aria-label="Button"
+           class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-tonal-default-stroke fill-components-button-color-outline-tonal-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-tonal-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-tonal-default-icon active:bg-components-button-color-outline-tonal-pressed-bg active:border-components-button-color-outline-tonal-pressed-stroke active:text-components-button-color-outline-tonal-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-tonal-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-tonal-disabled-stroke/components-button-color-outline-tonal-disabled-stroke disabled:text-components-button-color-outline-tonal-disabled-text/components-button-color-outline-tonal-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-tonal-disabled-icon/components-button-color-outline-tonal-disabled-icon focus:bg-components-button-color-outline-tonal-focus-bg focus:border-components-button-color-outline-tonal-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-tonal-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-tonal-focus-icon hover:bg-components-button-color-outline-tonal-hover-bg hover:border-components-button-color-outline-tonal-hover-stroke hover:text-components-button-color-outline-tonal-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-tonal-hover-icon !py-components-button-spacing-compressed-default-padding-y !px-components-button-spacing-compressed-default-padding-x"
+           href="/"
+           title
+        >
+          <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+               data-component="helpers/general/button"
+          >
+            <span>
+              Button
+            </span>
+            <span data-component="helpers/general/googlematerialsymbol">
+              <svg xmlns="http://www.w3.org/2000/svg"
+                   height="24"
+                   viewbox="0 -960 960 960"
+                   width="24"
+              >
+                <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                </path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Helpers/General/Image Wrapper Fill smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="aspect-picture w-full">
+      <img data-component="helpers/general/imagewrapper"
+           alt="A picture of a series of mountains saved in the WebP image format."
+           loading="lazy"
+           decoding="async"
+           data-nimg="fill"
+           sizes="100vw"
+           srcset="/fpo/helpers-ImageWrapper-Responsive.webp?w=640&amp;q=75 640w, /fpo/helpers-ImageWrapper-Responsive.webp?w=750&amp;q=75 750w, /fpo/helpers-ImageWrapper-Responsive.webp?w=828&amp;q=75 828w, /fpo/helpers-ImageWrapper-Responsive.webp?w=1080&amp;q=75 1080w, /fpo/helpers-ImageWrapper-Responsive.webp?w=1200&amp;q=75 1200w, /fpo/helpers-ImageWrapper-Responsive.webp?w=1920&amp;q=75 1920w, /fpo/helpers-ImageWrapper-Responsive.webp?w=2048&amp;q=75 2048w, /fpo/helpers-ImageWrapper-Responsive.webp?w=3840&amp;q=75 3840w"
+           src="/fpo/helpers-ImageWrapper-Responsive.webp?w=3840&amp;q=75"
+           style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"
+      >
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Helpers/General/Image Wrapper Intrinsic smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <img data-component="helpers/general/imagewrapper"
+         alt="A picture of a series of mountains saved in the WebP image format."
+         loading="lazy"
+         width="275"
+         height="184"
+         decoding="async"
+         data-nimg="1"
+         sizes
+         srcset="/fpo/helpers-ImageWrapper.webp?w=384&amp;q=75 1x, /fpo/helpers-ImageWrapper.webp?w=640&amp;q=75 2x"
+         src="/fpo/helpers-ImageWrapper.webp?w=640&amp;q=75"
+         style="color: transparent;"
+    >
+  </div>
+</div>
+`;
+
+exports[`Helpers/General/Image Wrapper Responsive smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="w-full xl:w-2/6 md:w-3/6">
+      <img data-component="helpers/general/imagewrapper"
+           alt="A picture of a series of mountains saved in the WebP image format."
+           loading="lazy"
+           width="2800"
+           height="1900"
+           decoding="async"
+           data-nimg="1"
+           sizes="100vw"
+           srcset="/fpo/helpers-ImageWrapper-Responsive.webp?w=640&amp;q=75 640w, /fpo/helpers-ImageWrapper-Responsive.webp?w=750&amp;q=75 750w, /fpo/helpers-ImageWrapper-Responsive.webp?w=828&amp;q=75 828w, /fpo/helpers-ImageWrapper-Responsive.webp?w=1080&amp;q=75 1080w, /fpo/helpers-ImageWrapper-Responsive.webp?w=1200&amp;q=75 1200w, /fpo/helpers-ImageWrapper-Responsive.webp?w=1920&amp;q=75 1920w, /fpo/helpers-ImageWrapper-Responsive.webp?w=2048&amp;q=75 2048w, /fpo/helpers-ImageWrapper-Responsive.webp?w=3840&amp;q=75 3840w"
+           src="/fpo/helpers-ImageWrapper-Responsive.webp?w=3840&amp;q=75"
+           style="color: transparent; width: 100%; height: auto;"
+      >
+    </div>
+  </div>
+</div>
+`;

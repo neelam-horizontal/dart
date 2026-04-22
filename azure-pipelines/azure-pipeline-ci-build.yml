@@ -1,0 +1,32 @@
+steps:
+- task: NuGetToolInstaller@1
+  displayName: 'Perform Installing Nuget Tool'
+
+- task: NuGetCommand@2
+  displayName: 'Preparing For NuGet Restore'
+  inputs:
+    restoreSolution: 'XmCloudSCJDart.sln'
+    feedsToUse: config
+    nugetConfigPath: '$(Build.SourcesDirectory)/nuget.config'
+
+- task: VSBuild@1
+  displayName: 'Preparing Build Solution'
+  inputs:
+    solution: 'XmCloudSCJDart.sln'
+    configuration: Release
+    platform: 'Any CPU'
+
+- task: VSBuild@1
+  displayName: 'Build Visual Studio Solution'
+  inputs:
+    solution: '$(Build.SourcesDirectory)/src/platform/Platform.csproj'
+    msbuildArgs: '/p:DeployonBuild=true /p:PublishProfile=local'
+    configuration: Release
+    platform: 'AnyCPU'
+
+# adding Build Pipeline artifacts step : 27:06:2023
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifacts: drop'
+  inputs:
+    PathtoPublish: '$(Artifacts.OutputDirectory.Web)'

@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Jump Links Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="component jumplinks-main z-[99]"
+         data-component="authorable/jumplinks"
+         id="jump-links"
+    >
+      <div class="jumplinks-wrapper md:py-components-jumplink-spacing-large-padding-y md:px-components-jumplink-spacing-large-padding-x p-components-jumplink-spacing-small-padding-x bg-components-jumplink-color-bg-default flex items-center flex-col text-center">
+        <div>
+        </div>
+        <div>
+          <ul class="jumplinks-items flex flex-row gap-components-jumplink-spacing-large-link-container-space-between flex-wrap justify-center">
+            <li>
+              <a title="Component-1"
+                 class="group focus-visible:outline-none"
+                 data-component="helpers/a11y/linkwrapper"
+                 href="javascript:void(0)"
+              >
+                <span class="font-bodySans-medium-semibold font-bodySans-medium-semibold text-bodySans-medium-semibold leading--bodySans-medium-semibold text-components-jumplink-color-link-text-default md:hover:underline md:hover:underline-offset-2 md:hover:text-components-jumplink-color-link-text-active group-focus:underline group-focus:underline-offset-2 group-focus:text-components-jumplink-color-link-text-active group-active:underline group-active:underline-offset-2 group-active:text-components-jumplink-color-link-text-active group-focus-visible:text-components-jumplink-color-link-text-active group-focus-visible:underline group-focus-visible:underline-offset-2 group-focus-visible:text-components-jumplink-color-link-text-active">
+                  Component-1
+                </span>
+              </a>
+            </li>
+            <li>
+              <a title="Component-2"
+                 class="group focus-visible:outline-none"
+                 data-component="helpers/a11y/linkwrapper"
+                 href="javascript:void(0)"
+              >
+                <span class="font-bodySans-medium-semibold font-bodySans-medium-semibold text-bodySans-medium-semibold leading--bodySans-medium-semibold text-components-jumplink-color-link-text-default md:hover:underline md:hover:underline-offset-2 md:hover:text-components-jumplink-color-link-text-active group-focus:underline group-focus:underline-offset-2 group-focus:text-components-jumplink-color-link-text-active group-active:underline group-active:underline-offset-2 group-active:text-components-jumplink-color-link-text-active group-focus-visible:text-components-jumplink-color-link-text-active group-focus-visible:underline group-focus-visible:underline-offset-2 group-focus-visible:text-components-jumplink-color-link-text-active">
+                  Component-2
+                </span>
+              </a>
+            </li>
+            <li>
+              <a title="Component-3"
+                 class="group focus-visible:outline-none"
+                 data-component="helpers/a11y/linkwrapper"
+                 href="javascript:void(0)"
+              >
+                <span class="font-bodySans-medium-semibold font-bodySans-medium-semibold text-bodySans-medium-semibold leading--bodySans-medium-semibold text-components-jumplink-color-link-text-default md:hover:underline md:hover:underline-offset-2 md:hover:text-components-jumplink-color-link-text-active group-focus:underline group-focus:underline-offset-2 group-focus:text-components-jumplink-color-link-text-active group-active:underline group-active:underline-offset-2 group-active:text-components-jumplink-color-link-text-active group-focus-visible:text-components-jumplink-color-link-text-active group-focus-visible:underline group-focus-visible:underline-offset-2 group-focus-visible:text-components-jumplink-color-link-text-active">
+                  Component-3
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

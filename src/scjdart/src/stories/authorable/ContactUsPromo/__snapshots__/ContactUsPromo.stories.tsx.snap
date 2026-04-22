@@ -1,0 +1,56 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Contact Us Promo Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-promo-color-brand-bg"
+         data-component="authorable/contactuspromo"
+    >
+      <div class="container max-w-none">
+        <div class="flex py-components-promo-spacing-small-padding-content-y px-components-promo-spacing-small-padding-content-x md:py-components-contact-us-promo-spacing-large-padding-y md:px-components-contact-us-promo-spacing-large-padding-x flex-col gap-y-components-contact-us-promo-spacing-small-margin-y md:flex-row md:gap-x-components-contact-us-promo-spacing-large-content-margin-right">
+          <div class="flex flex-col md:flex-1 gap-components-contact-us-promo-spacing-small-title-margin-bottom items-start md:gap-y-components-contact-us-promo-spacing-large-margin-y">
+            <h2 class="font-header-small-medium leading-header-small-medium text-header-small-medium md:font-header-large-medium md:leading-header-large-medium md:text-header-large-medium text-components-promo-color-brand-title">
+              Nisi impedit quia id deleniti
+            </h2>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-bodySans-medium leading-bodySans-medium text-bodySans-medium md:font-bodySans-large md:leading-bodySans-large md:text-bodySans-large text-components-promo-color-brand-body">
+                Dolores voluptas est est inventore quos ea laudantium ullam. Odit et animi ab quae libero veniam.
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col-reverse gap-components-promo-spacing-large-buttons-space-between md:items-center md:flex-row-reverse md:justify-end">
+            <a aria-label="Contact Us"
+               class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-components-button-color-outline-white-default-stroke border-3 fill-components-button-color-outline-white-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-white-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-white-default-icon active:bg-components-button-color-outline-white-pressed-bg active:border-components-button-color-outline-white-pressed-stroke active:text-components-button-color-outline-white-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-white-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-white-disabled-stroke/components-button-color-outline-white-disabled-stroke disabled:text-components-button-color-outline-white-disabled-text/components-button-color-outline-white-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-white-disabled-icon/components-button-color-outline-white-disabled-icon focus:bg-components-button-color-outline-white-focus-bg focus:border-components-button-color-outline-white-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-white-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-white-focus-icon hover:bg-components-button-color-outline-white-hover-bg hover:border-components-button-color-outline-white-hover-stroke hover:text-components-button-color-outline-white-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-white-hover-icon"
+               href="/"
+               title
+            >
+              <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                   data-component="helpers/general/button"
+              >
+                <span>
+                  Contact Us
+                </span>
+              </div>
+            </a>
+            <a aria-label="Button"
+               class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-white-default-bg border-components-button-color-filled-white-default-stroke border-3 fill-components-button-color-filled-white-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-small-button rounded-themes-radius-large-button text-components-button-color-filled-white-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-white-default-icon active:bg-components-button-color-filled-white-pressed-bg active:border-components-button-color-filled-white-pressed-stroke disabled:bg-components-button-color-filled-white-disabled-bg/components-button-color-filled-white-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-white-disabled-text/components-button-color-filled-white-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-white-disabled-icon/components-button-color-filled-white-disabled-icon focus:bg-components-button-color-filled-white-focus-bg focus:border-components-button-color-filled-white-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-white-focus-icon hover:bg-components-button-color-filled-white-hover-bg hover:border-components-button-color-filled-white-hover-stroke hover:text-components-button-color-filled-white-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-white-hover-icon"
+               href="/"
+               title
+            >
+              <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                   data-component="helpers/general/button"
+              >
+                <span>
+                  Button
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

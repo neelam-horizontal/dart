@@ -1,0 +1,513 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Pull Quote Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="component pullQuote relative"
+         data-component="authorable/pullquote"
+    >
+      <div class="bg-components-pull-quote-color-bg py-components-pull-quote-spacing-small-padding-y px-components-pull-quote-spacing-small-padding-x md:py-components-pull-quote-spacing-large-padding-y md:px-components-pull-quote-spacing-large-padding-y">
+        <div class="mx-auto max-w-screen-xl">
+          <div class="splide flex-1 flex-col flex max-lg:px-0 max-lg:py-0 order-2 lg:order-1 lg:py-components-hero-homepage-spacing-large-padding-y splide--slide splide--ltr splide--draggable is-active is-overflow is-initialized"
+               data-component="authorable/carousel"
+               id="splide01"
+               role="region"
+               aria-roledescription="carousel"
+          >
+            <div class="splide__track mb-components-hero-homepage-spacing-large-content-copy-margin-bottom splide__track--slide splide__track--ltr splide__track--draggable"
+                 id="splide01-track"
+                 aria-live="polite"
+                 aria-atomic="true"
+                 style="padding-left: 5rem; padding-right: 5rem;"
+            >
+              <ul class="splide__list"
+                  id="splide01-list"
+                  role="presentation"
+                  style="transform: translateX(79px);"
+              >
+                <li class="splide__slide is-active is-visible"
+                    id="splide01-slide01"
+                    role="tabpanel"
+                    aria-roledescription="slide"
+                    aria-label="1 of 4"
+                    style="margin-right: 30px; width: 770px;"
+                >
+                  <div class="flex flex-row justify-center md:w-auto h-full">
+                    <blockquote>
+                      <div class="bg-components-pull-quote-color-quote-bg py-components-pull-quote-spacing-small-padding-quote-y px-components-pull-quote-spacing-small-padding-quote-x md:py-components-pull-quote-spacing-large-padding-quote-y md:px-components-pull-quote-spacing-large-padding-quote-x rounded-themes-radius-large-card h-full flex flex-col justify-center">
+                        <div>
+                          <div class="richtext-wrapper"
+                               data-component="helpers/a11y/richtecta11ywrapper"
+                          >
+                            <div class="font-header-large-small my-components-pull-quote-spacing-small-title-margin-bottom md:my-components-pull-quote-spacing-large-title-margin-bottom text-components-pull-quote-color-quote-title leading-header-small-small text-header-small-small md:leading-header-large-small md:text-header-large-small">
+                              Quia error aut quo harum quasi libero inventore. Libero aut accusantium eligendi neque et debitis nulla et. Necessitatibus deleniti itaque minus laudantium quis voluptas nisi. Earum et ea nobis rem praesentium.
+                            </div>
+                          </div>
+                          <div class="rating flex flex-row mb-components-pull-quote-spacing-large-title-margin-bottom">
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="M480-635v312l126 77-33-144 111-96-146-13-58-136ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                          </div>
+                          <div class="flex flex-row gap-4 items-center">
+                            <p class="font-bodySans-medium-semibold md:text-bodySans-medium-semibold text-components-pull-quote-color-quote-by-text md:leading-bodySans-medium-semibold text-bodySans-small-semibold leading-bodySans-small-semibold">
+                              ABS
+                            </p>
+                            <div class="relative before:content:'' before:h-full before:w-[1px] before:absolute before:bg-colors-grayscale-300 before:left-[-8px]">
+                              <span class="text-components-pull-quote-color-quote-detail font-bodySans-medium md:text-bodySans-medium md:text-bodySans-medium md:leading-bodySans-medium text-bodySans-small text-bodySans-small leading-bodySans-small">
+                                Test
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </blockquote>
+                  </div>
+                </li>
+                <li class="splide__slide is-next"
+                    id="splide01-slide02"
+                    role="tabpanel"
+                    aria-roledescription="slide"
+                    aria-label="2 of 4"
+                    aria-hidden="true"
+                    style="margin-right: 30px; width: 770px;"
+                >
+                  <div class="flex flex-row justify-center md:w-auto h-full">
+                    <blockquote>
+                      <div class="bg-components-pull-quote-color-quote-bg py-components-pull-quote-spacing-small-padding-quote-y px-components-pull-quote-spacing-small-padding-quote-x md:py-components-pull-quote-spacing-large-padding-quote-y md:px-components-pull-quote-spacing-large-padding-quote-x rounded-themes-radius-large-card h-full flex flex-col justify-center">
+                        <div>
+                          <div class="richtext-wrapper"
+                               data-component="helpers/a11y/richtecta11ywrapper"
+                          >
+                            <div class="font-header-large-small my-components-pull-quote-spacing-small-title-margin-bottom md:my-components-pull-quote-spacing-large-title-margin-bottom text-components-pull-quote-color-quote-title leading-header-small-large text-header-small-large md:leading-header-large-large md:text-header-large-large">
+                              Inventore error doloribus quia enim voluptatem voluptas possimus ab.
+                            </div>
+                          </div>
+                          <div class="rating flex flex-row mb-components-pull-quote-spacing-large-title-margin-bottom">
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m354-247 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Zm247-350Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m354-247 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Zm247-350Z">
+                                </path>
+                              </svg>
+                            </span>
+                          </div>
+                          <div class="flex flex-row gap-4 items-center">
+                            <p class="font-bodySans-medium-semibold md:text-bodySans-medium-semibold text-components-pull-quote-color-quote-by-text md:leading-bodySans-medium-semibold text-bodySans-small-semibold leading-bodySans-small-semibold">
+                              ABS2
+                            </p>
+                            <div class="relative before:content:'' before:h-full before:w-[1px] before:absolute before:bg-colors-grayscale-300 before:left-[-8px]">
+                              <span class="text-components-pull-quote-color-quote-detail font-bodySans-medium md:text-bodySans-medium md:text-bodySans-medium md:leading-bodySans-medium text-bodySans-small text-bodySans-small leading-bodySans-small">
+                                Test2
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </blockquote>
+                  </div>
+                </li>
+                <li class="splide__slide"
+                    id="splide01-slide03"
+                    role="tabpanel"
+                    aria-roledescription="slide"
+                    aria-label="3 of 4"
+                    aria-hidden="true"
+                    style="margin-right: 30px; width: 770px;"
+                >
+                  <div class="flex flex-row justify-center md:w-auto h-full">
+                    <blockquote>
+                      <div class="bg-components-pull-quote-color-quote-bg py-components-pull-quote-spacing-small-padding-quote-y px-components-pull-quote-spacing-small-padding-quote-x md:py-components-pull-quote-spacing-large-padding-quote-y md:px-components-pull-quote-spacing-large-padding-quote-x rounded-themes-radius-large-card h-full flex flex-col justify-center">
+                        <div>
+                          <div class="richtext-wrapper"
+                               data-component="helpers/a11y/richtecta11ywrapper"
+                          >
+                            <div class="font-header-large-small my-components-pull-quote-spacing-small-title-margin-bottom md:my-components-pull-quote-spacing-large-title-margin-bottom text-components-pull-quote-color-quote-title leading-header-small-large text-header-small-large md:leading-header-large-large md:text-header-large-large">
+                              Inventore error doloribus quia enim voluptatem voluptas possimus ab.
+                            </div>
+                          </div>
+                          <div class="rating flex flex-row mb-components-pull-quote-spacing-large-title-margin-bottom">
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m354-247 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Zm247-350Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m354-247 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Zm247-350Z">
+                                </path>
+                              </svg>
+                            </span>
+                          </div>
+                          <div class="flex flex-row gap-4 items-center">
+                            <p class="font-bodySans-medium-semibold md:text-bodySans-medium-semibold text-components-pull-quote-color-quote-by-text md:leading-bodySans-medium-semibold text-bodySans-small-semibold leading-bodySans-small-semibold">
+                              ABS2
+                            </p>
+                            <div class="relative before:content:'' before:h-full before:w-[1px] before:absolute before:bg-colors-grayscale-300 before:left-[-8px]">
+                              <span class="text-components-pull-quote-color-quote-detail font-bodySans-medium md:text-bodySans-medium md:text-bodySans-medium md:leading-bodySans-medium text-bodySans-small text-bodySans-small leading-bodySans-small">
+                                Test2
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </blockquote>
+                  </div>
+                </li>
+                <li class="splide__slide"
+                    id="splide01-slide04"
+                    role="tabpanel"
+                    aria-roledescription="slide"
+                    aria-label="4 of 4"
+                    aria-hidden="true"
+                    style="margin-right: 30px; width: 770px;"
+                >
+                  <div class="flex flex-row justify-center md:w-auto h-full">
+                    <blockquote>
+                      <div class="bg-components-pull-quote-color-quote-bg py-components-pull-quote-spacing-small-padding-quote-y px-components-pull-quote-spacing-small-padding-quote-x md:py-components-pull-quote-spacing-large-padding-quote-y md:px-components-pull-quote-spacing-large-padding-quote-x rounded-themes-radius-large-card h-full flex flex-col justify-center">
+                        <div>
+                          <div class="richtext-wrapper"
+                               data-component="helpers/a11y/richtecta11ywrapper"
+                          >
+                            <div class="font-header-large-small my-components-pull-quote-spacing-small-title-margin-bottom md:my-components-pull-quote-spacing-large-title-margin-bottom text-components-pull-quote-color-quote-title leading-header-small-small text-header-small-small md:leading-header-large-small md:text-header-large-small">
+                              We hope you’ll visit to experience the Administration Building yourself! Tours of our global headquarters and Frank Lloyd Wright-designed campus are free and open to the public with advance reservations.
+                            </div>
+                          </div>
+                          <div class="rating flex flex-row mb-components-pull-quote-spacing-large-title-margin-bottom">
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m233-80 65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m354-247 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Zm247-350Z">
+                                </path>
+                              </svg>
+                            </span>
+                            <span class="fill-components-product-card-color-star-rating"
+                                  data-component="helpers/general/googlematerialsymbol"
+                            >
+                              <svg xmlns="http://www.w3.org/2000/svg"
+                                   height="24"
+                                   viewbox="0 -960 960 960"
+                                   width="24"
+                              >
+                                <path d="m354-247 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-80l65-281L80-550l288-25 112-265 112 265 288 25-218 189 65 281-247-149L233-80Zm247-350Z">
+                                </path>
+                              </svg>
+                            </span>
+                          </div>
+                          <div class="flex flex-row gap-4 items-center">
+                            <p class="font-bodySans-medium-semibold md:text-bodySans-medium-semibold text-components-pull-quote-color-quote-by-text md:leading-bodySans-medium-semibold text-bodySans-small-semibold leading-bodySans-small-semibold">
+                              ABS2
+                            </p>
+                            <div class="relative before:content:'' before:h-full before:w-[1px] before:absolute before:bg-colors-grayscale-300 before:left-[-8px]">
+                              <span class="text-components-pull-quote-color-quote-detail font-bodySans-medium md:text-bodySans-medium md:text-bodySans-medium md:leading-bodySans-medium text-bodySans-small text-bodySans-small leading-bodySans-small">
+                                Test2
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </blockquote>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="flex gap-6 lg:px-components-hero-homepage-spacing-large-padding-x justify-end items-center">
+              <div class="align-start flex flex-col gap-spacing-spacing-3 justify-between">
+                <ul class="splide__pagination flex gap-2 [&amp;_button]:from-components-pagination-on-color-accent-default [&amp;_button]:via-components-pagination-on-color-accent-default [&amp;_button]:to-components-pagination-on-color-bg splide__pagination--ltr"
+                    role="tablist"
+                    aria-label="Select a slide to show"
+                >
+                  <li role="presentation"
+                      style="display: flex;"
+                  >
+                    <button class="w-9 h-1 bg-gradient-to-r via-[percentage:50%,50%] bg-[position:100%_0%] bg-[length:200%] aria-selected:bg-[position:0%_0%] aria-selected:transition-[background-position] aria-selected:duration-[4000ms] rounded-themes-radius-large-button gap-2 focus-visible:shadow-focus focus-visible:outline-0 is-active"
+                            type="button"
+                            role="tab"
+                            aria-controls="splide01-slide01"
+                            aria-label="Go to slide 1"
+                            aria-selected="true"
+                    >
+                    </button>
+                  </li>
+                  <li role="presentation"
+                      style="display: flex;"
+                  >
+                    <button class="w-9 h-1 bg-gradient-to-r via-[percentage:50%,50%] bg-[position:100%_0%] bg-[length:200%] aria-selected:bg-[position:0%_0%] aria-selected:transition-[background-position] aria-selected:duration-[4000ms] rounded-themes-radius-large-button gap-2 focus-visible:shadow-focus focus-visible:outline-0"
+                            type="button"
+                            role="tab"
+                            aria-controls="splide01-slide02"
+                            aria-label="Go to slide 2"
+                            tabindex="-1"
+                    >
+                    </button>
+                  </li>
+                  <li role="presentation"
+                      style="display: flex;"
+                  >
+                    <button class="w-9 h-1 bg-gradient-to-r via-[percentage:50%,50%] bg-[position:100%_0%] bg-[length:200%] aria-selected:bg-[position:0%_0%] aria-selected:transition-[background-position] aria-selected:duration-[4000ms] rounded-themes-radius-large-button gap-2 focus-visible:shadow-focus focus-visible:outline-0"
+                            type="button"
+                            role="tab"
+                            aria-controls="splide01-slide03"
+                            aria-label="Go to slide 3"
+                            tabindex="-1"
+                    >
+                    </button>
+                  </li>
+                  <li role="presentation"
+                      style="display: flex;"
+                  >
+                    <button class="w-9 h-1 bg-gradient-to-r via-[percentage:50%,50%] bg-[position:100%_0%] bg-[length:200%] aria-selected:bg-[position:0%_0%] aria-selected:transition-[background-position] aria-selected:duration-[4000ms] rounded-themes-radius-large-button gap-2 focus-visible:shadow-focus focus-visible:outline-0"
+                            type="button"
+                            role="tab"
+                            aria-controls="splide01-slide04"
+                            aria-label="Go to slide 4"
+                            tabindex="-1"
+                    >
+                    </button>
+                  </li>
+                </ul>
+              </div>
+              <div class="splide__arrows splide__arrows--ltr">
+                <button class="splide__arrow splide__arrow--prev group w-[2.5rem] h-[2.5rem] border-[3px] rounded-themes-radius-large-button mr-2 focus:outline-none focus:ring items-center justify-center inline-flex focus-visible:shadow-focus focus-visible:outline-0 disabled:opacity-50 disabled:border-components-button-color-outline-white-disabled-stroke disabled:pointer-events-none border-components-button-color-outline-white-default-stroke hover:border-components-button-color-outline-white-hover-stroke hover:bg-components-button-color-outline-white-hover-bg active:bg-components-button-color-outline-white-focus-bg active:border-components-button-color-outline-white-focus-stroke focus:ring-components-button-color-outline-white-focus-outline"
+                        aria-label="Previous slide"
+                        aria-controls="splide01-track"
+                        disabled
+                >
+                  <span class=" fill-components-button-color-outline-white-default-icon group-hover:fill-components-button-color-outline-white-hover-icon group-active:fill-components-button-color-outline-white-focus-icon"
+                        data-component="helpers/general/googlematerialsymbol"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         height="24"
+                         viewbox="0 -960 960 960"
+                         width="24"
+                    >
+                      <path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z">
+                      </path>
+                    </svg>
+                  </span>
+                </button>
+                <button class="splide__arrow splide__arrow--next group w-[2.5rem] h-[2.5rem] border-[3px] rounded-themes-radius-large-button mr-2 focus:outline-none focus:ring items-center justify-center inline-flex focus-visible:shadow-focus focus-visible:outline-0 disabled:opacity-50 disabled:border-components-button-color-outline-white-disabled-stroke disabled:pointer-events-none border-components-button-color-outline-white-default-stroke hover:border-components-button-color-outline-white-hover-stroke hover:bg-components-button-color-outline-white-hover-bg active:bg-components-button-color-outline-white-focus-bg active:border-components-button-color-outline-white-focus-stroke focus:ring-components-button-color-outline-white-focus-outline"
+                        aria-label="Next slide"
+                        aria-controls="splide01-track"
+                >
+                  <span class=" fill-components-button-color-outline-white-default-icon group-hover:fill-components-button-color-outline-white-hover-icon group-active:fill-components-button-color-outline-white-focus-icon flex justify-center"
+                        data-component="helpers/general/googlematerialsymbol"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         height="24"
+                         viewbox="0 -960 960 960"
+                         width="24"
+                    >
+                      <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                      </path>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

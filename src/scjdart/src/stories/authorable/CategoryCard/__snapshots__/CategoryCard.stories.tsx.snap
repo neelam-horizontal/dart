@@ -1,0 +1,664 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Cards/Category Card Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-category-card-listing-color-bg"
+         data-component="authorable/cards/categorycard"
+    >
+      <div class="container mx-auto">
+        <div class="bg-components-category-card-listing-color-bg flex flex-col px-components-category-card-listing-spacing-small-padding-x py-components-category-card-listing-spacing-small-padding-y md:p-components-category-card-listing-spacing-large-padding-y"
+             data-component="authorable/categorycard/grid"
+        >
+          <div class="flex-col flex justify-between mb-components-top-title-spacing-small-margin-bottom w-full md:flex-row md:mb-components-top-title-spacing-large-margin-bottom">
+            <div class="flex flex-col lg:mb-0 md:mr-components-top-title-spacing-large-body-margin-right text-center w-full">
+              <h2 class="font-header-small-large leading-header-small-large mb-components-top-title-spacing-small-title-margin-bottom text-components-category-card-listing-color-title text-header-small-large md:font-header-large-large md:leading-header-large-large md:mb-components-top-title-spacing-large-title-margin-bottom md:text-header-large-large">
+                Categories
+              </h2>
+              <p class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-icon-card-listing-color-copy max-md:mb-components-top-title-spacing-small-body-margin-bottom md:font-bodySans-small md:leading-bodySans-medium md:text-bodySans-medium">
+                Brief description text. Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+              </p>
+            </div>
+          </div>
+          <div class="flex-row flex-wrap flex gap-components-category-card-listing-spacing-large-card-space-between h-full items-center items-stretch justify-start relative self-stretch">
+            <div class="bg-components-category-card-color-bg border-2 border-components-category-card-color-stroke border-solid flex-col flex gap-0 group items-center justify-start overflow-hidden relative rounded-themes-radius-large-card hover:border-components-category-card-color-stroke-hover w-[calc(theme(width.1/2)-12px)] md:w-[calc(theme(width.1/3)-18px)]">
+              <a title
+                 target
+                 class="flex flex-1 flex-col w-full flex-1"
+                 aria-label="Bags - Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae."
+                 data-component="helpers/a11y/linkwrapper"
+                 href="http://dart-dev-ziploc.vercel.app/"
+              >
+                <div class="aspect-picture duration-500 flex-row flex gap-2 items-center justify-center m-spacing-spacing-4 overflow-hidden relative scale-100 self-stretch transition z-10 md:group-hover:duration-500 md:group-hover:scale-105 md:group-hover:transition md:m-8">
+                  <img data-component="helpers/general/imagewrapper"
+                       alt="Category1"
+                       loading="lazy"
+                       width="346"
+                       height="260"
+                       decoding="async"
+                       data-nimg="1"
+                       sizes="100vw"
+                       srcset="/fpo/components-authorable-CategoryCard-image.png?w=640&amp;q=75 640w, /fpo/components-authorable-CategoryCard-image.png?w=750&amp;q=75 750w, /fpo/components-authorable-CategoryCard-image.png?w=828&amp;q=75 828w, /fpo/components-authorable-CategoryCard-image.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-CategoryCard-image.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-CategoryCard-image.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-CategoryCard-image.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75 3840w"
+                       src="/fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75"
+                       style="color: transparent; width: 100%; height: auto;"
+                  >
+                </div>
+                <div class="flex w-full flex-1">
+                  <div class="bg-components-category-card-color-content-bg flex-row flex gap-spacing-padding-large-3 items-end justify-start p-spacing-spacing-4 relative self-stretch w-full z-10 md:p-spacing-spacing-5">
+                    <div class="flex-1 flex-col flex h-full items-center items-stretch justify-start md:gap-spacing-space-between-large-3 relative">
+                      <div class="flex-1 font-header-small-xxSmall leading-header-small-xxSmall relative self-stretch text-components-category-card-color-title text-header-small-xxSmall text-left tracking-cardSmall md:text-header-small-small md:tracking-cardLarge">
+                        <span>
+                          Bags
+                        </span>
+                      </div>
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-1 mb-[-3px] pb-[3px] text-bodySans-small text-components-category-card-color-copy relative self-stretch">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="hidden md:block">
+                            Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hidden [&amp;>button]:w-[24px] [&amp;>button>div>span>svg]:!w-[20px] [&amp;>button>div>span>svg]:!top-0 md:block">
+                      <button aria-label="Bags"
+                              class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                              title="Bags"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span data-component="helpers/general/googlematerialsymbol">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 height="24"
+                                 viewbox="0 -960 960 960"
+                                 width="24"
+                            >
+                              <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z">
+                              </path>
+                            </svg>
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Small,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] block md:hidden fill-components-category-card-color-category-bg"
+                  >
+                    <svg width="225"
+                         height="196"
+                         viewbox="0 0 225 196"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M62.91 0L124.263 73.3104H124.231C128.983 78.7632 135.5 82.1292 142.531 82.8023L223.405 90.3421C223.597 90.3421 223.758 90.2747 223.918 90.1401C224.528 89.6689 224.464 88.7601 224.143 88.0532C219.456 77.8207 182.502 0 138.358 0H62.91Z">
+                      </path>
+                      <path d="M63.5276 195.997L124.881 122.686H124.849C129.6 117.233 136.118 113.867 143.149 113.194L224.022 105.655C224.215 105.655 224.375 105.722 224.536 105.856C225.146 106.328 225.082 107.237 224.761 107.943C220.073 118.176 183.12 195.997 138.975 195.997H63.5276Z">
+                      </path>
+                      <path d="M96.1424 84.6847C96.6882 85.6271 95.9819 86.8389 94.9225 86.7042L65.6103 83.7759C62.2071 83.372 59.125 81.5544 57.0382 78.727L0.243809 1.94964C-0.334088 1.17548 0.179599 0.0647201 1.11065 0.0647201H45.2876C45.6729 0.0647201 46.026 0.266689 46.2187 0.603284L96.1104 84.6847H96.1424Z">
+                      </path>
+                      <path d="M94.9225 109.36C95.9819 109.226 96.6882 110.438 96.1424 111.38H96.1104L46.2187 195.461C46.026 195.798 45.6729 196 45.2876 196H1.11065C0.179599 196 -0.334088 194.889 0.243809 194.115L57.0382 117.338C59.125 114.51 62.2071 112.693 65.6103 112.289L94.9225 109.36Z">
+                      </path>
+                    </svg>
+                  </span>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Large,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] hidden md:block fill-components-category-card-color-category-bg"
+                  >
+                    <svg width="636"
+                         height="556"
+                         viewbox="0 0 636 556"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M177.57 0L350.747 207.962H350.656C364.068 223.43 382.464 232.979 402.31 234.888L630.583 256.276C631.127 256.276 631.58 256.085 632.033 255.704C633.755 254.367 633.574 251.789 632.668 249.784C619.437 220.757 515.133 0 390.529 0H177.57Z">
+                      </path>
+                      <path d="M179.314 555.99L352.49 348.028H352.399C365.811 332.56 384.207 323.012 404.053 321.102L632.327 299.714C632.87 299.714 633.323 299.905 633.777 300.287C635.498 301.624 635.317 304.202 634.411 306.207C621.18 335.234 516.876 555.99 392.272 555.99H179.314Z">
+                      </path>
+                      <path d="M271.372 240.228C272.913 242.901 270.919 246.339 267.929 245.957L185.192 237.65C175.586 236.504 166.887 231.348 160.996 223.327L0.688176 5.53062C-0.942998 3.33451 0.506938 0.183594 3.13494 0.183594H127.829C128.917 0.183594 129.913 0.756527 130.457 1.71136L271.282 240.228H271.372Z">
+                      </path>
+                      <path d="M267.929 310.227C270.919 309.845 272.913 313.282 271.372 315.955H271.282L130.457 554.472C129.913 555.427 128.917 556 127.829 556H3.13494C0.506938 556 -0.942998 552.849 0.688176 550.653L160.996 332.856C166.887 324.835 175.586 319.679 185.192 318.534L267.929 310.227Z">
+                      </path>
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="bg-components-category-card-color-bg border-2 border-components-category-card-color-stroke border-solid flex-col flex gap-0 group items-center justify-start overflow-hidden relative rounded-themes-radius-large-card hover:border-components-category-card-color-stroke-hover w-[calc(theme(width.1/2)-12px)] md:w-[calc(theme(width.1/3)-18px)]">
+              <a title
+                 target
+                 class="flex flex-1 flex-col w-full flex-1"
+                 aria-label="Bags - Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae."
+                 data-component="helpers/a11y/linkwrapper"
+                 href="http://dart-dev-ziploc.vercel.app/"
+              >
+                <div class="aspect-picture duration-500 flex-row flex gap-2 items-center justify-center m-spacing-spacing-4 overflow-hidden relative scale-100 self-stretch transition z-10 md:group-hover:duration-500 md:group-hover:scale-105 md:group-hover:transition md:m-8">
+                  <img data-component="helpers/general/imagewrapper"
+                       alt="Category1"
+                       loading="lazy"
+                       width="346"
+                       height="260"
+                       decoding="async"
+                       data-nimg="1"
+                       sizes="100vw"
+                       srcset="/fpo/components-authorable-CategoryCard-image.png?w=640&amp;q=75 640w, /fpo/components-authorable-CategoryCard-image.png?w=750&amp;q=75 750w, /fpo/components-authorable-CategoryCard-image.png?w=828&amp;q=75 828w, /fpo/components-authorable-CategoryCard-image.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-CategoryCard-image.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-CategoryCard-image.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-CategoryCard-image.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75 3840w"
+                       src="/fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75"
+                       style="color: transparent; width: 100%; height: auto;"
+                  >
+                </div>
+                <div class="flex w-full flex-1">
+                  <div class="bg-components-category-card-color-content-bg flex-row flex gap-spacing-padding-large-3 items-end justify-start p-spacing-spacing-4 relative self-stretch w-full z-10 md:p-spacing-spacing-5">
+                    <div class="flex-1 flex-col flex h-full items-center items-stretch justify-start md:gap-spacing-space-between-large-3 relative">
+                      <div class="flex-1 font-header-small-xxSmall leading-header-small-xxSmall relative self-stretch text-components-category-card-color-title text-header-small-xxSmall text-left tracking-cardSmall md:text-header-small-small md:tracking-cardLarge">
+                        <span>
+                          Bags
+                        </span>
+                      </div>
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-1 mb-[-3px] pb-[3px] text-bodySans-small text-components-category-card-color-copy relative self-stretch">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="hidden md:block">
+                            Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hidden [&amp;>button]:w-[24px] [&amp;>button>div>span>svg]:!w-[20px] [&amp;>button>div>span>svg]:!top-0 md:block">
+                      <button aria-label="Bags"
+                              class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                              title="Bags"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span data-component="helpers/general/googlematerialsymbol">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 height="24"
+                                 viewbox="0 -960 960 960"
+                                 width="24"
+                            >
+                              <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z">
+                              </path>
+                            </svg>
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Small,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] block md:hidden fill-components-category-card-color-category-bg-2"
+                  >
+                    <svg width="225"
+                         height="196"
+                         viewbox="0 0 225 196"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M62.91 0L124.263 73.3104H124.231C128.983 78.7632 135.5 82.1292 142.531 82.8023L223.405 90.3421C223.597 90.3421 223.758 90.2747 223.918 90.1401C224.528 89.6689 224.464 88.7601 224.143 88.0532C219.456 77.8207 182.502 0 138.358 0H62.91Z">
+                      </path>
+                      <path d="M63.5276 195.997L124.881 122.686H124.849C129.6 117.233 136.118 113.867 143.149 113.194L224.022 105.655C224.215 105.655 224.375 105.722 224.536 105.856C225.146 106.328 225.082 107.237 224.761 107.943C220.073 118.176 183.12 195.997 138.975 195.997H63.5276Z">
+                      </path>
+                      <path d="M96.1424 84.6847C96.6882 85.6271 95.9819 86.8389 94.9225 86.7042L65.6103 83.7759C62.2071 83.372 59.125 81.5544 57.0382 78.727L0.243809 1.94964C-0.334088 1.17548 0.179599 0.0647201 1.11065 0.0647201H45.2876C45.6729 0.0647201 46.026 0.266689 46.2187 0.603284L96.1104 84.6847H96.1424Z">
+                      </path>
+                      <path d="M94.9225 109.36C95.9819 109.226 96.6882 110.438 96.1424 111.38H96.1104L46.2187 195.461C46.026 195.798 45.6729 196 45.2876 196H1.11065C0.179599 196 -0.334088 194.889 0.243809 194.115L57.0382 117.338C59.125 114.51 62.2071 112.693 65.6103 112.289L94.9225 109.36Z">
+                      </path>
+                    </svg>
+                  </span>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Large,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] hidden md:block fill-components-category-card-color-category-bg-2"
+                  >
+                    <svg width="636"
+                         height="556"
+                         viewbox="0 0 636 556"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M177.57 0L350.747 207.962H350.656C364.068 223.43 382.464 232.979 402.31 234.888L630.583 256.276C631.127 256.276 631.58 256.085 632.033 255.704C633.755 254.367 633.574 251.789 632.668 249.784C619.437 220.757 515.133 0 390.529 0H177.57Z">
+                      </path>
+                      <path d="M179.314 555.99L352.49 348.028H352.399C365.811 332.56 384.207 323.012 404.053 321.102L632.327 299.714C632.87 299.714 633.323 299.905 633.777 300.287C635.498 301.624 635.317 304.202 634.411 306.207C621.18 335.234 516.876 555.99 392.272 555.99H179.314Z">
+                      </path>
+                      <path d="M271.372 240.228C272.913 242.901 270.919 246.339 267.929 245.957L185.192 237.65C175.586 236.504 166.887 231.348 160.996 223.327L0.688176 5.53062C-0.942998 3.33451 0.506938 0.183594 3.13494 0.183594H127.829C128.917 0.183594 129.913 0.756527 130.457 1.71136L271.282 240.228H271.372Z">
+                      </path>
+                      <path d="M267.929 310.227C270.919 309.845 272.913 313.282 271.372 315.955H271.282L130.457 554.472C129.913 555.427 128.917 556 127.829 556H3.13494C0.506938 556 -0.942998 552.849 0.688176 550.653L160.996 332.856C166.887 324.835 175.586 319.679 185.192 318.534L267.929 310.227Z">
+                      </path>
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="bg-components-category-card-color-bg border-2 border-components-category-card-color-stroke border-solid flex-col flex gap-0 group items-center justify-start overflow-hidden relative rounded-themes-radius-large-card hover:border-components-category-card-color-stroke-hover w-[calc(theme(width.1/2)-12px)] md:w-[calc(theme(width.1/3)-18px)]">
+              <a title
+                 target
+                 class="flex flex-1 flex-col w-full flex-1"
+                 aria-label="OFF!® FamilyCare Family - Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae."
+                 data-component="helpers/a11y/linkwrapper"
+                 href="http://dart-dev-ziploc.vercel.app/"
+              >
+                <div class="aspect-picture duration-500 flex-row flex gap-2 items-center justify-center m-spacing-spacing-4 overflow-hidden relative scale-100 self-stretch transition z-10 md:group-hover:duration-500 md:group-hover:scale-105 md:group-hover:transition md:m-8">
+                  <img data-component="helpers/general/imagewrapper"
+                       alt="Category1"
+                       loading="lazy"
+                       width="346"
+                       height="260"
+                       decoding="async"
+                       data-nimg="1"
+                       sizes="100vw"
+                       srcset="/fpo/components-authorable-CategoryCard-image.png?w=640&amp;q=75 640w, /fpo/components-authorable-CategoryCard-image.png?w=750&amp;q=75 750w, /fpo/components-authorable-CategoryCard-image.png?w=828&amp;q=75 828w, /fpo/components-authorable-CategoryCard-image.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-CategoryCard-image.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-CategoryCard-image.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-CategoryCard-image.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75 3840w"
+                       src="/fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75"
+                       style="color: transparent; width: 100%; height: auto;"
+                  >
+                </div>
+                <div class="flex w-full flex-1">
+                  <div class="bg-components-category-card-color-content-bg flex-row flex gap-spacing-padding-large-3 items-end justify-start p-spacing-spacing-4 relative self-stretch w-full z-10 md:p-spacing-spacing-5">
+                    <div class="flex-1 flex-col flex h-full items-center items-stretch justify-start md:gap-spacing-space-between-large-3 relative">
+                      <div class="flex-1 font-header-small-xxSmall leading-header-small-xxSmall relative self-stretch text-components-category-card-color-title text-header-small-xxSmall text-left tracking-cardSmall md:text-header-small-small md:tracking-cardLarge">
+                        <span>
+                          OFF!® FamilyCare Family
+                        </span>
+                      </div>
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-1 mb-[-3px] pb-[3px] text-bodySans-small text-components-category-card-color-copy relative self-stretch">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="hidden md:block">
+                            Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hidden [&amp;>button]:w-[24px] [&amp;>button>div>span>svg]:!w-[20px] [&amp;>button>div>span>svg]:!top-0 md:block">
+                      <button aria-label="OFF!® FamilyCare Family"
+                              class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                              title="OFF!® FamilyCare Family"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span data-component="helpers/general/googlematerialsymbol">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 height="24"
+                                 viewbox="0 -960 960 960"
+                                 width="24"
+                            >
+                              <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z">
+                              </path>
+                            </svg>
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Small,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] block md:hidden fill-components-category-card-color-category-bg-3"
+                  >
+                    <svg width="225"
+                         height="196"
+                         viewbox="0 0 225 196"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M62.91 0L124.263 73.3104H124.231C128.983 78.7632 135.5 82.1292 142.531 82.8023L223.405 90.3421C223.597 90.3421 223.758 90.2747 223.918 90.1401C224.528 89.6689 224.464 88.7601 224.143 88.0532C219.456 77.8207 182.502 0 138.358 0H62.91Z">
+                      </path>
+                      <path d="M63.5276 195.997L124.881 122.686H124.849C129.6 117.233 136.118 113.867 143.149 113.194L224.022 105.655C224.215 105.655 224.375 105.722 224.536 105.856C225.146 106.328 225.082 107.237 224.761 107.943C220.073 118.176 183.12 195.997 138.975 195.997H63.5276Z">
+                      </path>
+                      <path d="M96.1424 84.6847C96.6882 85.6271 95.9819 86.8389 94.9225 86.7042L65.6103 83.7759C62.2071 83.372 59.125 81.5544 57.0382 78.727L0.243809 1.94964C-0.334088 1.17548 0.179599 0.0647201 1.11065 0.0647201H45.2876C45.6729 0.0647201 46.026 0.266689 46.2187 0.603284L96.1104 84.6847H96.1424Z">
+                      </path>
+                      <path d="M94.9225 109.36C95.9819 109.226 96.6882 110.438 96.1424 111.38H96.1104L46.2187 195.461C46.026 195.798 45.6729 196 45.2876 196H1.11065C0.179599 196 -0.334088 194.889 0.243809 194.115L57.0382 117.338C59.125 114.51 62.2071 112.693 65.6103 112.289L94.9225 109.36Z">
+                      </path>
+                    </svg>
+                  </span>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Large,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] hidden md:block fill-components-category-card-color-category-bg-3"
+                  >
+                    <svg width="636"
+                         height="556"
+                         viewbox="0 0 636 556"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M177.57 0L350.747 207.962H350.656C364.068 223.43 382.464 232.979 402.31 234.888L630.583 256.276C631.127 256.276 631.58 256.085 632.033 255.704C633.755 254.367 633.574 251.789 632.668 249.784C619.437 220.757 515.133 0 390.529 0H177.57Z">
+                      </path>
+                      <path d="M179.314 555.99L352.49 348.028H352.399C365.811 332.56 384.207 323.012 404.053 321.102L632.327 299.714C632.87 299.714 633.323 299.905 633.777 300.287C635.498 301.624 635.317 304.202 634.411 306.207C621.18 335.234 516.876 555.99 392.272 555.99H179.314Z">
+                      </path>
+                      <path d="M271.372 240.228C272.913 242.901 270.919 246.339 267.929 245.957L185.192 237.65C175.586 236.504 166.887 231.348 160.996 223.327L0.688176 5.53062C-0.942998 3.33451 0.506938 0.183594 3.13494 0.183594H127.829C128.917 0.183594 129.913 0.756527 130.457 1.71136L271.282 240.228H271.372Z">
+                      </path>
+                      <path d="M267.929 310.227C270.919 309.845 272.913 313.282 271.372 315.955H271.282L130.457 554.472C129.913 555.427 128.917 556 127.829 556H3.13494C0.506938 556 -0.942998 552.849 0.688176 550.653L160.996 332.856C166.887 324.835 175.586 319.679 185.192 318.534L267.929 310.227Z">
+                      </path>
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="bg-components-category-card-color-bg border-2 border-components-category-card-color-stroke border-solid flex-col flex gap-0 group items-center justify-start overflow-hidden relative rounded-themes-radius-large-card hover:border-components-category-card-color-stroke-hover w-[calc(theme(width.1/2)-12px)] md:w-[calc(theme(width.1/3)-18px)]">
+              <a title
+                 target
+                 class="flex flex-1 flex-col w-full flex-1"
+                 aria-label="Bags - Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae."
+                 data-component="helpers/a11y/linkwrapper"
+                 href="http://dart-dev-ziploc.vercel.app/"
+              >
+                <div class="aspect-picture duration-500 flex-row flex gap-2 items-center justify-center m-spacing-spacing-4 overflow-hidden relative scale-100 self-stretch transition z-10 md:group-hover:duration-500 md:group-hover:scale-105 md:group-hover:transition md:m-8">
+                  <img data-component="helpers/general/imagewrapper"
+                       alt="Category1"
+                       loading="lazy"
+                       width="346"
+                       height="260"
+                       decoding="async"
+                       data-nimg="1"
+                       sizes="100vw"
+                       srcset="/fpo/components-authorable-CategoryCard-image.png?w=640&amp;q=75 640w, /fpo/components-authorable-CategoryCard-image.png?w=750&amp;q=75 750w, /fpo/components-authorable-CategoryCard-image.png?w=828&amp;q=75 828w, /fpo/components-authorable-CategoryCard-image.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-CategoryCard-image.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-CategoryCard-image.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-CategoryCard-image.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75 3840w"
+                       src="/fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75"
+                       style="color: transparent; width: 100%; height: auto;"
+                  >
+                </div>
+                <div class="flex w-full flex-1">
+                  <div class="bg-components-category-card-color-content-bg flex-row flex gap-spacing-padding-large-3 items-end justify-start p-spacing-spacing-4 relative self-stretch w-full z-10 md:p-spacing-spacing-5">
+                    <div class="flex-1 flex-col flex h-full items-center items-stretch justify-start md:gap-spacing-space-between-large-3 relative">
+                      <div class="flex-1 font-header-small-xxSmall leading-header-small-xxSmall relative self-stretch text-components-category-card-color-title text-header-small-xxSmall text-left tracking-cardSmall md:text-header-small-small md:tracking-cardLarge">
+                        <span>
+                          Bags
+                        </span>
+                      </div>
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-1 mb-[-3px] pb-[3px] text-bodySans-small text-components-category-card-color-copy relative self-stretch">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="hidden md:block">
+                            Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hidden [&amp;>button]:w-[24px] [&amp;>button>div>span>svg]:!w-[20px] [&amp;>button>div>span>svg]:!top-0 md:block">
+                      <button aria-label="Bags"
+                              class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                              title="Bags"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span data-component="helpers/general/googlematerialsymbol">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 height="24"
+                                 viewbox="0 -960 960 960"
+                                 width="24"
+                            >
+                              <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z">
+                              </path>
+                            </svg>
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Small,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] block md:hidden fill-components-category-card-color-category-bg-4"
+                  >
+                    <svg width="225"
+                         height="196"
+                         viewbox="0 0 225 196"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M62.91 0L124.263 73.3104H124.231C128.983 78.7632 135.5 82.1292 142.531 82.8023L223.405 90.3421C223.597 90.3421 223.758 90.2747 223.918 90.1401C224.528 89.6689 224.464 88.7601 224.143 88.0532C219.456 77.8207 182.502 0 138.358 0H62.91Z">
+                      </path>
+                      <path d="M63.5276 195.997L124.881 122.686H124.849C129.6 117.233 136.118 113.867 143.149 113.194L224.022 105.655C224.215 105.655 224.375 105.722 224.536 105.856C225.146 106.328 225.082 107.237 224.761 107.943C220.073 118.176 183.12 195.997 138.975 195.997H63.5276Z">
+                      </path>
+                      <path d="M96.1424 84.6847C96.6882 85.6271 95.9819 86.8389 94.9225 86.7042L65.6103 83.7759C62.2071 83.372 59.125 81.5544 57.0382 78.727L0.243809 1.94964C-0.334088 1.17548 0.179599 0.0647201 1.11065 0.0647201H45.2876C45.6729 0.0647201 46.026 0.266689 46.2187 0.603284L96.1104 84.6847H96.1424Z">
+                      </path>
+                      <path d="M94.9225 109.36C95.9819 109.226 96.6882 110.438 96.1424 111.38H96.1104L46.2187 195.461C46.026 195.798 45.6729 196 45.2876 196H1.11065C0.179599 196 -0.334088 194.889 0.243809 194.115L57.0382 117.338C59.125 114.51 62.2071 112.693 65.6103 112.289L94.9225 109.36Z">
+                      </path>
+                    </svg>
+                  </span>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Large,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] hidden md:block fill-components-category-card-color-category-bg-4"
+                  >
+                    <svg width="636"
+                         height="556"
+                         viewbox="0 0 636 556"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M177.57 0L350.747 207.962H350.656C364.068 223.43 382.464 232.979 402.31 234.888L630.583 256.276C631.127 256.276 631.58 256.085 632.033 255.704C633.755 254.367 633.574 251.789 632.668 249.784C619.437 220.757 515.133 0 390.529 0H177.57Z">
+                      </path>
+                      <path d="M179.314 555.99L352.49 348.028H352.399C365.811 332.56 384.207 323.012 404.053 321.102L632.327 299.714C632.87 299.714 633.323 299.905 633.777 300.287C635.498 301.624 635.317 304.202 634.411 306.207C621.18 335.234 516.876 555.99 392.272 555.99H179.314Z">
+                      </path>
+                      <path d="M271.372 240.228C272.913 242.901 270.919 246.339 267.929 245.957L185.192 237.65C175.586 236.504 166.887 231.348 160.996 223.327L0.688176 5.53062C-0.942998 3.33451 0.506938 0.183594 3.13494 0.183594H127.829C128.917 0.183594 129.913 0.756527 130.457 1.71136L271.282 240.228H271.372Z">
+                      </path>
+                      <path d="M267.929 310.227C270.919 309.845 272.913 313.282 271.372 315.955H271.282L130.457 554.472C129.913 555.427 128.917 556 127.829 556H3.13494C0.506938 556 -0.942998 552.849 0.688176 550.653L160.996 332.856C166.887 324.835 175.586 319.679 185.192 318.534L267.929 310.227Z">
+                      </path>
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="bg-components-category-card-color-bg border-2 border-components-category-card-color-stroke border-solid flex-col flex gap-0 group items-center justify-start overflow-hidden relative rounded-themes-radius-large-card hover:border-components-category-card-color-stroke-hover w-[calc(theme(width.1/2)-12px)] md:w-[calc(theme(width.1/3)-18px)]">
+              <a title
+                 target
+                 class="flex flex-1 flex-col w-full flex-1"
+                 aria-label="Bags - Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae."
+                 data-component="helpers/a11y/linkwrapper"
+                 href="http://dart-dev-ziploc.vercel.app/"
+              >
+                <div class="aspect-picture duration-500 flex-row flex gap-2 items-center justify-center m-spacing-spacing-4 overflow-hidden relative scale-100 self-stretch transition z-10 md:group-hover:duration-500 md:group-hover:scale-105 md:group-hover:transition md:m-8">
+                  <img data-component="helpers/general/imagewrapper"
+                       alt="Category1"
+                       loading="lazy"
+                       width="346"
+                       height="260"
+                       decoding="async"
+                       data-nimg="1"
+                       sizes="100vw"
+                       srcset="/fpo/components-authorable-CategoryCard-image.png?w=640&amp;q=75 640w, /fpo/components-authorable-CategoryCard-image.png?w=750&amp;q=75 750w, /fpo/components-authorable-CategoryCard-image.png?w=828&amp;q=75 828w, /fpo/components-authorable-CategoryCard-image.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-CategoryCard-image.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-CategoryCard-image.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-CategoryCard-image.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75 3840w"
+                       src="/fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75"
+                       style="color: transparent; width: 100%; height: auto;"
+                  >
+                </div>
+                <div class="flex w-full flex-1">
+                  <div class="bg-components-category-card-color-content-bg flex-row flex gap-spacing-padding-large-3 items-end justify-start p-spacing-spacing-4 relative self-stretch w-full z-10 md:p-spacing-spacing-5">
+                    <div class="flex-1 flex-col flex h-full items-center items-stretch justify-start md:gap-spacing-space-between-large-3 relative">
+                      <div class="flex-1 font-header-small-xxSmall leading-header-small-xxSmall relative self-stretch text-components-category-card-color-title text-header-small-xxSmall text-left tracking-cardSmall md:text-header-small-small md:tracking-cardLarge">
+                        <span>
+                          Bags
+                        </span>
+                      </div>
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-1 mb-[-3px] pb-[3px] text-bodySans-small text-components-category-card-color-copy relative self-stretch">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="hidden md:block">
+                            Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hidden [&amp;>button]:w-[24px] [&amp;>button>div>span>svg]:!w-[20px] [&amp;>button>div>span>svg]:!top-0 md:block">
+                      <button aria-label="Bags"
+                              class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                              title="Bags"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span data-component="helpers/general/googlematerialsymbol">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 height="24"
+                                 viewbox="0 -960 960 960"
+                                 width="24"
+                            >
+                              <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z">
+                              </path>
+                            </svg>
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Small,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] block md:hidden fill-components-category-card-color-category-bg-5"
+                  >
+                    <svg width="225"
+                         height="196"
+                         viewbox="0 0 225 196"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M62.91 0L124.263 73.3104H124.231C128.983 78.7632 135.5 82.1292 142.531 82.8023L223.405 90.3421C223.597 90.3421 223.758 90.2747 223.918 90.1401C224.528 89.6689 224.464 88.7601 224.143 88.0532C219.456 77.8207 182.502 0 138.358 0H62.91Z">
+                      </path>
+                      <path d="M63.5276 195.997L124.881 122.686H124.849C129.6 117.233 136.118 113.867 143.149 113.194L224.022 105.655C224.215 105.655 224.375 105.722 224.536 105.856C225.146 106.328 225.082 107.237 224.761 107.943C220.073 118.176 183.12 195.997 138.975 195.997H63.5276Z">
+                      </path>
+                      <path d="M96.1424 84.6847C96.6882 85.6271 95.9819 86.8389 94.9225 86.7042L65.6103 83.7759C62.2071 83.372 59.125 81.5544 57.0382 78.727L0.243809 1.94964C-0.334088 1.17548 0.179599 0.0647201 1.11065 0.0647201H45.2876C45.6729 0.0647201 46.026 0.266689 46.2187 0.603284L96.1104 84.6847H96.1424Z">
+                      </path>
+                      <path d="M94.9225 109.36C95.9819 109.226 96.6882 110.438 96.1424 111.38H96.1104L46.2187 195.461C46.026 195.798 45.6729 196 45.2876 196H1.11065C0.179599 196 -0.334088 194.889 0.243809 194.115L57.0382 117.338C59.125 114.51 62.2071 112.693 65.6103 112.289L94.9225 109.36Z">
+                      </path>
+                    </svg>
+                  </span>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Large,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] hidden md:block fill-components-category-card-color-category-bg-5"
+                  >
+                    <svg width="636"
+                         height="556"
+                         viewbox="0 0 636 556"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M177.57 0L350.747 207.962H350.656C364.068 223.43 382.464 232.979 402.31 234.888L630.583 256.276C631.127 256.276 631.58 256.085 632.033 255.704C633.755 254.367 633.574 251.789 632.668 249.784C619.437 220.757 515.133 0 390.529 0H177.57Z">
+                      </path>
+                      <path d="M179.314 555.99L352.49 348.028H352.399C365.811 332.56 384.207 323.012 404.053 321.102L632.327 299.714C632.87 299.714 633.323 299.905 633.777 300.287C635.498 301.624 635.317 304.202 634.411 306.207C621.18 335.234 516.876 555.99 392.272 555.99H179.314Z">
+                      </path>
+                      <path d="M271.372 240.228C272.913 242.901 270.919 246.339 267.929 245.957L185.192 237.65C175.586 236.504 166.887 231.348 160.996 223.327L0.688176 5.53062C-0.942998 3.33451 0.506938 0.183594 3.13494 0.183594H127.829C128.917 0.183594 129.913 0.756527 130.457 1.71136L271.282 240.228H271.372Z">
+                      </path>
+                      <path d="M267.929 310.227C270.919 309.845 272.913 313.282 271.372 315.955H271.282L130.457 554.472C129.913 555.427 128.917 556 127.829 556H3.13494C0.506938 556 -0.942998 552.849 0.688176 550.653L160.996 332.856C166.887 324.835 175.586 319.679 185.192 318.534L267.929 310.227Z">
+                      </path>
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="bg-components-category-card-color-bg border-2 border-components-category-card-color-stroke border-solid flex-col flex gap-0 group items-center justify-start overflow-hidden relative rounded-themes-radius-large-card hover:border-components-category-card-color-stroke-hover w-[calc(theme(width.1/2)-12px)] md:w-[calc(theme(width.1/3)-18px)]">
+              <a title
+                 target
+                 class="flex flex-1 flex-col w-full flex-1"
+                 aria-label="Bags - Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae."
+                 data-component="helpers/a11y/linkwrapper"
+                 href="http://dart-dev-ziploc.vercel.app/"
+              >
+                <div class="aspect-picture duration-500 flex-row flex gap-2 items-center justify-center m-spacing-spacing-4 overflow-hidden relative scale-100 self-stretch transition z-10 md:group-hover:duration-500 md:group-hover:scale-105 md:group-hover:transition md:m-8">
+                  <img data-component="helpers/general/imagewrapper"
+                       alt="Category1"
+                       loading="lazy"
+                       width="346"
+                       height="260"
+                       decoding="async"
+                       data-nimg="1"
+                       sizes="100vw"
+                       srcset="/fpo/components-authorable-CategoryCard-image.png?w=640&amp;q=75 640w, /fpo/components-authorable-CategoryCard-image.png?w=750&amp;q=75 750w, /fpo/components-authorable-CategoryCard-image.png?w=828&amp;q=75 828w, /fpo/components-authorable-CategoryCard-image.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-CategoryCard-image.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-CategoryCard-image.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-CategoryCard-image.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75 3840w"
+                       src="/fpo/components-authorable-CategoryCard-image.png?w=3840&amp;q=75"
+                       style="color: transparent; width: 100%; height: auto;"
+                  >
+                </div>
+                <div class="flex w-full flex-1">
+                  <div class="bg-components-category-card-color-content-bg flex-row flex gap-spacing-padding-large-3 items-end justify-start p-spacing-spacing-4 relative self-stretch w-full z-10 md:p-spacing-spacing-5">
+                    <div class="flex-1 flex-col flex h-full items-center items-stretch justify-start md:gap-spacing-space-between-large-3 relative">
+                      <div class="flex-1 font-header-small-xxSmall leading-header-small-xxSmall relative self-stretch text-components-category-card-color-title text-header-small-xxSmall text-left tracking-cardSmall md:text-header-small-small md:tracking-cardLarge">
+                        <span>
+                          Bags
+                        </span>
+                      </div>
+                      <div class="font-bodySans-small leading-bodySans-small line-clamp-1 mb-[-3px] pb-[3px] text-bodySans-small text-components-category-card-color-copy relative self-stretch">
+                        <div class="richtext-wrapper"
+                             data-component="helpers/a11y/richtecta11ywrapper"
+                        >
+                          <div class="hidden md:block">
+                            Et delectus iste. Sed soluta iure officiis quo ipsum qui deleniti. Ducimus perferendis aut ipsum perferendis veritatis magnam eum voluptas culpa. Unde optio in saepe. Est earum voluptas voluptas ut quaerat qui molestiae.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hidden [&amp;>button]:w-[24px] [&amp;>button>div>span>svg]:!w-[20px] [&amp;>button>div>span>svg]:!top-0 md:block">
+                      <button aria-label="Bags"
+                              class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                              title="Bags"
+                      >
+                        <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                             data-component="helpers/general/button"
+                        >
+                          <span data-component="helpers/general/googlematerialsymbol">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 height="24"
+                                 viewbox="0 -960 960 960"
+                                 width="24"
+                            >
+                              <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z">
+                              </path>
+                            </svg>
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Small,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] block md:hidden fill-components-category-card-color-category-bg-6"
+                  >
+                    <svg width="225"
+                         height="196"
+                         viewbox="0 0 225 196"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M62.91 0L124.263 73.3104H124.231C128.983 78.7632 135.5 82.1292 142.531 82.8023L223.405 90.3421C223.597 90.3421 223.758 90.2747 223.918 90.1401C224.528 89.6689 224.464 88.7601 224.143 88.0532C219.456 77.8207 182.502 0 138.358 0H62.91Z">
+                      </path>
+                      <path d="M63.5276 195.997L124.881 122.686H124.849C129.6 117.233 136.118 113.867 143.149 113.194L224.022 105.655C224.215 105.655 224.375 105.722 224.536 105.856C225.146 106.328 225.082 107.237 224.761 107.943C220.073 118.176 183.12 195.997 138.975 195.997H63.5276Z">
+                      </path>
+                      <path d="M96.1424 84.6847C96.6882 85.6271 95.9819 86.8389 94.9225 86.7042L65.6103 83.7759C62.2071 83.372 59.125 81.5544 57.0382 78.727L0.243809 1.94964C-0.334088 1.17548 0.179599 0.0647201 1.11065 0.0647201H45.2876C45.6729 0.0647201 46.026 0.266689 46.2187 0.603284L96.1104 84.6847H96.1424Z">
+                      </path>
+                      <path d="M94.9225 109.36C95.9819 109.226 96.6882 110.438 96.1424 111.38H96.1104L46.2187 195.461C46.026 195.798 45.6729 196 45.2876 196H1.11065C0.179599 196 -0.334088 194.889 0.243809 194.115L57.0382 117.338C59.125 114.51 62.2071 112.693 65.6103 112.289L94.9225 109.36Z">
+                      </path>
+                    </svg>
+                  </span>
+                  <span aria-hidden="true"
+                        data-svg-url="/assets/CategoryCard/Breakpoint=Large,Brand=Vanilla.svg"
+                        class="absolute duration-400 ease-in group-hover:duration-500 group-hover:transition group-hover:translate-y-[2%] -top-[2%] transition-transform transition translate-y-[0] w-full [&amp;_svg]:h-auto [&amp;_svg]:w-full [object Object] hidden md:block fill-components-category-card-color-category-bg-6"
+                  >
+                    <svg width="636"
+                         height="556"
+                         viewbox="0 0 636 556"
+                         xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M177.57 0L350.747 207.962H350.656C364.068 223.43 382.464 232.979 402.31 234.888L630.583 256.276C631.127 256.276 631.58 256.085 632.033 255.704C633.755 254.367 633.574 251.789 632.668 249.784C619.437 220.757 515.133 0 390.529 0H177.57Z">
+                      </path>
+                      <path d="M179.314 555.99L352.49 348.028H352.399C365.811 332.56 384.207 323.012 404.053 321.102L632.327 299.714C632.87 299.714 633.323 299.905 633.777 300.287C635.498 301.624 635.317 304.202 634.411 306.207C621.18 335.234 516.876 555.99 392.272 555.99H179.314Z">
+                      </path>
+                      <path d="M271.372 240.228C272.913 242.901 270.919 246.339 267.929 245.957L185.192 237.65C175.586 236.504 166.887 231.348 160.996 223.327L0.688176 5.53062C-0.942998 3.33451 0.506938 0.183594 3.13494 0.183594H127.829C128.917 0.183594 129.913 0.756527 130.457 1.71136L271.282 240.228H271.372Z">
+                      </path>
+                      <path d="M267.929 310.227C270.919 309.845 272.913 313.282 271.372 315.955H271.282L130.457 554.472C129.913 555.427 128.917 556 127.829 556H3.13494C0.506938 556 -0.942998 552.849 0.688176 550.653L160.996 332.856C166.887 324.835 175.586 319.679 185.192 318.534L267.929 310.227Z">
+                      </path>
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="flex items-center align-center flex justify-center w-full [&amp;>a]:w-full md:mt-components-generic-card-listing-spacing-large-button-margin-top mt-components-generic-card-listing-spacing-small-button-margin-top md:[&amp;>a]:w-auto">
+            <a aria-label="View All"
+               class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+               href="http://dart-dev-ziploc.vercel.app/"
+            >
+              <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                   data-component="helpers/general/button"
+              >
+                <span>
+                  View All
+                </span>
+              </div>
+            </a>
+          </div>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body mt-spacing-spacing-5 self-start">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,30 @@
+{
+  "namespace": "Foundation.Dart",
+  "items": {
+    "includes": [
+      {
+        "name": "Foundation-Templates",
+        "path": "/sitecore/templates/Foundation/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Foundation-JSS-Settings-Template",
+        "path": "/sitecore/templates/Foundation/JSS Experience Accelerator/Multisite/JSS Settings",
+        "scope": "singleItem",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Foundation-JSS-Layout",
+        "path": "/sitecore/layout/Layouts/Foundation/JSS Experience Accelerator/Presentation/JSS Layout",
+        "scope": "singleItem",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      }
+    ]
+  },
+  "leprechaun": {
+    "configuration": {
+      "@extends": "SCJ.Foundation",
+      "@name": "Foundation.Dart"
+    }
+  }
+}

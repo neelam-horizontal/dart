@@ -1,0 +1,141 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Stats Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div data-component="authorable/stats">
+      <div class="flex h-[11px] overflow-hidden transform">
+        <div class="bg-colors-accent-2-400 w-1/4 relative before:absolute before:content-[&quot;&quot;] before:h-full before:w-[5px] before:bg-inherit before:right-[-5px]">
+        </div>
+        <div class="bg-colors-brand-2-400 w-1/4 skew-x-[40deg] relative before:absolute before:content-[&quot;&quot;] before:h-full before:w-[5px] before:bg-inherit before:right-[-5px]">
+        </div>
+        <div class="bg-colors-accent-1-400 w-1/4 skew-x-[40deg] z-[9]">
+        </div>
+        <div class="bg-colors-brand-1-400 w-1/4 relative after:absolute after:content-[&quot;&quot;] after:h-full after:w-[5px] after:bg-inherit after:left-[-5px]">
+        </div>
+      </div>
+      <div class="flex bg-components-stats-bg-section-inner md:py-components-stats-spacing-large-padding-y md:px-components-stats-spacing-large-padding-x py-components-stats-spacing-small-padding-y px-components-stats-spacing-small-padding-x relative">
+        <div class="container mx-auto">
+          <img data-component="helpers/general/imagewrapper"
+               alt="Stats Background Image"
+               fetchpriority="high"
+               width="1440"
+               height="237"
+               decoding="async"
+               data-nimg="1"
+               class="absolute left-0 top-0 hidden md:block"
+               sizes="100vw"
+               srcset="/fpo/components-authorable-Stats%20Brand=Off.png?w=640&amp;q=75 640w, /fpo/components-authorable-Stats%20Brand=Off.png?w=750&amp;q=75 750w, /fpo/components-authorable-Stats%20Brand=Off.png?w=828&amp;q=75 828w, /fpo/components-authorable-Stats%20Brand=Off.png?w=1080&amp;q=75 1080w, /fpo/components-authorable-Stats%20Brand=Off.png?w=1200&amp;q=75 1200w, /fpo/components-authorable-Stats%20Brand=Off.png?w=1920&amp;q=75 1920w, /fpo/components-authorable-Stats%20Brand=Off.png?w=2048&amp;q=75 2048w, /fpo/components-authorable-Stats%20Brand=Off.png?w=3840&amp;q=75 3840w"
+               src="/fpo/components-authorable-Stats%20Brand=Off.png?w=3840&amp;q=75"
+               style="color: transparent; width: 100%; height: auto;"
+          >
+          <div class="md:py-components-stats-spacing-large-inner-padding-y md:px-components-stats-spacing-large-inner-padding-x py-components-stats-spacing-small-inner-padding-y px-components-stats-spacing-small-inner-padding-x bg-components-icon-card-listing-color-inner-bg rounded-themes-radius-large-general flex flex-col items-center relative z-10">
+            <div class="mb-components-top-title-spacing-small-margin-bottom mt-spacing-spacing-2 md:mt-0 md:mb-components-top-title-spacing-large-margin-bottom md:gap-components-top-title-spacing-large-title-margin-bottom gap-components-top-title-spacing-small-title-margin-bottom flex flex-col items-center">
+              <div class="md:font-header-large-large md:leading-header-large-large md:text-header-large-large font-header-small-large leading-header-small-large text-header-small-large text-components-stats-title text-center">
+                <h2>
+                  Stat Section
+                </h2>
+              </div>
+              <div class="md:text-bodySans-medium md:font-bodySans-medium md:leading-bodySans-medium text-bodySans-small font-bodySans-small leading-bodySans-small text-center text-components-stats-copy">
+                <div class="richtext-wrapper"
+                     data-component="helpers/a11y/richtecta11ywrapper"
+                >
+                  <div>
+                    Brief description text. Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="w-full">
+              <div class="stats-wrapper flex md:flex-row flex-wrap gap-components-stats-spacing-large-container-space-between text-center justify-center flex-col">
+                <div class="flex items-center flex-1 gap-components-stats-spacing-stat-text-space-between flex-col">
+                  <div class="text-header-medium-xxSmall font-header-medium-xxSmall leading-header-medium-xxSmall p-spacing-spacing-2 text-components-stats-supporting-text block">
+                    <p>
+                      Stat Callout
+                    </p>
+                  </div>
+                  <div class="md:text-header-large-xLarge md:font-header-large-xLarge md:leading-header-large-xLarge text-header-large-large font-header-large-large leading-header-large-large p-spacing-spacing-2 text-components-stats-stat-text">
+                    <span>
+                      00%
+                    </span>
+                  </div>
+                </div>
+                <div class="flex items-center flex-1 gap-components-stats-spacing-stat-text-space-between flex-col">
+                  <div class="text-header-medium-xxSmall font-header-medium-xxSmall leading-header-medium-xxSmall p-spacing-spacing-2 text-components-stats-supporting-text block">
+                    <p>
+                      Stat Callout
+                    </p>
+                  </div>
+                  <div class="md:text-header-large-xLarge md:font-header-large-xLarge md:leading-header-large-xLarge text-header-large-large font-header-large-large leading-header-large-large p-spacing-spacing-2 text-components-stats-stat-text">
+                    <span>
+                      00%
+                    </span>
+                  </div>
+                </div>
+                <div class="flex items-center flex-1 gap-components-stats-spacing-stat-text-space-between flex-col">
+                  <div class="text-header-medium-xxSmall font-header-medium-xxSmall leading-header-medium-xxSmall p-spacing-spacing-2 text-components-stats-supporting-text block">
+                    <p>
+                      Stat Callout
+                    </p>
+                  </div>
+                  <div class="md:text-header-large-xLarge md:font-header-large-xLarge md:leading-header-large-xLarge text-header-large-large font-header-large-large leading-header-large-large p-spacing-spacing-2 text-components-stats-stat-text">
+                    <span>
+                      00%
+                    </span>
+                  </div>
+                </div>
+                <div class="flex items-center flex-1 gap-components-stats-spacing-stat-text-space-between flex-col">
+                  <div class="text-header-medium-xxSmall font-header-medium-xxSmall leading-header-medium-xxSmall p-spacing-spacing-2 text-components-stats-supporting-text block">
+                    <p>
+                      Stat Callout
+                    </p>
+                  </div>
+                  <div class="md:text-header-large-xLarge md:font-header-large-xLarge md:leading-header-large-xLarge text-header-large-large font-header-large-large leading-header-large-large p-spacing-spacing-2 text-components-stats-stat-text">
+                    <span>
+                      00%
+                    </span>
+                  </div>
+                </div>
+                <div class="flex items-center flex-1 gap-components-stats-spacing-stat-text-space-between flex-col">
+                  <div class="text-header-medium-xxSmall font-header-medium-xxSmall leading-header-medium-xxSmall p-spacing-spacing-2 text-components-stats-supporting-text block">
+                    <p>
+                      Stat Callout
+                    </p>
+                  </div>
+                  <div class="md:text-header-large-xLarge md:font-header-large-xLarge md:leading-header-large-xLarge text-header-large-large font-header-large-large leading-header-large-large p-spacing-spacing-2 text-components-stats-stat-text">
+                    <span>
+                      00%
+                    </span>
+                  </div>
+                </div>
+                <div class="flex items-center flex-1 gap-components-stats-spacing-stat-text-space-between flex-col">
+                  <div class="text-header-medium-xxSmall font-header-medium-xxSmall leading-header-medium-xxSmall p-spacing-spacing-2 text-components-stats-supporting-text block">
+                    <p>
+                      Stat Callout
+                    </p>
+                  </div>
+                  <div class="md:text-header-large-xLarge md:font-header-large-xLarge md:leading-header-large-xLarge text-header-large-large font-header-large-large leading-header-large-large p-spacing-spacing-2 text-components-stats-stat-text">
+                    <span>
+                      00%
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex h-[11px] overflow-hidden transform">
+        <div class="bg-colors-accent-2-400 w-1/4 relative before:absolute before:content-[&quot;&quot;] before:h-full before:w-[5px] before:bg-inherit before:right-[-5px]">
+        </div>
+        <div class="bg-colors-brand-2-400 w-1/4 skew-x-[40deg] relative before:absolute before:content-[&quot;&quot;] before:h-full before:w-[5px] before:bg-inherit before:right-[-5px]">
+        </div>
+        <div class="bg-colors-accent-1-400 w-1/4 skew-x-[40deg] z-[9]">
+        </div>
+        <div class="bg-colors-brand-1-400 w-1/4 relative after:absolute after:content-[&quot;&quot;] after:h-full after:w-[5px] after:bg-inherit after:left-[-5px]">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

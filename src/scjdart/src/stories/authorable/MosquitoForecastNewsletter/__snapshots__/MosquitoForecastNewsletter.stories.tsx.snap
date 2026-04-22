@@ -1,0 +1,96 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/MosquitoForcast/MosquitoForecastNewsletter Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div id="newsletter-sign-up-landing"
+         class="md:px-components-contact-us-promo-spacing-large-padding-x md:py-components-contact-us-promo-spacing-large-padding-y"
+         data-component="authorable/mosquitoforecastnewsletter"
+    >
+      <div class="flex-col flex justify-end p-spacing-padding-large-3 relative md:flex-row md:px-spacing-padding-large-4 md:py-spacing-padding-large-4 md:rounded-3xl">
+        <div class="flex items-center left-0 overflow-hidden top-0 w-full md:absolute md:h-full md:rounded-3xl">
+          <img data-component="helpers/general/imagewrapper"
+               alt="Background Image"
+               loading="lazy"
+               width="1440"
+               height="861"
+               decoding="async"
+               data-nimg="1"
+               class="left-0 relative w-full h-full rounded-2xl"
+               srcset="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/off/dev/forecast/offcast-promo-bg.gif?h=861&amp;iar=0&amp;w=1440 1x, https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/off/dev/forecast/offcast-promo-bg.gif?h=861&amp;iar=0&amp;w=1440 2x"
+               src="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/off/dev/forecast/offcast-promo-bg.gif?h=861&amp;iar=0&amp;w=1440"
+               style="color: transparent;"
+          >
+        </div>
+        <div class="bg-color-grayscale-base-white flex-col flex gap-spacing-space-between-large-4 px-spacing-padding-small-5 py-spacing-padding-medium-5 rounded-2xl md:p-spacing-padding-large-5 relative">
+          <div class="text-header-small-medium font-header-small-medium leading-header-small-medium font-extrabold text-components-contact-us-promo-color-default-title">
+            Get your local 7-day mosquito forecast weekly
+          </div>
+          <form class="flex flex-col gap-spacing-space-between-large-3 relative md:flex-row [&amp;_input]:w-full justify-center md:items-start items-stretch">
+            <div>
+              <input class="border flex-1 min-h-14 focus:-m-px px-components-text-field-input-padding-x py-components-text-field-input-padding-y rounded-full self-stretch text-bodySans-medium font-bodySans-medium leading-bodySans-medium text-components-text-field-input-field-default focus:text-components-text-field-input-field-focused focus:border-2 focus:outline-none focus:bg-components-text-field-bg-focused border-components-text-field-border-default focus:border-components-text-field-border-focused"
+                     placeholder="Enter Email Address"
+                     type="email"
+              >
+              <p class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+              </p>
+            </div>
+            <div>
+              <div class="flex flex-col flex-1 self-stretch">
+                <div class="border flex-1 flex group items-center justify-center min-h-14 relative rounded-full self-stretch self-stretch focus-within:border-2 focus-within:outline-components-text-field-border-focused focus-within:bg-components-text-field-bg-focused border-components-text-field-border-default">
+                  <input placeholder="Enter Location"
+                         class="flex-1 min-h-14 outline-0 focus:-m-px px-components-text-field-input-padding-x py-components-text-field-input-padding-y rounded-full self-stretch text-bodySans-medium font-bodySans-medium leading-bodySans-medium bg-transparent text-components-text-field-input-field-default focus:text-components-text-field-input-field-focused active:text-components-text-field-input-field-focused pr-12"
+                         aria-label="Enter Location"
+                         aria-autocomplete="list"
+                         aria-haspopup="true"
+                         autocomplete="off"
+                         id="forcastSearchInput"
+                         type="text"
+                         value
+                  >
+                </div>
+              </div>
+              <p class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+              </p>
+            </div>
+            <button aria-label="Subscribe now"
+                    class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+            >
+              <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                   data-component="helpers/general/button"
+              >
+                <span>
+                  Subscribe now
+                </span>
+              </div>
+            </button>
+          </form>
+          <div class="flex-col flex gap-spacing-margin-large-3 items-start justify-center pt-spacing-margin-large-2 self-stretch md:flex-row">
+            <div>
+              <div class="flex gap-forms-checkbox-spacing-space-between items-start mb-4 w-full md:w-[355px]">
+                <input class="bg-forms-checkbox-color-checkbox-default bg-gray-100 border-gray-300 border h-6 rounded-forms-checkbox-spacing-radius text-blue-600 w-6 shrink-0"
+                       id="forcastCheckbox"
+                       type="checkbox"
+                >
+                <label class="flex-1 font-bodySans-medium leading-bodySans-medium text-bodySans-medium text-components-contact-us-promo-color-default-title [&amp;_a]:font-bodySans-medium-underline [&amp;_a]:leading-bodySans-medium-underline [&amp;_a]:text-bodySans-medium-underline [&amp;_a]:text-components-hyperlink-color-dark-default [&amp;_a]:inline-block"
+                       for="forcastCheckbox"
+                >
+                  <div>
+                    I would like to receive my local mosquito forecast and confirm that I am 18 years or older and have read the privacy notice.
+                  </div>
+                </label>
+              </div>
+              <div class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+              </div>
+            </div>
+            <div>
+              <div class="font-bodySans-xSmall text-bodySans-xSmall leading-bodySans-xSmall text-components-text-field-supporting-text-destructive mt-components-text-field-supporting-text-padding-top hidden">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

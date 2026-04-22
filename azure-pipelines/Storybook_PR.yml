@@ -1,0 +1,44 @@
+steps:
+  - powershell: |
+      npm i -g vercel
+
+    displayName: 'Perform Installing Vercel CLI'
+
+  # Build & Deploy StoryBook - Vercel
+  - task: PowerShell@2
+    inputs:
+      targetType: 'inline'
+      script: |
+        Set-Location $(System.DefaultWorkingDirectory)\src\scjdart
+        echo "renaming 'middleware.ts' to 'middleware.ts.ignore' to not have middleware in Storybook"
+        $PreviewstorybookDeployUrl = vercel --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN) -A .\vercel-storybook.json --archive=tgz
+        echo "$PreviewstorybookDeployUrl"
+        echo "##vso[task.setvariable variable=PreviewstorybookDeployUrl]$PreviewstorybookDeployUrl"
+        echo "renaming 'middleware.ts.ignore' back to 'middleware.ts' after deploying to Storybook"
+        npx playwright install
+        npm run test:storybook -- --url $PreviewstorybookDeployUrl --no-index-json
+    displayName: 'Build & Deploy Vercel Storybook and run Snapshot tests'
+
+  - task: PublishBuildArtifacts@1
+    displayName: 'Publish Artifacts: test:storybook'
+    inputs:
+      PathtoPublish: '$(Build.SourcesDirectory)\src\scjdart\src\stories'
+
+    condition: always() # this step will always run, even if the pipeline is cancelled or failed
+
+  ## Setting Alias (Switching) for Vercel Storybook
+  #- task: PowerShell@2
+  #  inputs:
+  #    targetType: 'inline'
+  #    script: |
+  #      vercel alias $(PreviewstorybookDeployUrl) $(Preview_alias_url_storybook) --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN)
+  #      echo "Vercel Aliasing Complete!"
+  #  displayName: 'Setting Alias (Switching) Vercel Storybook'
+
+  # Perform Health Check - Vercel App
+  - task: PowerShell@2
+    displayName: 'Perform Health Check'
+    inputs:
+      targetType: filePath
+      filePath: './azure-pipelines/Perfromhealthcheck.ps1'
+      arguments: '-Url $(PreviewstorybookDeployUrl)?x-vercel-protection-bypass=$(VERCEL_PROTECTION_BYPASS)'

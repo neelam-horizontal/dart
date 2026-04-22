@@ -1,0 +1,44 @@
+{
+  "namespace": "Project.Dart",
+  "references": ["Foundation.Dart", "Feature.Dart"],
+  "items": {
+    "includes": [
+      {
+        "name": "Project-Templates",
+        "path": "/sitecore/templates/Project/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete",
+        "database": "master"
+      },
+      {
+        "name": "Project-Layouts-Dart",
+        "path": "/sitecore/layout/Layouts/Project/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete",
+        "database": "master"
+      },
+      {
+        "name": "Project-Renderings-Dart",
+        "path": "/sitecore/layout/Renderings/Project/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete",
+        "database": "master"
+      },
+      {
+        "name": "Project-Templates-Branches-Dart",
+        "path": "/sitecore/templates/Branches/Project/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete",
+        "database": "master"
+      },
+      {
+        "name": "Project-PlaceholderSetting-Dart",
+        "path": "/sitecore/layout/Placeholder Settings/Project/Dart",
+        "allowedPushOperations": "CreateUpdateAndDelete",
+        "database": "master"
+      }
+    ]
+  },
+  "leprechaun": {
+    "configuration": {
+      "@extends": "SCJ.Foundation",
+      "@name": "Project.Dart"
+    }
+  }
+}

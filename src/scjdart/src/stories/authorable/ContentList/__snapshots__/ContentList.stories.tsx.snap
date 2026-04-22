@@ -1,0 +1,156 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/ContentList Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-content-list-color-bg"
+         data-component="authorable/contentlist"
+         tabindex="-1"
+    >
+      <div class="container mx-auto">
+        <div class="content-list text-components-content-list-color-body group-[.layoutWrapper]:p-0 md:p-spacing-spacing-10 py-components-content-list-spacing-small-padding-y px-components-content-list-spacing-small-padding-x">
+          <div class="mb-spacing-spacing-5 md:mb-spacing-spacing-7 gap-spacing-spacing-4 md:gap-spacing-spacing-5 flex flex-col">
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-header-small-medium leading-header-small-medium text-components-content-list-color-title text-header-small-medium md:font-header-medium-medium md:leading-header-medium-medium md:text-header-medium-medium lg:font-header-large-medium lg:leading-header-large-medium lg:text-header-large-medium">
+                Category Content List
+              </div>
+            </div>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-header-small-xSmall leading-header-small-xSmall text-header-small-xSmall md:font-header-medium-xSmall md:leading-header-medium-xSmall md:text-header-medium-xSmall lg:font-header-large-xSmall lg:leading-header-large-xSmall lg:text-header-large-xSmall">
+                Borem ipsum dolor sit amet, consectetur adipiscing elit.
+              </div>
+            </div>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-content-list-color-title md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium lg:font-bodySans-large lg:leading-bodySans-large lg:text-bodySans-large">
+                Lorem ipsum dolor sit amet consectetur. Consequat at morbi nunc nec tortor nunc.
+Borem ipsum dolor sit amet, consectetur adipiscing elit.
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-spacing-spacing-2 mb-spacing-spacing-5 md:mb-spacing-spacing-6 last-of-type:mb-0"
+               data-id="0"
+          >
+            <span class="fill-components-content-list-color-body font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium"
+                  data-component="helpers/general/googlematerialsymbol"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg"
+                   height="24"
+                   viewbox="0 -960 960 960"
+                   width="24"
+              >
+                <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z">
+                </path>
+              </svg>
+            </span>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="flex-1 [&amp;_img]:mt-spacing-spacing-4 md:[&amp;_img]:mt-spacing-spacing-7 [&amp;_img]:rounded-themes-radius-small-image md:[&amp;_img]:rounded-themes-radius-small-image [&amp;_img]:mx-auto [&amp;>ul]:list-disc [&amp;>ul]:ml-spacing-spacing-5 [&amp;>.scWebEditInput>.ql-editor>ul]:list-disc [&amp;>.scWebEditInput>.ql-editor>ul]:ml-spacing-spacing-5 font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium">
+                Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum.
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-spacing-spacing-2 mb-spacing-spacing-5 md:mb-spacing-spacing-6 last-of-type:mb-0"
+               data-id="1"
+          >
+            <span class="fill-components-content-list-color-body font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium"
+                  data-component="helpers/general/googlematerialsymbol"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg"
+                   height="24"
+                   viewbox="0 -960 960 960"
+                   width="24"
+              >
+                <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z">
+                </path>
+              </svg>
+            </span>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="flex-1 [&amp;_img]:mt-spacing-spacing-4 md:[&amp;_img]:mt-spacing-spacing-7 [&amp;_img]:rounded-themes-radius-small-image md:[&amp;_img]:rounded-themes-radius-small-image [&amp;_img]:mx-auto [&amp;>ul]:list-disc [&amp;>ul]:ml-spacing-spacing-5 [&amp;>.scWebEditInput>.ql-editor>ul]:list-disc [&amp;>.scWebEditInput>.ql-editor>ul]:ml-spacing-spacing-5 font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium">
+                Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum.
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-spacing-spacing-2 mb-spacing-spacing-5 md:mb-spacing-spacing-6 last-of-type:mb-0"
+               data-id="2"
+          >
+            <span class="fill-components-content-list-color-body font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium"
+                  data-component="helpers/general/googlematerialsymbol"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg"
+                   height="24"
+                   viewbox="0 -960 960 960"
+                   width="24"
+              >
+                <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z">
+                </path>
+              </svg>
+            </span>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="flex-1 [&amp;_img]:mt-spacing-spacing-4 md:[&amp;_img]:mt-spacing-spacing-7 [&amp;_img]:rounded-themes-radius-small-image md:[&amp;_img]:rounded-themes-radius-small-image [&amp;_img]:mx-auto [&amp;>ul]:list-disc [&amp;>ul]:ml-spacing-spacing-5 [&amp;>.scWebEditInput>.ql-editor>ul]:list-disc [&amp;>.scWebEditInput>.ql-editor>ul]:ml-spacing-spacing-5 font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium">
+                Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum.
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-spacing-spacing-2 mb-spacing-spacing-5 md:mb-spacing-spacing-6 last-of-type:mb-0"
+               data-id="3"
+          >
+            <span class="fill-components-content-list-color-body font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium"
+                  data-component="helpers/general/googlematerialsymbol"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg"
+                   height="24"
+                   viewbox="0 -960 960 960"
+                   width="24"
+              >
+                <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z">
+                </path>
+              </svg>
+            </span>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="flex-1 [&amp;_img]:mt-spacing-spacing-4 md:[&amp;_img]:mt-spacing-spacing-7 [&amp;_img]:rounded-themes-radius-small-image md:[&amp;_img]:rounded-themes-radius-small-image [&amp;_img]:mx-auto [&amp;>ul]:list-disc [&amp;>ul]:ml-spacing-spacing-5 [&amp;>.scWebEditInput>.ql-editor>ul]:list-disc [&amp;>.scWebEditInput>.ql-editor>ul]:ml-spacing-spacing-5 font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium">
+                Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum.
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-spacing-spacing-2 mb-spacing-spacing-5 md:mb-spacing-spacing-6 last-of-type:mb-0"
+               data-id="4"
+          >
+            <span class="fill-components-content-list-color-body font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium"
+                  data-component="helpers/general/googlematerialsymbol"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg"
+                   height="24"
+                   viewbox="0 -960 960 960"
+                   width="24"
+              >
+                <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z">
+                </path>
+              </svg>
+            </span>
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div class="flex-1 [&amp;_img]:mt-spacing-spacing-4 md:[&amp;_img]:mt-spacing-spacing-7 [&amp;_img]:rounded-themes-radius-small-image md:[&amp;_img]:rounded-themes-radius-small-image [&amp;_img]:mx-auto [&amp;>ul]:list-disc [&amp;>ul]:ml-spacing-spacing-5 [&amp;>.scWebEditInput>.ql-editor>ul]:list-disc [&amp;>.scWebEditInput>.ql-editor>ul]:ml-spacing-spacing-5 font-bodySans-small leading-bodySans-small text-bodySans-small md:font-bodySans-medium md:leading-bodySans-medium md:text-bodySans-medium">
+                Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

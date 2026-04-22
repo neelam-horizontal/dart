@@ -1,0 +1,83 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Landmarks/Breadcrumb Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="bg-components-breadcrumb-color-bg">
+      <div class="container mx-auto">
+        <div data-component="authorable/landmarks/breadcrumbs"
+             data-testid="breadcrumbs"
+        >
+          <div class="px-components-breadcrumb-spacing-small-padding-x bg-components-breadcrumb-color-bg flex-row flex gap-components-breadcrumb-spacing-small-space-between items-center justify-start no-scrollbar py-components-breadcrumb-spacing-small-padding-y w-full whitespace-nowrap">
+            <nav class="flex flex-1 flex-nowrap flex-row gap-components-breadcrumb-spacing-small-space-between items-center justify-start no-scrollbar overflow-y-clip overflow-x-auto relative whitespace-nowrap"
+                 aria-label="Breadcrumb"
+            >
+              <ol class="flex">
+                <li class="flex-row flex gap-components-breadcrumb-spacing-large-space-between items-center justify-start relative shrink-0">
+                  <a title="Home"
+                     class="flex items-center justify-start relative font-bodySans-small leading-bodySans-small text-bodySans-small text-components-breadcrumb-color-breadcrumb-link-default text-left tracking-tighter hover:text-components-breadcrumb-color-breadcrumb-link-hover hover:underline"
+                     aria-label="Home"
+                     data-component="helpers/a11y/linkwrapper"
+                     href="/"
+                  >
+                    <div>
+                      Home
+                    </div>
+                  </a>
+                  <span class="fill-components-breadcrumb-color-icon-divider shrink-0 [&amp;>svg]:w-4 [&amp;>svg]:h-4"
+                        data-component="helpers/general/googlematerialsymbol"
+                        aria-hidden="true"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         height="24"
+                         viewbox="0 -960 960 960"
+                         width="24"
+                    >
+                      <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                      </path>
+                    </svg>
+                  </span>
+                </li>
+                <li class="flex-row flex gap-components-breadcrumb-spacing-large-space-between items-center justify-start relative shrink-0">
+                  <a title="Dev"
+                     class="flex items-center justify-start relative font-bodySans-small leading-bodySans-small text-bodySans-small text-components-breadcrumb-color-breadcrumb-link-default text-left tracking-tighter hover:text-components-breadcrumb-color-breadcrumb-link-hover hover:underline"
+                     aria-label="Dev"
+                     data-component="helpers/a11y/linkwrapper"
+                     href="/dev"
+                  >
+                    <div>
+                      Dev
+                    </div>
+                  </a>
+                  <span class="fill-components-breadcrumb-color-icon-divider shrink-0 [&amp;>svg]:w-4 [&amp;>svg]:h-4"
+                        data-component="helpers/general/googlematerialsymbol"
+                        aria-hidden="true"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         height="24"
+                         viewbox="0 -960 960 960"
+                         width="24"
+                    >
+                      <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                      </path>
+                    </svg>
+                  </span>
+                </li>
+                <li class="flex-row flex gap-components-breadcrumb-spacing-large-space-between items-center justify-start relative shrink-0">
+                  <span class="flex font-bodySans-small leading-bodySans-small text-bodySans-small items-center justify-start relative text-components-breadcrumb-color-breadcrumb-link-active text-left tracking-tighter">
+                    Vanilla Dev Accordion
+                  </span>
+                </li>
+              </ol>
+            </nav>
+            <div class="absolute w-[12px] h-[36px] right-[16px]"
+                 style="background: linear-gradient(90deg, rgba(255, 255, 255, 0) -4.17%, rgb(255, 255, 255) 104.17%);"
+            >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

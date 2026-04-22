@@ -1,0 +1,338 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Heroes/Article Hero Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="product-information-wrapper bg-components-article-hero-color-bg component mb-components-hero-internal-spacing-large-button-margin-top overflow-hidden"
+         data-component="authorable/heroes/articlehero"
+    >
+      <div class="container mx-auto">
+        <div class="grid  gap-components-article-hero-spacing-small-content-margin-top md:gap-8 md:grid-cols-2 grid-cols-1 md:py-components-article-hero-spacing-large-padding-y md:px-components-article-hero-spacing-large-padding-x">
+          <div class="component-content md:px-0 justify-center px-components-article-hero-spacing-small-padding-x pb-components-article-hero-spacing-small-padding-y md:pb-0 flex flex-col h-full order-last md:order-first">
+            <div class="flex mb-components-article-hero-spacing-small-label-share-margin-bottom md:mb-components-article-hero-spacing-large-label-share-margin-bottom">
+              <div class="ml-auto order-2">
+                <span class="print:hidden relative z-10"
+                      data-component="helpers/general/sharebutton"
+                >
+                  <button aria-label="Share">
+                    <span class="fill-themes-text-color-brand1 hover:fill-colors-brand-1-500"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M720-80q-50 0-85-35t-35-85q0-7 1-14.5t3-13.5L322-392q-17 15-38 23.5t-44 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q23 0 44 8.5t38 23.5l282-164q-2-6-3-13.5t-1-14.5q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-23 0-44-8.5T638-672L356-508q2 6 3 13.5t1 14.5q0 7-1 14.5t-3 13.5l282 164q17-15 38-23.5t44-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </span>
+              </div>
+            </div>
+            <div class="field-heroArticleTitle">
+              <h2 class="article-title font-header-small-large leading-header-small-large text-header-small-large text-components-article-hero-color-headline relative mb-components-article-hero-spacing-small-title-margin-bottom md:font-header-large-large md:leading-header-large-large md:text-header-large-large md:mb-components-article-hero-spacing-large-title-margin-bottom">
+                Fabulously fluffy French toast
+              </h2>
+            </div>
+            <div>
+              <div class="flex flex-wrap mb-components-article-hero-spacing-small-details-margin-bottom md:mb-components-article-hero-spacing-large-details-margin-bottom">
+                <img data-component="helpers/general/imagewrapper"
+                     alt
+                     loading="lazy"
+                     width="380"
+                     height="214"
+                     decoding="async"
+                     data-nimg="1"
+                     class="article-author-image rounded-radius-radius-8 object-cover w-[64px] h-[64px] mr-components-article-hero-spacing-large-author-thumbnail-margin-left"
+                     srcset="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/header/media.png?h=214&amp;iar=0&amp;w=380 1x, https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/header/media.png?h=214&amp;iar=0&amp;w=380 2x"
+                     src="https://edge.sitecorecloud.io/scjohnsonan1996-dart-dev-0055/media/project/dart/ziploc/dev/header/media.png?h=214&amp;iar=0&amp;w=380"
+                     style="color: transparent;"
+                >
+                <div class="flex flex-col justify-center">
+                  <span class="article-author-name text-components-article-hero-color-detail-text font-semibold">
+                    <span>
+                      Author Name
+                    </span>
+                  </span>
+                  <span class="article-publish-date hidden text-components-article-hero-color-detail-text">
+                    <span>
+                      12/26/2023
+                    </span>
+                    <input id="hdnPublishedTimeStamp"
+                           type="hidden"
+                           value="1703548800000"
+                           name="hdnPublishedTimeStamp"
+                    >
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="field-heroArticleDescription mb-components-hero-internal-spacing-small-button-margin-top md:mb-components-hero-internal-spacing-large-button-margin-top">
+              <div class="richtext-wrapper"
+                   data-component="helpers/a11y/richtecta11ywrapper"
+              >
+                <div class="article-description relative font-bodySans-medium text-bodySans-medium leading-bodySans-medium md:font-bodySans-large md:text-bodySans-large md:leading-bodySans-large text-components-product-information-color-body">
+                  This holiday season, don’t let all of your focus on holiday dinners and desserts hinder the most important meal of the day. After all, half the fun about Christmas morning is watching the kids fall into a food-induced nap session. With this super simple and uber-scrumptious recipe, they won’t be able to resist.
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-row mb-components-article-hero-spacing-small-stats-margin-bottom md:mb-components-article-hero-spacing-large-stats-margin-bottom">
+              <div class="flex">
+                <div class="flex flex-col gap-spacing-spacing-2">
+                  <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-hero-color-detail-text leading-bodySans-small-semibold">
+                    <p>
+                      Prep time
+                    </p>
+                  </div>
+                  <div class="font-header-large-xSmall text-header-large-xSmall text-components-stats-stat-text leading-header-large-xSmall">
+                  </div>
+                </div>
+                <div class="min-h-[1em] w-0.5 self-stretch bg-components-article-hero-color-divider mx-components-article-hero-spacing-small-space-between md:mx-components-article-hero-spacing-large-space-between">
+                </div>
+              </div>
+              <div class="flex">
+                <div class="flex flex-col gap-spacing-spacing-2">
+                  <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-hero-color-detail-text leading-bodySans-small-semibold">
+                    <p>
+                      Cook time
+                    </p>
+                  </div>
+                  <div class="font-header-large-xSmall text-header-large-xSmall text-components-stats-stat-text leading-header-large-xSmall">
+                    <span>
+                      55min
+                    </span>
+                  </div>
+                </div>
+                <div class="min-h-[1em] w-0.5 self-stretch bg-components-article-hero-color-divider mx-components-article-hero-spacing-small-space-between md:mx-components-article-hero-spacing-large-space-between">
+                </div>
+              </div>
+              <div class="flex">
+                <div class="flex flex-col gap-spacing-spacing-2">
+                  <div class="font-bodySans-small-semibold text-bodySans-small-semibold text-components-article-hero-color-detail-text leading-bodySans-small-semibold">
+                    <p>
+                      Servings
+                    </p>
+                  </div>
+                  <div class="font-header-large-xSmall text-header-large-xSmall text-components-stats-stat-text leading-header-large-xSmall">
+                    <span>
+                      4
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="field-heroArticletext relative [&amp;_a]:w-full md:[&amp;_a]:w-auto">
+              <a aria-label="Optional CTA"
+                 class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                 href="/"
+              >
+                <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                     data-component="helpers/general/button"
+                >
+                  <span>
+                    Optional CTA
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="md:p-0 pt-components-article-hero-spacing-small-padding-y px-components-article-hero-spacing-small-padding-x">
+            <div class="product-carousel">
+              <div class="splide md:max-w-[630px] w-full mb-components-product-information-spacing-large-image-margin-bottom splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized"
+                   id="splide03"
+                   role="region"
+                   aria-roledescription="carousel"
+              >
+                <div class="splide__track splide__track--fade splide__track--ltr splide__track--draggable"
+                     id="splide03-track"
+                     aria-live="polite"
+                     aria-atomic="true"
+                     style="padding-left: 0px; padding-right: 0px;"
+                >
+                  <ul class="splide__list"
+                      id="splide03-list"
+                      role="presentation"
+                  >
+                    <li class="splide__slide is-active is-visible"
+                        id="splide03-slide01"
+                        role="group"
+                        aria-roledescription="slide"
+                        aria-label="1 of 2"
+                        style="width: calc(100%); transform: translateX(0%);"
+                    >
+                      <img data-component="helpers/general/imagewrapper"
+                           alt
+                           loading="lazy"
+                           width="1440"
+                           height="1920"
+                           decoding="async"
+                           data-nimg="1"
+                           class="product-primary-image article-author-image rounded-themes-radius-large-image !h-full block object-cover !w-full aspect-[5/4]"
+                           srcset="https://placehold.co/1440x1920?text=Slide+1&amp;w=1920&amp;q=75 1x, https://placehold.co/1440x1920?text=Slide+1&amp;w=3840&amp;q=75 2x"
+                           src="https://placehold.co/1440x1920?text=Slide+1&amp;w=3840&amp;q=75"
+                           style="color: transparent;"
+                      >
+                    </li>
+                    <li class="splide__slide is-next"
+                        id="splide03-slide02"
+                        role="group"
+                        aria-roledescription="slide"
+                        aria-label="2 of 2"
+                        aria-hidden="true"
+                        style="width: calc(100%); transform: translateX(-100%);"
+                    >
+                      <img data-component="helpers/general/imagewrapper"
+                           alt
+                           loading="lazy"
+                           width="1440"
+                           height="1920"
+                           decoding="async"
+                           data-nimg="1"
+                           class="product-primary-image article-author-image rounded-themes-radius-large-image !h-full block object-cover !w-full aspect-[5/4]"
+                           srcset="https://placehold.co/1440x1920?text=Slide+2&amp;w=1920&amp;q=75 1x, https://placehold.co/1440x1920?text=Slide+2&amp;w=3840&amp;q=75 2x"
+                           src="https://placehold.co/1440x1920?text=Slide+2&amp;w=3840&amp;q=75"
+                           style="color: transparent;"
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="splide md:max-w-[630px] w-full mb-spacing-space-between-large-4 thumbnail-slider splide--slide splide--ltr splide--draggable splide--nav is-active is-initialized"
+                   id="splide04"
+                   role="region"
+                   aria-roledescription="carousel"
+              >
+                <div class="splide__track splide__track--slide splide__track--ltr splide__track--draggable splide__track--nav"
+                     id="splide04-track"
+                     style="padding-left: 0px; padding-right: 0px;"
+                >
+                  <ul class="splide__list"
+                      id="splide04-list"
+                      role="presentation"
+                      style="transform: translateX(0px);"
+                  >
+                    <li class="splide__slide is-active is-visible"
+                        id="splide04-slide01"
+                        role="button"
+                        aria-label="Go to slide 1"
+                        aria-current="true"
+                        tabindex="0"
+                        aria-controls="splide03-slide01"
+                        style="margin-right: 16px; width: 120px; height: 120px;"
+                    >
+                      <img data-component="helpers/general/imagewrapper"
+                           alt
+                           loading="lazy"
+                           width="1440"
+                           height="1920"
+                           decoding="async"
+                           data-nimg="1"
+                           class="!h-full block object-cover"
+                           srcset="https://placehold.co/1440x1920?text=Slide+1&amp;w=1920&amp;q=75 1x, https://placehold.co/1440x1920?text=Slide+1&amp;w=3840&amp;q=75 2x"
+                           src="https://placehold.co/1440x1920?text=Slide+1&amp;w=3840&amp;q=75"
+                           style="color: transparent;"
+                      >
+                    </li>
+                    <li class="splide__slide is-visible is-next"
+                        id="splide04-slide02"
+                        role="button"
+                        aria-label="Go to slide 2"
+                        tabindex="0"
+                        aria-controls="splide03-slide02"
+                        style="margin-right: 16px; width: 120px; height: 120px;"
+                    >
+                      <img data-component="helpers/general/imagewrapper"
+                           alt
+                           loading="lazy"
+                           width="1440"
+                           height="1920"
+                           decoding="async"
+                           data-nimg="1"
+                           class="!h-full block object-cover"
+                           srcset="https://placehold.co/1440x1920?text=Slide+2&amp;w=1920&amp;q=75 1x, https://placehold.co/1440x1920?text=Slide+2&amp;w=3840&amp;q=75 2x"
+                           src="https://placehold.co/1440x1920?text=Slide+2&amp;w=3840&amp;q=75"
+                           style="color: transparent;"
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="flex flex-row items-center justify-center gap-6">
+                <div class="progress-bar h-[4px] w-[160px] bg-components-pagination-on-white-bg rounded-components-pagination-scrollbar-radius">
+                  <div class="bg-components-pagination-on-white-accent-scroll h-[4px] rounded-components-pagination-scrollbar-radius"
+                       style="width: 50%;"
+                  >
+                  </div>
+                </div>
+                <div class="splide__arrows flex flex-row gap-2">
+                  <div class="md:[&amp;>button]:w-8 md:[&amp;>button]:h-8 [&amp;>button]:w-[40px] [&amp;>button]:h-[40px] [&amp;>button]:sm:py-[0.1.5rem] [&amp;>button]:sm:px-[0.1.5rem] [&amp;>button]:py-[0.7rem] [&amp;>button]:px-[0.7rem] group [&amp;>button]:!min-h-0">
+                    <button aria-label="Previous"
+                            class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                            disabled
+                            title="Previous"
+                    >
+                      <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                           data-component="helpers/general/button"
+                      >
+                        <span data-component="helpers/general/googlematerialsymbol">
+                          <svg xmlns="http://www.w3.org/2000/svg"
+                               height="24"
+                               viewbox="0 -960 960 960"
+                               width="24"
+                          >
+                            <path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z">
+                            </path>
+                          </svg>
+                        </span>
+                      </div>
+                    </button>
+                  </div>
+                  <div class="md:[&amp;>button]:w-8 md:[&amp;>button]:h-8 [&amp;>button]:w-[40px] [&amp;>button]:h-[40px] [&amp;>button]:sm:py-[0.1.5rem] [&amp;>button]:sm:px-[0.1.5rem] [&amp;>button]:py-[0.7rem] [&amp;>button]:px-[0.7rem] group [&amp;>button]:!min-h-0 ">
+                    <button aria-label="Next"
+                            class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                            title="Next"
+                    >
+                      <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                           data-component="helpers/general/button"
+                      >
+                        <span data-component="helpers/general/googlematerialsymbol">
+                          <svg xmlns="http://www.w3.org/2000/svg"
+                               height="24"
+                               viewbox="0 -960 960 960"
+                               width="24"
+                          >
+                            <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                            </path>
+                          </svg>
+                        </span>
+                      </div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <input id="hdnArticleCategory"
+               type="hidden"
+               name="hdnArticleCategory"
+        >
+        <input id="hdnArticleSubCategory"
+               type="hidden"
+               name="hdnArticleSubCategory"
+        >
+        <input id="hdnIsFeatured"
+               type="hidden"
+               name="hdnIsFeatured"
+        >
+        <input id="hdnListingPage"
+               type="hidden"
+               name="hdnListingPage"
+        >
+      </div>
+    </div>
+  </div>
+</div>
+`;

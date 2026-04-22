@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  These props are used by Central Package Versions to ensure consistent NuGet
+  package versions in your Visual Studio projects.
+  https://github.com/microsoft/MSBuildSdks/tree/master/src/CentralPackageVersions
+-->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PlatformVersion>1.*</PlatformVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Update="Sitecore.XmCloud.Kernel" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.ContentSearch" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.ContentSearch.Linq" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.ContentSearch.SolrProvider" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.LayoutService" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.Assemblies" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.JavaScriptServices.Configuration" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.JavaScriptServices.Core" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.JavaScriptServices.ViewEngine" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.XA.Foundation.Multisite" Version="$(PlatformVersion)" />
+	<PackageReference Update="Sitecore.XmCloud.XA.Foundation.SiteMetadata" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.XmCloud.XA.JSS.Foundation.Presentation" Version="$(PlatformVersion)" />
+    <PackageReference Update="Sitecore.Assemblies.SitecoreHeadlessServicesServer" Version="22.*" />
+    <PackageReference Update="JetBrains.Annotations" Version="2023.3.0" />
+    <PackageReference Update="MetadataExtractor" Version="2.8.1" />
+    <PackageReference Update="Microsoft.AspNet.WebApi.Core" Version="5.2.7" />
+    <PackageReference Update="Microsoft.AspNet.WebApi.Client" Version="5.2.7" />
+    <PackageReference Update="Microsoft.Extensions.DependencyInjection" Version="7.0.0" />
+    <PackageReference Update="Microsoft.Extensions.DependencyInjection.Abstractions" Version="7.0.0" />
+    <PackageReference Update="Microsoft.Extensions.Logging" Version="7.0.0" />
+    <PackageReference Update="Microsoft.Extensions.Logging.Abstractions" Version="7.0.0" />
+    <PackageReference Update="System.Security.Cryptography.Xml" Version="6.0.1" />
+    <PackageReference Update="System.Text.Json" Version="6.0.0" />
+  </ItemGroup>
+</Project>

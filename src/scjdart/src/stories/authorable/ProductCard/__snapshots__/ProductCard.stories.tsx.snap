@@ -1,0 +1,584 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Authorable/Cards/Product Card Default smoke-test 2`] = `
+<div class="Vanilla __variable_font-801862 __variable_font-cf9e91">
+  <div>
+    <div class="overflow-hidden relative"
+         data-component="authorable/cards/productcard"
+    >
+      <div class="container mx-auto relative z-10">
+        <div class="px-components-category-card-listing-spacing-small-padding-x py-components-category-card-listing-spacing-small-padding-y md:px-components-product-card-listing-spacing-large-padding-x md:py-components-product-card-listing-spacing-large-padding-y"
+             data-component="authorable/general/ProductCard"
+             data-testid="ProductCard"
+        >
+          <div class="flex flex-col justify-between mb-components-top-title-spacing-small-margin-bottom text-center w-full md:flex-row md:text-start md:mb-components-top-title-spacing-large-margin-bottom">
+            <div class="flex flex-col mb-components-top-title-spacing-small-body-margin-bottom md:mb-components-top-title-spacing-large-body-margin-bottom lg:mb-0">
+              <h2 class="font-header-large-large font-text-header-small-large leading-header-small-large text-components-top-title-color-body-light text-header-small-large mb-components-top-title-spacing-small-title-margin-bottom md:font-text-header-large-large md:leading-header-large-large md:mb-components-product-card-listing-spacing-large-title-margin-bottom md:mb-components-top-title-spacing-large-title-margin-bottom md:text-header-large-large">
+                Title
+              </h2>
+              <div class="font-bodySans-small leading-bodySans-small text-bodySans-small text-components-top-title-color-body-light md:font-bodySans-small md:leading-bodySans-medium md:text-bodySans-medium">
+                <div class="richtext-wrapper"
+                     data-component="helpers/a11y/richtecta11ywrapper"
+                >
+                  <div>
+                    Brief description text. Amet illo nemo quaerat delectus rerum corrupti laudantium accusantium.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <a aria-label="Button"
+                 class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-transparent border-3 border-components-button-color-outline-brand-default-stroke fill-components-button-color-outline-brand-default min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-outline-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-outline-brand-default-icon active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke active:text-components-button-color-outline-brand-pressed-text [&amp;_svg]:active:fill-components-button-color-outline-brand-pressed-icon disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke/components-button-color-outline-brand-disabled-stroke disabled:text-components-button-color-outline-brand-disabled-text/components-button-color-outline-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-outline-brand-disabled-icon/components-button-color-outline-brand-disabled-icon focus:bg-components-button-color-outline-brand-focus-bg focus:border-components-button-color-outline-brand-focus-stroke focus:shadow-focus focus:text-components-button-color-outline-brand-focus-text [&amp;_svg]:focus:fill-components-button-color-outline-brand-focus-icon hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke hover:text-components-button-color-outline-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-outline-brand-hover-icon"
+                 href="/"
+              >
+                <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                     data-component="helpers/general/button"
+                >
+                  <span>
+                    Button
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="product-card-listing w-full [&amp;_li]:flex">
+            <div class="splide flex flex-1 flex-col -mr-[calc(theme(spacing.components-category-card-listing-spacing-small-padding-x))] order-2 lg:order-1 max-lg:px-0 max-lg:py-0 md:-mr-[calc(theme(spacing.components-product-card-listing-spacing-large-padding-x))] splide--slide splide--ltr splide--draggable is-active is-overflow is-initialized"
+                 data-component="authorable/carousel"
+                 id="splide01"
+                 role="region"
+                 aria-roledescription="carousel"
+            >
+              <div class="splide__track mb-components-hero-homepage-spacing-large-content-copy-margin-bottom splide__track--slide splide__track--ltr splide__track--draggable"
+                   id="splide01-track"
+                   aria-live="polite"
+                   aria-atomic="true"
+                   style="padding-left: 0px; padding-right: 6.5%;"
+              >
+                <ul class="splide__list"
+                    id="splide01-list"
+                    role="presentation"
+                    style="transform: translateX(0px);"
+                >
+                  <li class="splide__slide is-active is-visible"
+                      id="splide01-slide01"
+                      role="group"
+                      aria-roledescription="slide"
+                      aria-label="1 of 4"
+                      style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                  >
+                    <div class="bg-components-product-card-color-bg flex-col flex relative overflow-hidden rounded-themes-radius-large-card">
+                      <div class="absolute z-10 w-full"
+                           aria-hidden="true"
+                      >
+                        <span class="bg-components-product-card-color-badge-bg block font-bodySans-medium-semibold leading-bodySans-medium-semibold px-[34px] py-[8px] text-bodySans-medium-semibold text-center text-themes-text-color-white h-[39px]"
+                              style="mask-image: url(&quot;/assets/ProductCard/Breakpoint=Medium,Brand=Vanilla.svg&quot;); mask-size: cover; mask-repeat: no-repeat; mask-position: center top;"
+                        >
+                          New
+                        </span>
+                      </div>
+                      <a title
+                         class="aspect-card block flex justify-center relative w-full max-h-[330px]"
+                         aria-label="Freezer Bag"
+                         data-component="helpers/a11y/linkwrapper"
+                         href="/"
+                      >
+                        <img data-component="helpers/general/imagewrapper"
+                             alt
+                             loading="lazy"
+                             width="631"
+                             height="474"
+                             decoding="async"
+                             data-nimg="1"
+                             class="object-cover min-h-full"
+                             sizes="100vw"
+                             srcset="/fpo/components-authorable-ProductCard-image.webp?w=640&amp;q=75 640w, /fpo/components-authorable-ProductCard-image.webp?w=750&amp;q=75 750w, /fpo/components-authorable-ProductCard-image.webp?w=828&amp;q=75 828w, /fpo/components-authorable-ProductCard-image.webp?w=1080&amp;q=75 1080w, /fpo/components-authorable-ProductCard-image.webp?w=1200&amp;q=75 1200w, /fpo/components-authorable-ProductCard-image.webp?w=1920&amp;q=75 1920w, /fpo/components-authorable-ProductCard-image.webp?w=2048&amp;q=75 2048w, /fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75 3840w"
+                             src="/fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75"
+                             style="color: transparent; width: 100%; height: auto;"
+                        >
+                      </a>
+                      <div class="flex flex-col flex-1 justify-between py-components-product-card-spacing-small-padding-content-y px-components-product-card-spacing-small-padding-content-x md:py-components-product-card-spacing-large-padding-content-y md:py-components-product-card-spacing-large-padding-content-y gap-components-product-card-spacing-large-category-margin-bottom">
+                        <div class="flex flex-1 flex-col gap-components-product-card-spacing-large-category-margin-bottom">
+                          <div class="flex relative z-0"
+                               data-component="helpers/general/label"
+                          >
+                            <div class=" bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-product-card-color-bg">
+                              <a title
+                                 target
+                                 class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                 aria-label="Bags"
+                                 data-component="helpers/a11y/linkwrapper"
+                                 href="/products/bags"
+                              >
+                                <div>
+                                  Bags
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div class="flex flex-1 flex-col justify-between gap-components-product-card-spacing-large-title-margin-bottom [&amp;_.pr-snippet.pr-category-snippet]:!mb-0 [&amp;_.pr-snippet-stars.pr-snippet-stars-png]:!mb-0">
+                            <div class="flex flex-col gap-components-product-card-spacing-large-title-margin-bottom">
+                              <div class="font-header-small-xSmall leading-header-small-xSmall text-components-product-card-color-title text-header-small-xSmall md:font-header-large-xSmall md:leading-header-large-xSmall md:text-header-large-xSmall">
+                                <a title
+                                   class="block w-full"
+                                   aria-label="Freezer Bag"
+                                   data-component="helpers/a11y/linkwrapper"
+                                   href="/"
+                                >
+                                  <div class="richtext-wrapper"
+                                       data-component="helpers/a11y/richtecta11ywrapper"
+                                  >
+                                    <div>
+                                      Freezer Bag
+                                    </div>
+                                  </div>
+                                </a>
+                              </div>
+                              <div id="category-snippet--6a32c86d-5136-412a-9d69-382be0bfd732-0">
+                              </div>
+                            </div>
+                            <div class="font-bodySans-small leading-bodySans-small line-clamp-2 text-bodySans-small text-components-product-card-color-description [&amp;>.richtext-wrapper>div>p]:p-0 [&amp;>.richtext-wrapper>div>p]:pt-[3px] md:leading-bodySans-medium md:font-bodySans-medium md:text-bodySans-medium pb-[2px] mb-[-2px]">
+                              <div class="richtext-wrapper"
+                                   data-component="helpers/a11y/richtecta11ywrapper"
+                              >
+                                <div>
+                                  <p>
+                                    Voluptatem blanditiis suscipit. Et rerum aut. Recusandae voluptates assumenda dolor rerum itaque. Vero earum rerum qui reprehenderit qui velit voluptatem aut. Aliquam et eveniet.
+                                  </p>
+                                  <p>
+                                    Distinctio autem quis rerum voluptate unde dignissimos inventore necessitatibus consequatur. Neque nisi fugiat et et sunt. Dolores distinctio architecto in. um in et distinctio dolore expedita nemo. Quo temporibus corporis recusandae maxime quas quo. Ea quia maiores adipisci nemo enim. Qui rerum enim debitis.
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="[&amp;>a]:w-full">
+                          <a aria-label="Button"
+                             class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                             href="/"
+                          >
+                            <span class="sr-only">
+                              Freezer Bag
+                            </span>
+                            <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                 data-component="helpers/general/button"
+                            >
+                              <span>
+                                Button
+                              </span>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="splide__slide is-visible is-next"
+                      id="splide01-slide02"
+                      role="group"
+                      aria-roledescription="slide"
+                      aria-label="2 of 4"
+                      style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                  >
+                    <div class="bg-components-product-card-color-bg flex-col flex relative overflow-hidden rounded-themes-radius-large-card">
+                      <div class="absolute z-10 w-full"
+                           aria-hidden="true"
+                      >
+                        <span class="bg-components-product-card-color-badge-bg block font-bodySans-medium-semibold leading-bodySans-medium-semibold px-[34px] py-[8px] text-bodySans-medium-semibold text-center text-themes-text-color-white h-[39px]"
+                              style="mask-image: url(&quot;/assets/ProductCard/Breakpoint=Medium,Brand=Vanilla.svg&quot;); mask-size: cover; mask-repeat: no-repeat; mask-position: center top;"
+                        >
+                          Featured
+                        </span>
+                      </div>
+                      <a title
+                         class="aspect-card block flex justify-center relative w-full max-h-[330px]"
+                         aria-label="Freezer Bag"
+                         data-component="helpers/a11y/linkwrapper"
+                         href="/"
+                      >
+                        <img data-component="helpers/general/imagewrapper"
+                             alt
+                             loading="lazy"
+                             width="631"
+                             height="474"
+                             decoding="async"
+                             data-nimg="1"
+                             class="object-cover min-h-full"
+                             sizes="100vw"
+                             srcset="/fpo/components-authorable-ProductCard-image.webp?w=640&amp;q=75 640w, /fpo/components-authorable-ProductCard-image.webp?w=750&amp;q=75 750w, /fpo/components-authorable-ProductCard-image.webp?w=828&amp;q=75 828w, /fpo/components-authorable-ProductCard-image.webp?w=1080&amp;q=75 1080w, /fpo/components-authorable-ProductCard-image.webp?w=1200&amp;q=75 1200w, /fpo/components-authorable-ProductCard-image.webp?w=1920&amp;q=75 1920w, /fpo/components-authorable-ProductCard-image.webp?w=2048&amp;q=75 2048w, /fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75 3840w"
+                             src="/fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75"
+                             style="color: transparent; width: 100%; height: auto;"
+                        >
+                      </a>
+                      <div class="flex flex-col flex-1 justify-between py-components-product-card-spacing-small-padding-content-y px-components-product-card-spacing-small-padding-content-x md:py-components-product-card-spacing-large-padding-content-y md:py-components-product-card-spacing-large-padding-content-y gap-components-product-card-spacing-large-category-margin-bottom">
+                        <div class="flex flex-1 flex-col gap-components-product-card-spacing-large-category-margin-bottom">
+                          <div class="flex relative z-0"
+                               data-component="helpers/general/label"
+                          >
+                            <div class=" bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-product-card-color-bg">
+                              <a title
+                                 target
+                                 class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                 aria-label="Bags"
+                                 data-component="helpers/a11y/linkwrapper"
+                                 href="/products/bags"
+                              >
+                                <div>
+                                  Bags
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div class="flex flex-1 flex-col justify-between gap-components-product-card-spacing-large-title-margin-bottom [&amp;_.pr-snippet.pr-category-snippet]:!mb-0 [&amp;_.pr-snippet-stars.pr-snippet-stars-png]:!mb-0">
+                            <div class="flex flex-col gap-components-product-card-spacing-large-title-margin-bottom">
+                              <div class="font-header-small-xSmall leading-header-small-xSmall text-components-product-card-color-title text-header-small-xSmall md:font-header-large-xSmall md:leading-header-large-xSmall md:text-header-large-xSmall">
+                                <a title
+                                   class="block w-full"
+                                   aria-label="Freezer Bag"
+                                   data-component="helpers/a11y/linkwrapper"
+                                   href="/"
+                                >
+                                  <div class="richtext-wrapper"
+                                       data-component="helpers/a11y/richtecta11ywrapper"
+                                  >
+                                    <div>
+                                      Freezer Bag
+                                    </div>
+                                  </div>
+                                </a>
+                              </div>
+                              <div id="category-snippet--6a32c86d-5136-412a-9d69-382be0bfd732-1">
+                              </div>
+                            </div>
+                            <div class="font-bodySans-small leading-bodySans-small line-clamp-2 text-bodySans-small text-components-product-card-color-description [&amp;>.richtext-wrapper>div>p]:p-0 [&amp;>.richtext-wrapper>div>p]:pt-[3px] md:leading-bodySans-medium md:font-bodySans-medium md:text-bodySans-medium pb-[2px] mb-[-2px]">
+                              <div class="richtext-wrapper"
+                                   data-component="helpers/a11y/richtecta11ywrapper"
+                              >
+                                <div>
+                                  <p>
+                                    Voluptatem blanditiis suscipit. Et rerum aut. Recusandae voluptates assumenda dolor rerum itaque. Vero earum rerum qui reprehenderit qui velit voluptatem aut. Aliquam et eveniet.
+                                  </p>
+                                  <p>
+                                    Distinctio autem quis rerum voluptate unde dignissimos inventore necessitatibus consequatur. Neque nisi fugiat et et sunt. Dolores distinctio architecto in. um in et distinctio dolore expedita nemo. Quo temporibus corporis recusandae maxime quas quo. Ea quia maiores adipisci nemo enim. Qui rerum enim debitis.
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="[&amp;>a]:w-full">
+                          <a aria-label="Button"
+                             class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                             href="/"
+                          >
+                            <span class="sr-only">
+                              Freezer Bag
+                            </span>
+                            <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                 data-component="helpers/general/button"
+                            >
+                              <span>
+                                Button
+                              </span>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="splide__slide is-visible"
+                      id="splide01-slide03"
+                      role="group"
+                      aria-roledescription="slide"
+                      aria-label="3 of 4"
+                      style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                  >
+                    <div class="bg-components-product-card-color-bg flex-col flex relative overflow-hidden rounded-themes-radius-large-card">
+                      <div class="absolute z-10 w-full"
+                           aria-hidden="true"
+                      >
+                        <span class="bg-components-product-card-color-badge-bg block font-bodySans-medium-semibold leading-bodySans-medium-semibold px-[34px] py-[8px] text-bodySans-medium-semibold text-center text-themes-text-color-white h-[39px]"
+                              style="mask-image: url(&quot;/assets/ProductCard/Breakpoint=Medium,Brand=Vanilla.svg&quot;); mask-size: cover; mask-repeat: no-repeat; mask-position: center top;"
+                        >
+                          Featured
+                        </span>
+                      </div>
+                      <a title
+                         class="aspect-card block flex justify-center relative w-full max-h-[330px]"
+                         aria-label="Freezer Bag"
+                         data-component="helpers/a11y/linkwrapper"
+                         href="/"
+                      >
+                        <img data-component="helpers/general/imagewrapper"
+                             alt
+                             loading="lazy"
+                             width="631"
+                             height="474"
+                             decoding="async"
+                             data-nimg="1"
+                             class="object-cover min-h-full"
+                             sizes="100vw"
+                             srcset="/fpo/components-authorable-ProductCard-image.webp?w=640&amp;q=75 640w, /fpo/components-authorable-ProductCard-image.webp?w=750&amp;q=75 750w, /fpo/components-authorable-ProductCard-image.webp?w=828&amp;q=75 828w, /fpo/components-authorable-ProductCard-image.webp?w=1080&amp;q=75 1080w, /fpo/components-authorable-ProductCard-image.webp?w=1200&amp;q=75 1200w, /fpo/components-authorable-ProductCard-image.webp?w=1920&amp;q=75 1920w, /fpo/components-authorable-ProductCard-image.webp?w=2048&amp;q=75 2048w, /fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75 3840w"
+                             src="/fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75"
+                             style="color: transparent; width: 100%; height: auto;"
+                        >
+                      </a>
+                      <div class="flex flex-col flex-1 justify-between py-components-product-card-spacing-small-padding-content-y px-components-product-card-spacing-small-padding-content-x md:py-components-product-card-spacing-large-padding-content-y md:py-components-product-card-spacing-large-padding-content-y gap-components-product-card-spacing-large-category-margin-bottom">
+                        <div class="flex flex-1 flex-col gap-components-product-card-spacing-large-category-margin-bottom">
+                          <div class="flex relative z-0"
+                               data-component="helpers/general/label"
+                          >
+                            <div class=" bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-product-card-color-bg">
+                              <a title
+                                 target
+                                 class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                 aria-label="Bags"
+                                 data-component="helpers/a11y/linkwrapper"
+                                 href="/products/bags"
+                              >
+                                <div>
+                                  Bags
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div class="flex flex-1 flex-col justify-between gap-components-product-card-spacing-large-title-margin-bottom [&amp;_.pr-snippet.pr-category-snippet]:!mb-0 [&amp;_.pr-snippet-stars.pr-snippet-stars-png]:!mb-0">
+                            <div class="flex flex-col gap-components-product-card-spacing-large-title-margin-bottom">
+                              <div class="font-header-small-xSmall leading-header-small-xSmall text-components-product-card-color-title text-header-small-xSmall md:font-header-large-xSmall md:leading-header-large-xSmall md:text-header-large-xSmall">
+                                <a title
+                                   class="block w-full"
+                                   aria-label="Freezer Bag"
+                                   data-component="helpers/a11y/linkwrapper"
+                                   href="/"
+                                >
+                                  <div class="richtext-wrapper"
+                                       data-component="helpers/a11y/richtecta11ywrapper"
+                                  >
+                                    <div>
+                                      Freezer Bag
+                                    </div>
+                                  </div>
+                                </a>
+                              </div>
+                              <div id="category-snippet--6a32c86d-5136-412a-9d69-382be0bfd732-2">
+                              </div>
+                            </div>
+                            <div class="font-bodySans-small leading-bodySans-small line-clamp-2 text-bodySans-small text-components-product-card-color-description [&amp;>.richtext-wrapper>div>p]:p-0 [&amp;>.richtext-wrapper>div>p]:pt-[3px] md:leading-bodySans-medium md:font-bodySans-medium md:text-bodySans-medium pb-[2px] mb-[-2px]">
+                              <div class="richtext-wrapper"
+                                   data-component="helpers/a11y/richtecta11ywrapper"
+                              >
+                                <div>
+                                  <p>
+                                    Voluptatem blanditiis suscipit. Et rerum aut. Recusandae voluptates assumenda dolor rerum itaque. Vero earum rerum qui reprehenderit qui velit voluptatem aut. Aliquam et eveniet.
+                                  </p>
+                                  <p>
+                                    Distinctio autem quis rerum voluptate unde dignissimos inventore necessitatibus consequatur. Neque nisi fugiat et et sunt. Dolores distinctio architecto in. um in et distinctio dolore expedita nemo. Quo temporibus corporis recusandae maxime quas quo. Ea quia maiores adipisci nemo enim. Qui rerum enim debitis.
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="[&amp;>a]:w-full">
+                          <a aria-label="Button"
+                             class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                             href="/"
+                          >
+                            <span class="sr-only">
+                              Freezer Bag
+                            </span>
+                            <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                 data-component="helpers/general/button"
+                            >
+                              <span>
+                                Button
+                              </span>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="splide__slide"
+                      id="splide01-slide04"
+                      role="group"
+                      aria-roledescription="slide"
+                      aria-label="4 of 4"
+                      aria-hidden="true"
+                      style="margin-right: 24px; width: calc(33.3333% - 16px);"
+                  >
+                    <div class="bg-components-product-card-color-bg flex-col flex relative overflow-hidden rounded-themes-radius-large-card">
+                      <div class="absolute z-10 w-full"
+                           aria-hidden="true"
+                      >
+                        <span class="bg-components-product-card-color-badge-bg block font-bodySans-medium-semibold leading-bodySans-medium-semibold px-[34px] py-[8px] text-bodySans-medium-semibold text-center text-themes-text-color-white h-[39px]"
+                              style="mask-image: url(&quot;/assets/ProductCard/Breakpoint=Medium,Brand=Vanilla.svg&quot;); mask-size: cover; mask-repeat: no-repeat; mask-position: center top;"
+                        >
+                          Featured
+                        </span>
+                      </div>
+                      <a title
+                         class="aspect-card block flex justify-center relative w-full max-h-[330px]"
+                         aria-label="Freezer Bag"
+                         data-component="helpers/a11y/linkwrapper"
+                         href="/"
+                         tabindex="-1"
+                      >
+                        <img data-component="helpers/general/imagewrapper"
+                             alt
+                             loading="lazy"
+                             width="631"
+                             height="474"
+                             decoding="async"
+                             data-nimg="1"
+                             class="object-cover min-h-full"
+                             sizes="100vw"
+                             srcset="/fpo/components-authorable-ProductCard-image.webp?w=640&amp;q=75 640w, /fpo/components-authorable-ProductCard-image.webp?w=750&amp;q=75 750w, /fpo/components-authorable-ProductCard-image.webp?w=828&amp;q=75 828w, /fpo/components-authorable-ProductCard-image.webp?w=1080&amp;q=75 1080w, /fpo/components-authorable-ProductCard-image.webp?w=1200&amp;q=75 1200w, /fpo/components-authorable-ProductCard-image.webp?w=1920&amp;q=75 1920w, /fpo/components-authorable-ProductCard-image.webp?w=2048&amp;q=75 2048w, /fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75 3840w"
+                             src="/fpo/components-authorable-ProductCard-image.webp?w=3840&amp;q=75"
+                             style="color: transparent; width: 100%; height: auto;"
+                        >
+                      </a>
+                      <div class="flex flex-col flex-1 justify-between py-components-product-card-spacing-small-padding-content-y px-components-product-card-spacing-small-padding-content-x md:py-components-product-card-spacing-large-padding-content-y md:py-components-product-card-spacing-large-padding-content-y gap-components-product-card-spacing-large-category-margin-bottom">
+                        <div class="flex flex-1 flex-col gap-components-product-card-spacing-large-category-margin-bottom">
+                          <div class="flex relative z-0"
+                               data-component="helpers/general/label"
+                          >
+                            <div class=" bg-clip-padding border-2 border-solid border-transparent relative self-start w-fit before:-m-0.5 before:absolute before:inset-0 before:z-[-1] p-[0.375rem] rounded-themes-radius-large-label before:rounded-themes-radius-large-label text-components-label-color-on-white-label-label-default before:bg-components-label-color-onwhite-stroke-stroke-default active:bg-components-label-color-on-white-background-bg-pressed active:border-components-label-color-on-white-stroke-stroke-pressed active:text-components-label-color-on-white-label-label-pressed hover:bg-components-label-color-on-white-background-bg-hover hover:border-components-label-color-on-white-stroke-stroke-hover hover:text-components-label-color-on-white-label-label-hover bg-components-product-card-color-bg">
+                              <a title
+                                 target
+                                 class="font-bodySans-medium-semibold leading-bodySans-medium-semibold text-bodySans-medium-semibold"
+                                 aria-label="Bags"
+                                 data-component="helpers/a11y/linkwrapper"
+                                 href="/products/bags"
+                                 tabindex="-1"
+                              >
+                                <div>
+                                  Bags
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div class="flex flex-1 flex-col justify-between gap-components-product-card-spacing-large-title-margin-bottom [&amp;_.pr-snippet.pr-category-snippet]:!mb-0 [&amp;_.pr-snippet-stars.pr-snippet-stars-png]:!mb-0">
+                            <div class="flex flex-col gap-components-product-card-spacing-large-title-margin-bottom">
+                              <div class="font-header-small-xSmall leading-header-small-xSmall text-components-product-card-color-title text-header-small-xSmall md:font-header-large-xSmall md:leading-header-large-xSmall md:text-header-large-xSmall">
+                                <a title
+                                   class="block w-full"
+                                   aria-label="Freezer Bag"
+                                   data-component="helpers/a11y/linkwrapper"
+                                   href="/"
+                                   tabindex="-1"
+                                >
+                                  <div class="richtext-wrapper"
+                                       data-component="helpers/a11y/richtecta11ywrapper"
+                                  >
+                                    <div>
+                                      Freezer Bag
+                                    </div>
+                                  </div>
+                                </a>
+                              </div>
+                              <div id="category-snippet--6a32c86d-5136-412a-9d69-382be0bfd732-3">
+                              </div>
+                            </div>
+                            <div class="font-bodySans-small leading-bodySans-small line-clamp-2 text-bodySans-small text-components-product-card-color-description [&amp;>.richtext-wrapper>div>p]:p-0 [&amp;>.richtext-wrapper>div>p]:pt-[3px] md:leading-bodySans-medium md:font-bodySans-medium md:text-bodySans-medium pb-[2px] mb-[-2px]">
+                              <div class="richtext-wrapper"
+                                   data-component="helpers/a11y/richtecta11ywrapper"
+                              >
+                                <div>
+                                  <p>
+                                    Voluptatem blanditiis suscipit. Et rerum aut. Recusandae voluptates assumenda dolor rerum itaque. Vero earum rerum qui reprehenderit qui velit voluptatem aut. Aliquam et eveniet.
+                                  </p>
+                                  <p>
+                                    Distinctio autem quis rerum voluptate unde dignissimos inventore necessitatibus consequatur. Neque nisi fugiat et et sunt. Dolores distinctio architecto in. um in et distinctio dolore expedita nemo. Quo temporibus corporis recusandae maxime quas quo. Ea quia maiores adipisci nemo enim. Qui rerum enim debitis.
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="[&amp;>a]:w-full">
+                          <a aria-label="Button"
+                             class="inline-flex items-center justify-center whitespace-nowrap disabled:cursor-not-allowed enabled:duration-150 enabled:transition hover:ease-in focus-visible:shadow-focus focus-visible:outline-0 bg-components-button-color-filled-brand-default-bg border-components-button-color-filled-brand-default-stroke border-3 fill-components-button-color-filled-brand-default gap-components-button-spacing-large-default-space-between min-h-12 py-components-button-spacing-large-default-padding-y px-components-button-spacing-large-default-padding-x rounded-themes-radius-large-button text-components-button-color-filled-brand-default-text [&amp;>*]:gap-components-button-spacing-large-default-space-between [&amp;_svg]:fill-components-button-color-filled-brand-default-icon active:bg-components-button-color-filled-brand-pressed-bg active:border-components-button-color-filled-brand-pressed-stroke disabled:bg-components-button-color-filled-brand-disabled-bg/components-button-color-filled-brand-disabled-bg disabled:border-transparent disabled:text-components-button-color-filled-brand-disabled-text/components-button-color-filled-brand-disabled-text [&amp;_svg]:disabled:fill-components-button-color-filled-brand-disabled-icon/components-button-color-filled-brand-disabled-icon focus:bg-components-button-color-filled-brand-focus-bg focus:border-components-button-color-filled-brand-focus-stroke focus:shadow-focus [&amp;_svg]:focus:fill-components-button-color-filled-brand-focus-icon hover:bg-components-button-color-filled-brand-hover-bg hover:border-components-button-color-filled-brand-hover-stroke hover:text-components-button-color-filled-brand-hover-text [&amp;_svg]:hover:fill-components-button-color-filled-brand-hover-icon"
+                             href="/"
+                             tabindex="-1"
+                          >
+                            <span class="sr-only">
+                              Freezer Bag
+                            </span>
+                            <div class="font-bodySans-medium-semibold inline-flex items-center justify-center relative text-bodySans-medium-semibold tracking-[0.16px] top-0"
+                                 data-component="helpers/general/button"
+                            >
+                              <span>
+                                Button
+                              </span>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="flex flex-row gap-6 items-center justify-center md:justify-end md:px-components-hero-homepage-spacing-large-padding-x">
+                <div class="align-start flex flex-col gap-spacing-spacing-3 justify-between">
+                  <div class="progress-bar h-[4px] w-[160px] rounded-components-pagination-scrollbar-radius bg-components-pagination-on-color-bg">
+                    <div class="h-[4px] rounded-components-pagination-scrollbar-radius bg-components-pagination-on-color-accent-scroll"
+                         style="width: 50%;"
+                    >
+                    </div>
+                  </div>
+                </div>
+                <div class="splide__arrows splide__arrows--ltr">
+                  <button class="splide__arrow splide__arrow--prev border-[3px] border-components-button-color-outline-brand-default-stroke group h-[2.5rem] inline-flex items-center justify-center mr-2 rounded-themes-radius-large-button w-[2.5rem] active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke disabled:pointer-events-none disabled:text-components-button-color-outline-white-disabled-text hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke disabled:opacity-50"
+                          disabled
+                          aria-label="Previous slide"
+                          aria-controls="splide01-track"
+                  >
+                    <span class="fill-components-button-color-outline-brand-default-text group-disabled:fill-components-button-color-outline-brand-disabled-text group-hover:fill-components-button-color-outline-brand-hover-text undefined"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                  <button class="splide__arrow splide__arrow--next border-[3px] border-components-button-color-outline-brand-default-stroke group h-[2.5rem] inline-flex items-center justify-center mr-2 rounded-themes-radius-large-button w-[2.5rem] active:bg-components-button-color-outline-brand-pressed-bg active:border-components-button-color-outline-brand-pressed-stroke disabled:bg-transparent disabled:border-components-button-color-outline-brand-disabled-stroke disabled:pointer-events-none disabled:text-components-button-color-outline-white-disabled-text hover:bg-components-button-color-outline-brand-hover-bg hover:border-components-button-color-outline-brand-hover-stroke disabled:opacity-50"
+                          aria-label="Next slide"
+                          aria-controls="splide01-track"
+                  >
+                    <span class="fill-components-button-color-outline-brand-default-text group-disabled:fill-components-button-color-outline-brand-disabled-text group-hover:fill-components-button-color-outline-brand-hover-text undefined flex justify-center"
+                          data-component="helpers/general/googlematerialsymbol"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg"
+                           height="24"
+                           viewbox="0 -960 960 960"
+                           width="24"
+                      >
+                        <path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z">
+                        </path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="font-bodySans-small text-bodySans-small leading-bodySans-small text-components-promo-color-default-body pt-spacing-spacing-5">
+            <div class="richtext-wrapper"
+                 data-component="helpers/a11y/richtecta11ywrapper"
+            >
+              <div>
+                *Legal disclaimer lorem ipsum dolor
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

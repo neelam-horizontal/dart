@@ -1,0 +1,27 @@
+steps:
+- task: NodeTool@0
+  displayName: 'Perform Installing Node Tool'
+  inputs:
+    versionSpec: 16.15.0
+
+- powershell: |
+   npm i -g vercel
+
+  displayName: 'Perform Installing Vercel CLI'
+
+# Build & Deploy vercel Code - Vercel-Preview
+- task: PowerShell@2
+  inputs:
+    targetType: 'inline'
+    script: |
+      Set-Location $(System.DefaultWorkingDirectory)\src\$(application)
+      $deployUrl = vercel deploy --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN) --archive=tgz --prod
+  displayName: 'Build & Deploy vercel Preview Code'      
+
+# Perform Health Check - vercel
+- task: PowerShell@2
+  displayName: 'PowerShell Script'
+  inputs:
+    targetType: filePath
+    filePath: './azure-pipelines/Perfromhealthcheck.ps1'
+    arguments: '-Url $(VercelAppUrl.preview)?x-vercel-protection-bypass=$(VERCEL_PROTECTION_BYPASS)'

@@ -1,0 +1,100 @@
+{
+  "namespace": "Content.Dart",
+  "references": ["Foundation.Dart", "Feature.Dart", "Project.Dart"],
+  "items": {
+    "includes": [
+      {
+        "name": "Content-Dart",
+        "path": "/sitecore/content/Dart",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "Content-DartSite-Shared-Data",
+        "path": "/sitecore/content/Dart/Shared/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Content-DartSite-Shared-Presentaiton",
+        "path": "/sitecore/content/Dart/Shared/Presentation"
+      },
+	  
+	  {
+        "name": "Content-DartSite-Autan-Presentaiton",
+        "path": "/sitecore/content/Dart/Autan/Presentation"
+      },
+      {
+        "name": "Content-DartSite-Autan-Data",
+        "path": "/sitecore/content/Dart/Autan/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  
+	  {
+        "name": "Content-DartSite-AutanDefense-Presentaiton",
+        "path": "/sitecore/content/Dart/AutanDefense/Presentation"
+      },
+      {
+        "name": "Content-DartSite-AutanDefense-Data",
+        "path": "/sitecore/content/Dart/AutanDefense/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  
+      {
+        "name": "Content-DartSite-Corporate-Presentaiton",
+        "path": "/sitecore/content/Dart/Corporate/Presentation"
+      },
+      {
+        "name": "Content-DartSite-Corporate-Data",
+        "path": "/sitecore/content/Dart/Corporate/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },  
+	  
+	  {
+        "name": "Content-DartSite-Off-Presentaiton",
+        "path": "/sitecore/content/Dart/Off/Presentation"
+      },
+      {
+        "name": "Content-DartSite-Off-Data",
+        "path": "/sitecore/content/Dart/Off/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  
+	  {
+        "name": "Content-DartSite-OffDefense-Presentaiton",
+        "path": "/sitecore/content/Dart/OffDefense/Presentation"
+      },
+      {
+        "name": "Content-DartSite-OffDefense-Data",
+        "path": "/sitecore/content/Dart/OffDefense/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+	  
+      {
+        "name": "Content-DartSite-Vanilla-Data",
+        "path": "/sitecore/content/Dart/Vanilla/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      },
+      {
+        "name": "Content-DartSite-Vanilla-Presentaiton",
+        "path": "/sitecore/content/Dart/Vanilla/Presentation"
+      },
+      {
+        "name": "Content-DartSite-Ziploc-Presentaiton",
+        "path": "/sitecore/content/Dart/Ziploc/Presentation"
+      },
+      {
+        "name": "Content-DartSite-Ziploc-Data",
+        "path": "/sitecore/content/Dart/Ziploc/Data",
+        "scope": "ItemAndChildren",
+        "allowedPushOperations": "CreateUpdateAndDelete"
+      }	  
+    ]
+  }
+}

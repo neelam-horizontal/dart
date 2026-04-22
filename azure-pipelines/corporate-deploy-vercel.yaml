@@ -1,0 +1,173 @@
+trigger: none
+
+resources:
+  repositories:
+  - repository: Dart-dev
+    type: git
+    name: Dart
+    ref: 'refs/heads/develop'
+  - repository: Dart-uat
+    type: git
+    name: Dart
+    ref: 'refs/heads/uat'
+  - repository: Dart-prod
+    type: git
+    name: Dart
+    ref: 'refs/heads/prod'
+
+stages:
+#Vercel Deployment to Dev-Corporate
+- stage: Deploy_To_Vercel_Scj_Dev_Corporate
+  variables:
+  - group: 'Release Pipeline Variables - Dev'
+  - name: sitecore_environment
+    value: development
+  jobs:
+  - deployment: DeployToVercelDevCorporate
+    displayName: "Deploy to Vercel dart-dev-Corporate"
+    environment: 'Development'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'
+    variables:
+    - name: VERCEL_PROJECT_ID
+      value: prj_PxTqmul0OIT2Rlt3MS8zljQBc9CB
+    - name: VercelAppUrl
+      value: https://dart-dev-corporate.vercel.app/en-us
+    - name: alias_url
+      value: dart-dev-corporate.vercel.app
+    - name: VERCEL_PROTECTION_BYPASS
+      value: K9hLCDZvK9Zq1HwSRSixAR976GnwoSya
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-dev'
+          - template: 'Vercel_Deploy.yml'
+
+#Vercel Deployment to Uat-Preview-Corporate
+- stage: Deploy_To_Vercel_Scj_Uat_Preview_Corporate
+  variables:
+  - group: 'Release Pipeline Variables - UAT'
+  - name: sitecore_environment
+    value: uat
+  jobs:
+  - deployment: DeployToVercelUatPreviewCorporate
+    displayName: "Deploy to Vercel dart-uat-preview-Corporate"
+    environment: 'uat'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'
+    variables:
+    - name: VERCEL_PROJECT_ID
+      value: prj_TKC3l6p7DJWpJ9vqgZ7pi1YUom3F
+    - name: VercelAppUrl.preview
+      value: https://dart-uat-preview-corporate.vercel.app/en-us
+    - name: alias_url
+      value: dart-uat-preview-corporate.vercel.app
+    - name: alias_url_preview
+      value: dart-uat-preview-corporate.vercel.app
+    - name: VERCEL_PROTECTION_BYPASS
+      value: Cy3BZo86ukBiUdPGihqRTHVq7hCMpUIj
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-uat'
+          - template: 'Vercel_Deploy_preview.yml'
+
+#Vercel Deployment to Uat-Corporate
+- stage: Deploy_To_Vercel_Scj_Uat_Corporate
+  variables:
+  - group: 'Release Pipeline Variables - UAT'
+  - name: sitecore_environment
+    value: uat
+  jobs:
+  - deployment: DeployToVercelUatCorporate
+    displayName: "Deploy to Vercel dart-uat-Corporate"
+    environment: 'uat'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'
+    variables:
+    - name: VERCEL_PROJECT_ID
+      value: prj_8I0sTqZZIyRvFPAvjEhfatJVx850
+    - name: VercelAppUrl
+      value: https://dart-uat-corporate.vercel.app/en-us
+    - name: alias_url
+      value: dart-uat-corporate.vercel.app
+    - name: VERCEL_PROTECTION_BYPASS
+      value: 3Sy5qAhZKaigsLSxws1CVAtMxYQdaoJP
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-uat'
+          - template: 'Vercel_Deploy.yml'
+
+          
+#Vercel Deployment to Prod-Preview-Corporate
+- stage: Deploy_To_Vercel_Scj_Prod_Preview_Corporate
+  variables:
+  - group: 'Release Pipeline Variables - Prod'
+  - name: sitecore_environment
+    value: prod
+  jobs:
+  - deployment: DeployToVercelProdPreviewCorporate
+    displayName: "Deploy to Vercel dart-prod-preview-Corporate"
+    environment: 'prod'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'
+    variables:
+    - name: VERCEL_PROJECT_ID
+      value: prj_lanqvfPQNicT7vjb2kH6Ty1G5cG5
+    - name: VercelAppUrl.preview
+      value: https://dart-prod-preview-corporate.vercel.app/en-us
+    - name: alias_url
+      value: dart-prod-preview-corporate.vercel.app
+    - name: alias_url_preview
+      value: dart-prod-preview-corporate.vercel.app
+    - name: VERCEL_PROTECTION_BYPASS
+      value: kelmAkuvzG1OjUvflRtiJcQqcMk5FYfA
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-prod'
+          - template: 'Vercel_Deploy_preview.yml'
+
+#Vercel Deployment to Prod-Corporate
+- stage: Deploy_To_Vercel_Scj_Prod_Corporate
+  variables:
+  - group: 'Release Pipeline Variables - Prod'
+  - name: sitecore_environment
+    value: prod
+  jobs:
+  - deployment: DeployToVercelProdCorporate
+    displayName: "Deploy to Vercel dart-prod-Corporate"
+    environment: 'prod'
+    workspace:
+      clean: all
+    pool:
+      vmImage: 'windows-latest'
+    variables:
+    - name: VERCEL_PROJECT_ID
+      value: prj_4gi0n7aXQUvUXIVdZcIjiZZfx3Ut
+    - name: VercelAppUrl
+      value: https://dart-prod-corporate.vercel.app/en-us
+    - name: alias_url
+      value: dart-prod-corporate.vercel.app
+    - name: VERCEL_PROTECTION_BYPASS
+      value: au6U3ldOHFEVOqALG8BzsxjM9ba7auuf
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: 'Dart-prod'
+          - template: 'Vercel_Deploy.yml'
+

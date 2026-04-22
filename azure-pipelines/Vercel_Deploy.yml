@@ -1,0 +1,37 @@
+steps:
+- task: NodeTool@0
+  displayName: 'Perform Installing Node Tool'
+  inputs:
+    versionSpec: 18.17.0
+
+- powershell: |
+   npm i -g vercel
+  displayName: 'Perform Installing Vercel CLI'   
+
+# Build & Deploy vercel Code - Vercel
+- task: PowerShell@2
+  inputs:
+    targetType: 'inline'
+    script: |
+      Set-Location $(System.DefaultWorkingDirectory)\src\$(application)
+      $deployUrl = vercel deploy --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN) --prod --archive=tgz
+      echo "$deployUrl"
+      echo "##vso[task.setvariable variable=deployUrl]$deployUrl"
+  displayName: 'Build & Deploy vercel Code'  
+
+# Setting Alias (Switching) for Vercel App
+- task: PowerShell@2
+  inputs:
+    targetType: 'inline'
+    script: |
+      vercel alias $(deployUrl) $(alias_url) --scope $(VERCEL_SCOPE) --token $(VERCEL_DEPLOY_TOKEN)
+      echo "Vercel Aliasing Complete!"
+  displayName: 'Setting Alias (Switching) for Vercel App'
+
+# Perform Health Check - vercel
+- task: PowerShell@2
+  displayName: 'PowerShell Script'
+  inputs:
+    targetType: filePath
+    filePath: './azure-pipelines/Perfromhealthcheck.ps1'
+    arguments: '-Url $(VercelAppUrl)?x-vercel-protection-bypass=$(VERCEL_PROTECTION_BYPASS)'
